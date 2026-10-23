@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="gvm-lixuewen-retirement-planning-title gvm-lixuewen-retirement-planning-desc"><title id="gvm-lixuewen-retirement-planning-title">退休前，先為自己布局</title><desc id="gvm-lixuewen-retirement-planning-desc">別把退休全交給別人 → 先交代身後與失智 → 用剩下十年顧健康 → 安排不孤單的住處 → 選了就負責，不羨慕另一條路。</desc>
+<defs><marker id="gvm-lixuewen-retirement-planning-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">遠見雜誌 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">退休前，先為自己布局</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="154" width="424" height="100" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="189" fill="#d4e2d4" font-size="22">01</text>
+<text x="48" y="227" fill="#fffef9" font-size="28" font-weight="650">別把退休全交給別人</text>
+<text x="48" y="260" fill="#d4e2d4" font-size="19">配偶、子女都有變數</text>
+<path d="M240 254V272" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gvm-lixuewen-retirement-planning-arrow)"/>
+<rect x="28" y="272" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="307" fill="#586b60" font-size="22">02</text>
+<text x="48" y="345" fill="#193732" font-size="28" font-weight="650">先交代身後與失智</text>
+<text x="48" y="378" fill="#586b60" font-size="19">信託與身後事先想好</text>
+<path d="M240 372V390" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gvm-lixuewen-retirement-planning-arrow)"/>
+<rect x="28" y="390" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="425" fill="#586b60" font-size="22">03</text>
+<text x="48" y="463" fill="#193732" font-size="28" font-weight="650">用剩下十年顧健康</text>
+<text x="48" y="496" fill="#586b60" font-size="19">健康與消費影響退休金</text>
+<path d="M240 490V508" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gvm-lixuewen-retirement-planning-arrow)"/>
+<rect x="28" y="508" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="543" fill="#586b60" font-size="22">04</text>
+<text x="48" y="581" fill="#193732" font-size="28" font-weight="650">安排不孤單的住處</text>
+<text x="48" y="614" fill="#586b60" font-size="19">養生村或朋友共居</text>
+<path d="M240 608V626" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gvm-lixuewen-retirement-planning-arrow)"/>
+<rect x="28" y="626" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="661" fill="#586b60" font-size="22">05</text>
+<text x="48" y="699" fill="#193732" font-size="28" font-weight="650">選了就負責，不羨慕</text>
+<text x="48" y="732" fill="#586b60" font-size="19">對自己的選擇負責</text>
+<text x="28" y="760" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明，也不是投資建議</text>
+</svg>

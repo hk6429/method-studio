@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="jiekou-ep96-hobby-to-life-t jiekou-ep96-hobby-to-life-d"><title id="jiekou-ep96-hobby-to-life-t">把興趣做成生活</title><desc id="jiekou-ep96-hobby-to-life-d">把興趣做成生活的六個檢查：顧身體、設關卡、三方檢查、砍到三個、停掉勉強、手不停。</desc>
+<defs><marker id="jiekou-ep96-hobby-to-life-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="22">人生解扣方程式 · 編輯整理</text>
+<text x="36" y="96" fill="#193732" font-size="34" font-weight="650">把興趣做成生活</text>
+<path d="M36 116H764" stroke="#bdcbbb"/>
+<rect x="36" y="136" width="352" height="92" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="166" fill="#d4e2d4" font-size="18">01</text>
+<text x="56" y="210" fill="#fffef9" font-size="32" font-weight="650">顧身體</text>
+<rect x="412" y="136" width="352" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="432" y="166" fill="#586b60" font-size="18">02</text>
+<text x="432" y="210" fill="#193732" font-size="32" font-weight="650">設關卡</text>
+<rect x="36" y="244" width="352" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="274" fill="#586b60" font-size="18">03</text>
+<text x="56" y="318" fill="#193732" font-size="32" font-weight="650">三方檢查</text>
+<rect x="412" y="244" width="352" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="432" y="274" fill="#586b60" font-size="18">04</text>
+<text x="432" y="318" fill="#193732" font-size="32" font-weight="650">砍到三個</text>
+<rect x="36" y="352" width="352" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="382" fill="#586b60" font-size="18">05</text>
+<text x="56" y="426" fill="#193732" font-size="32" font-weight="650">停掉勉強</text>
+<rect x="412" y="352" width="352" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="432" y="382" fill="#586b60" font-size="18">06</text>
+<text x="432" y="426" fill="#193732" font-size="32" font-weight="650">手不停</text>
+<text x="36" y="466" fill="#586b60" font-size="20">顧身體 → 設關卡 → 三方檢查 → 取捨 → 持續做</text>
+</svg>

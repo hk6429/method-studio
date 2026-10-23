@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="brain-echo-method-speaking-title brain-echo-method-speaking-desc"><title id="brain-echo-method-speaking-title">回音法：聽完先停，再模仿腦中的回音</title><desc id="brain-echo-method-speaking-desc">先求準 → 選片段 → 盲聽一句 → 暫停閉嘴 → 模仿回音 → 錄音比對；有差異就重練該句。</desc>
+<defs><marker id="brain-echo-method-speaking-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">ECHO METHOD · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">聽完先停，再模仿回音</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="528" height="112" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="185" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="228" fill="#fffef9" font-size="34" font-weight="650">先求準</text>
+<text x="56" y="254" fill="#d4e2d4" font-size="23">回音法求準、跟讀求順</text>
+<rect x="636" y="150" width="528" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="185" fill="#586b60" font-size="22">02</text>
+<text x="656" y="228" fill="#193732" font-size="34" font-weight="650">選片段</text>
+<text x="656" y="254" fill="#586b60" font-size="23">1–2 分鐘，先查懂意思</text>
+<rect x="36" y="290" width="528" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="325" fill="#586b60" font-size="22">03</text>
+<text x="56" y="368" fill="#193732" font-size="34" font-weight="650">盲聽一句</text>
+<text x="56" y="394" fill="#586b60" font-size="23">閉眼，只放一個意群</text>
+<rect x="636" y="290" width="528" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="325" fill="#586b60" font-size="22">04</text>
+<text x="656" y="368" fill="#193732" font-size="34" font-weight="650">暫停閉嘴</text>
+<text x="656" y="394" fill="#586b60" font-size="23">停 2–3 秒聽腦中回音</text>
+<rect x="36" y="430" width="528" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="465" fill="#586b60" font-size="22">05</text>
+<text x="56" y="508" fill="#193732" font-size="34" font-weight="650">模仿回音</text>
+<text x="56" y="534" fill="#586b60" font-size="23">學語調、情緒、呼吸</text>
+<rect x="636" y="430" width="528" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="465" fill="#586b60" font-size="22">06</text>
+<text x="656" y="508" fill="#193732" font-size="34" font-weight="650">錄音比對</text>
+<text x="656" y="534" fill="#586b60" font-size="23">有差異就重練該句</text>
+<path d="M564 206H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-echo-method-speaking-arrow)"/>
+<path d="M900 262V276H300V288" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-echo-method-speaking-arrow)"/>
+<path d="M564 346H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-echo-method-speaking-arrow)"/>
+<path d="M900 402V416H300V428" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-echo-method-speaking-arrow)"/>
+<path d="M564 486H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-echo-method-speaking-arrow)"/>
+<text x="36" y="590" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">每天固定 10 分鐘，練同一小段，整段都像了再跟讀、背誦</text>
+</svg>

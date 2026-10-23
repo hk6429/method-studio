@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="gaoxiao-ep0697-ai-before-security-lights-t gaoxiao-ep0697-ai-before-security-lights-d"><title id="gaoxiao-ep0697-ai-before-security-lights-t">想法在 AI 之前</title><desc id="gaoxiao-ep0697-ai-before-security-lights-d">選一工具、紙筆想法、PRD 三行、試跑修改、SDD 更新、紅黃綠燈。</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">EP.0697 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">想法在 AI 之前，資料先分燈</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="364" height="180" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="198" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="258" fill="#fffef9" font-size="38" font-weight="650">選一工具</text>
+<text x="56" y="306" fill="#d4e2d4" font-size="24">先解決一個真實問題</text>
+<rect x="424" y="160" width="364" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="198" fill="#586b60" font-size="23">02</text>
+<text x="444" y="258" fill="#193732" font-size="38" font-weight="650">紙筆想法</text>
+<text x="444" y="306" fill="#586b60" font-size="24">對象、用途、成品</text>
+<rect x="812" y="160" width="364" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="198" fill="#586b60" font-size="23">03</text>
+<text x="832" y="258" fill="#193732" font-size="38" font-weight="650">PRD 三行</text>
+<text x="832" y="306" fill="#586b60" font-size="24">白話確認方向</text>
+<rect x="36" y="370" width="364" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="408" fill="#586b60" font-size="23">04</text>
+<text x="56" y="468" fill="#193732" font-size="38" font-weight="650">試跑修改</text>
+<text x="56" y="516" fill="#586b60" font-size="24">回到初衷</text>
+<rect x="424" y="370" width="364" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="408" fill="#586b60" font-size="23">05</text>
+<text x="444" y="468" fill="#193732" font-size="38" font-weight="650">SDD 更新</text>
+<text x="444" y="516" fill="#586b60" font-size="24">兩份最終檔</text>
+<rect x="812" y="370" width="364" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="408" fill="#586b60" font-size="23">06</text>
+<text x="832" y="468" fill="#193732" font-size="38" font-weight="650">紅黃綠燈</text>
+<text x="832" y="516" fill="#586b60" font-size="24">資料上傳前分級</text>
+<text x="36" y="600" fill="#586b60" font-size="23">偏離需求就回到 PRD；圖解為編輯整理，並非成效證明</text>
+</svg>

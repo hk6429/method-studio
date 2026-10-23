@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="draw-andrew-freedom-anxiety-title draw-andrew-freedom-anxiety-desc"><title id="draw-andrew-freedom-anxiety-title">自由與焦慮的五步方法</title><desc id="draw-andrew-freedom-anxiety-desc">看見比較 → 問守護 → 承諾期 → 無聊檢核 → 做成最好。</desc>
+<defs><marker id="draw-andrew-freedom-anxiety-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">DRAW ANDREW · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">自由越多越不安？先承諾一件事</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="224" height="100" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="185" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="228" fill="#fffef9" font-size="30" font-weight="650">看見比較</text>
+<rect x="288" y="150" width="224" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="308" y="185" fill="#586b60" font-size="23">02</text>
+<text x="308" y="228" fill="#193732" font-size="30" font-weight="650">問守護</text>
+<rect x="540" y="150" width="224" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="560" y="185" fill="#586b60" font-size="23">03</text>
+<text x="560" y="228" fill="#193732" font-size="30" font-weight="650">承諾期</text>
+<rect x="36" y="280" width="224" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="315" fill="#586b60" font-size="23">04</text>
+<text x="56" y="358" fill="#193732" font-size="30" font-weight="650">無聊檢核</text>
+<rect x="288" y="280" width="224" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="308" y="315" fill="#586b60" font-size="23">05</text>
+<text x="308" y="358" fill="#193732" font-size="30" font-weight="650">做成最好</text>
+<path d="M260 200H288" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-freedom-anxiety-arrow)"/>
+<path d="M512 200H540" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-freedom-anxiety-arrow)"/>
+<path d="M652 250V265H148V280" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-freedom-anxiety-arrow)"/>
+<path d="M260 330H288" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-freedom-anxiety-arrow)"/>
+<text x="36" y="430" fill="#586b60" font-size="23">選一件事承諾一段時間，把選擇做成最好</text>
+</svg>

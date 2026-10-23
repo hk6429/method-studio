@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="brain-subtitle-three-levels-listening-title brain-subtitle-three-levels-listening-desc"><title id="brain-subtitle-three-levels-listening-title">字幕分三檔：對齊、提取、校準</title><desc id="brain-subtitle-three-levels-listening-desc">查難度、測辨識遲滯，再依狀態切換：對齊開英文字幕、提取全關、校準短暫開再關。</desc>
+<defs><marker id="brain-subtitle-three-levels-listening-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">字幕三檔 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">先看辨識遲滯，再切字幕</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="180" width="136" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="50" y="216" fill="#586b60" font-size="22">01</text>
+<text x="50" y="290" fill="#193732" font-size="30" font-weight="650">查難度</text>
+<path d="M173 260H183" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-subtitle-three-levels-listening-arrow)"/>
+<rect x="184" y="180" width="136" height="160" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="198" y="216" fill="#d4e2d4" font-size="22">02</text>
+<text x="198" y="290" fill="#fffef9" font-size="30" font-weight="650">測遲滯</text>
+<path d="M321 260H331" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-subtitle-three-levels-listening-arrow)"/>
+<rect x="332" y="180" width="136" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="346" y="216" fill="#586b60" font-size="22">03</text>
+<text x="346" y="290" fill="#193732" font-size="30" font-weight="650">對齊</text>
+<path d="M469 260H479" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-subtitle-three-levels-listening-arrow)"/>
+<rect x="480" y="180" width="136" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="494" y="216" fill="#586b60" font-size="22">04</text>
+<text x="494" y="290" fill="#193732" font-size="30" font-weight="650">提取</text>
+<path d="M617 260H627" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-subtitle-three-levels-listening-arrow)"/>
+<rect x="628" y="180" width="136" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="642" y="216" fill="#586b60" font-size="22">05</text>
+<text x="642" y="290" fill="#193732" font-size="30" font-weight="650">校準</text>
+<text x="36" y="430" fill="#586b60" font-size="23">對齊開英文字幕 → 提取全關 → 校準短暫開</text>
+</svg>

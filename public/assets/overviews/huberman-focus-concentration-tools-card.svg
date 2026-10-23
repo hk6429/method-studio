@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="huberman-focus-concentration-tools-title huberman-focus-concentration-tools-desc"><title id="huberman-focus-concentration-tools-title">專注像肌肉：先暖身、定點凝視、走神就拉回</title><desc id="huberman-focus-concentration-tools-desc">顧睡眠、定點凝視、專注一段不超過 90 分鐘、走神就拉回、結束後放空。</desc>
+<defs><marker id="huberman-focus-concentration-tools-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">專注力 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">先暖身，走神就拉回</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<path d="M364 216H434" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-focus-concentration-tools-arrow)"/>
+<path d="M600 272V286H200V298" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-focus-concentration-tools-arrow)"/>
+<path d="M364 356H434" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-focus-concentration-tools-arrow)"/>
+<rect x="36" y="160" width="328" height="112" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="190" fill="#d4e2d4" font-size="20">01</text>
+<text x="56" y="240" fill="#fffef9" font-size="32" font-weight="650">顧睡眠</text>
+<text x="56" y="276" fill="#d4e2d4" font-size="20">預留暖身時間</text>
+<rect x="436" y="160" width="328" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="456" y="190" fill="#586b60" font-size="20">02</text>
+<text x="456" y="240" fill="#193732" font-size="32" font-weight="650">定點凝視</text>
+<text x="456" y="276" fill="#586b60" font-size="20">30 秒起，每天加 5 秒</text>
+<rect x="36" y="300" width="328" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="330" fill="#586b60" font-size="20">03</text>
+<text x="56" y="380" fill="#193732" font-size="32" font-weight="650">專注一段</text>
+<text x="56" y="416" fill="#586b60" font-size="20">不超過 90 分鐘</text>
+<rect x="436" y="300" width="328" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="456" y="330" fill="#586b60" font-size="20">04</text>
+<text x="456" y="380" fill="#193732" font-size="32" font-weight="650">走神就拉回</text>
+<text x="456" y="416" fill="#586b60" font-size="20">先回定點，再接任務</text>
+<text x="36" y="455" fill="#586b60" font-size="23">最後別忘了放空：發呆或不帶手機散步</text>
+</svg>
