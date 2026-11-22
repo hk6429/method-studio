@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="sensebar-ai-agent-exam-paper-t sensebar-ai-agent-exam-paper-d"><title id="sensebar-ai-agent-exam-paper-t">把出考卷交給 AI，時間留給審題</title><desc id="sensebar-ai-agent-exam-paper-d">挑痛點 → 備課用書 → 建專案 → 寫規格 → 問可行嗎 → 出卷審題；老師的專業用在規格與審題。</desc>
+<defs><marker id="sensebar-ai-agent-exam-paper-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">AI AGENT 出考卷 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="25" font-weight="650">AI 出初稿，老師審題</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="144" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="174" fill="#586b60" font-size="20">01</text>
+<text x="86" y="178" fill="#193732" font-size="28" font-weight="650">挑痛點</text>
+<text x="86" y="206" fill="#586b60" font-size="19">分出機械與專業</text>
+<path d="M240 220V239" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-ai-agent-exam-paper-arrow)"/>
+<rect x="28" y="239" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="269" fill="#586b60" font-size="20">02</text>
+<text x="86" y="273" fill="#193732" font-size="28" font-weight="650">備課用書</text>
+<text x="86" y="301" fill="#586b60" font-size="19">課本習作當教材</text>
+<path d="M240 315V334" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-ai-agent-exam-paper-arrow)"/>
+<rect x="28" y="334" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="364" fill="#586b60" font-size="20">03</text>
+<text x="86" y="368" fill="#193732" font-size="28" font-weight="650">建專案</text>
+<text x="86" y="396" fill="#586b60" font-size="19">同一教材資料夾</text>
+<path d="M240 410V429" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-ai-agent-exam-paper-arrow)"/>
+<rect x="28" y="429" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="459" fill="#586b60" font-size="20">04</text>
+<text x="86" y="463" fill="#193732" font-size="28" font-weight="650">寫規格</text>
+<text x="86" y="491" fill="#586b60" font-size="19">索引、難度、公式圖形</text>
+<path d="M240 505V524" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-ai-agent-exam-paper-arrow)"/>
+<rect x="28" y="524" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="554" fill="#586b60" font-size="20">05</text>
+<text x="86" y="558" fill="#193732" font-size="28" font-weight="650">問可行嗎</text>
+<text x="86" y="586" fill="#586b60" font-size="19">查舊卷矛盾</text>
+<path d="M240 600V619" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-ai-agent-exam-paper-arrow)"/>
+<rect x="28" y="619" width="424" height="76" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="46" y="649" fill="#d4e2d4" font-size="20">06</text>
+<text x="86" y="653" fill="#fffef9" font-size="28" font-weight="650">出卷審題</text>
+<text x="86" y="681" fill="#d4e2d4" font-size="19">三件套，人工把關</text>
+<text x="28" y="741" fill="#586b60" font-size="18">審題發現的問題寫回規格，下次不必重講</text>
+<text x="28" y="775" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="wu-danru-ep2567-crash-stay-calm-title wu-danru-ep2567-crash-stay-calm-desc"><title id="wu-danru-ep2567-crash-stay-calm-title">大崩盤不要慌：崩盤日行動卡</title><desc id="wu-danru-ep2567-crash-stay-calm-desc">查槓桿 → 崩盤是常態 → 先暫停 → 不全押不猜底 → 照規則 → 行動卡；一年後回看。</desc>
+<defs><marker id="wu-danru-ep2567-crash-stay-calm-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">PODCAST EP2567 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">把恐慌換成一張行動卡</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="352" height="160" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="194" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="244" fill="#fffef9" font-size="36" font-weight="650">查槓桿</text>
+<text x="56" y="288" fill="#d4e2d4" font-size="22">有無借款、短期要用的錢</text>
+<path d="M388 240H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#wu-danru-ep2567-crash-stay-calm-arrow)"/>
+<rect x="424" y="160" width="352" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="194" fill="#586b60" font-size="23">02</text>
+<text x="444" y="244" fill="#193732" font-size="36" font-weight="650">崩盤是常態</text>
+<text x="444" y="288" fill="#586b60" font-size="22">影片稱：大修正常見</text>
+<path d="M776 240H808" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#wu-danru-ep2567-crash-stay-calm-arrow)"/>
+<rect x="812" y="160" width="352" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="194" fill="#586b60" font-size="23">03</text>
+<text x="832" y="244" fill="#193732" font-size="36" font-weight="650">先暫停</text>
+<text x="832" y="288" fill="#586b60" font-size="22">計畫還是害怕？</text>
+<rect x="36" y="350" width="352" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="384" fill="#586b60" font-size="23">04</text>
+<text x="56" y="434" fill="#193732" font-size="36" font-weight="650">不全押不猜底</text>
+<text x="56" y="478" fill="#586b60" font-size="22">列出不做清單</text>
+<path d="M388 430H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#wu-danru-ep2567-crash-stay-calm-arrow)"/>
+<rect x="424" y="350" width="352" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="384" fill="#586b60" font-size="23">05</text>
+<text x="444" y="434" fill="#193732" font-size="36" font-weight="650">照規則</text>
+<text x="444" y="478" fill="#586b60" font-size="22">頻率、金額、改規則條件</text>
+<path d="M776 430H808" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#wu-danru-ep2567-crash-stay-calm-arrow)"/>
+<rect x="812" y="350" width="352" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="384" fill="#586b60" font-size="23">06</text>
+<text x="832" y="434" fill="#193732" font-size="36" font-weight="650">行動卡</text>
+<text x="832" y="478" fill="#586b60" font-size="22">一年後回看</text>
+<text x="36" y="565" fill="#586b60" font-size="23">統計為節目口述；本圖為編輯整理，非成效證明，也非投資建議</text>
+<text x="36" y="610" fill="#586b60" font-size="23">下次大跌，回到第一步</text>
+</svg>

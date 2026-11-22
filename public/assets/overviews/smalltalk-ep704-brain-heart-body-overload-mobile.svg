@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="smalltalk-ep704-brain-heart-body-overload-title smalltalk-ep704-brain-heart-body-overload-desc"><title id="smalltalk-ep704-brain-heart-body-overload-title">腦心身三訊號檢視壓力</title><desc id="smalltalk-ep704-brain-heart-body-overload-desc">看三訊號、判斷是否持續、設停損點並求助，再檢視完美主義、分清可控、看見自己的習慣。</desc>
+<defs><marker id="smalltalk-ep704-brain-heart-body-overload-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="44" fill="#586b60" font-size="20">EP704 · 編輯整理</text>
+<text x="28" y="90" fill="#193732" font-size="30" font-weight="650">用腦、心、身，看見壓力超載</text>
+<path d="M28 112H452" stroke="#bdcbbb"/>
+<rect x="28" y="134" width="424" height="122" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="166" fill="#d4e2d4" font-size="18">01</text>
+<text x="48" y="206" fill="#fffef9" font-size="32" font-weight="650">看三訊號</text>
+<text x="48" y="238" fill="#d4e2d4" font-size="20">腦、心、身各寫一條</text>
+<path d="M240 256V284" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep704-brain-heart-body-overload-arrow)"/>
+<rect x="28" y="284" width="424" height="122" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="316" fill="#586b60" font-size="18">02</text>
+<text x="48" y="356" fill="#193732" font-size="32" font-weight="650">設停損點</text>
+<text x="48" y="388" fill="#586b60" font-size="20">持續就定期限，求助評估</text>
+<path d="M240 406V434" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep704-brain-heart-body-overload-arrow)"/>
+<rect x="28" y="434" width="424" height="122" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="466" fill="#586b60" font-size="18">03</text>
+<text x="48" y="506" fill="#193732" font-size="32" font-weight="650">檢視取捨</text>
+<text x="48" y="538" fill="#586b60" font-size="20">完美主義，80 分夠嗎</text>
+<path d="M240 556V584" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep704-brain-heart-body-overload-arrow)"/>
+<rect x="28" y="584" width="424" height="122" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="616" fill="#586b60" font-size="18">04</text>
+<text x="48" y="656" fill="#193732" font-size="32" font-weight="650">分清可控</text>
+<text x="48" y="688" fill="#586b60" font-size="20">只做一件小事，開口求助</text>
+<text x="28" y="750" fill="#586b60" font-size="18">圖解為編輯整理，不是診斷或成效證明</text>
+<text x="28" y="776" fill="#586b60" font-size="18">有輕生念頭或持續失眠，請找專業人員</text>
+</svg>

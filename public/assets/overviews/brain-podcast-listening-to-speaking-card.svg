@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="brain-podcast-listening-to-speaking-title brain-podcast-listening-to-speaking-desc"><title id="brain-podcast-listening-to-speaking-title">聽完 Podcast 的四步法</title><desc id="brain-podcast-listening-to-speaking-desc">看稿跟讀 → 音訊跟讀 → 盲聽翻譯 → 回譯對照原文；前兩步先搞懂內容，後兩步練輸出。</desc>
+<defs><marker id="brain-podcast-listening-to-speaking-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">Podcast 聽說 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">聽完才是重點</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<path d="M364 216H436" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-podcast-listening-to-speaking-arrow)"/>
+<path d="M600 272V290H200V300" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-podcast-listening-to-speaking-arrow)"/>
+<path d="M364 366H436" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-podcast-listening-to-speaking-arrow)"/>
+<rect x="36" y="160" width="328" height="112" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">看稿跟讀</text>
+<rect x="436" y="160" width="328" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="456" y="195" fill="#586b60" font-size="23">02</text>
+<text x="456" y="245" fill="#193732" font-size="38" font-weight="650">音訊跟讀</text>
+<rect x="36" y="310" width="328" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="345" fill="#586b60" font-size="23">03</text>
+<text x="56" y="395" fill="#193732" font-size="38" font-weight="650">盲聽翻譯</text>
+<rect x="436" y="310" width="328" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="456" y="345" fill="#586b60" font-size="23">04</text>
+<text x="456" y="395" fill="#193732" font-size="38" font-weight="650">回譯對照</text>
+<text x="36" y="455" fill="#586b60" font-size="23">先搞懂內容 → 翻譯檢查 → 回譯對照</text>
+</svg>

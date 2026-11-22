@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="diary-ceo-ten-brinke-spot-liars-title diary-ceo-ten-brinke-spot-liars-desc"><title id="diary-ceo-ten-brinke-spot-liars-title">用內容與查證判讀可疑說法</title><desc id="diary-ceo-ten-brinke-spot-liars-desc">對照基準、開放追問、查證細節、旁人確認，最後設界線與改用問句；證據不足時維持未知。</desc>
+<defs><marker id="diary-ceo-ten-brinke-spot-liars-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">The Diary Of A CEO · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">別只盯眼神，改看細節與查證</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="136" height="170" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="192" fill="#d4e2d4" font-size="20">01</text>
+<text x="48" y="240" fill="#fffef9" font-size="26" font-weight="650">對照</text>
+<text x="48" y="274" fill="#fffef9" font-size="26" font-weight="650">基準</text>
+<path d="M172 245H183" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-ten-brinke-spot-liars-arrow)"/>
+<rect x="184" y="160" width="136" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="196" y="192" fill="#586b60" font-size="20">02</text>
+<text x="196" y="240" fill="#193732" font-size="26" font-weight="650">開放</text>
+<text x="196" y="274" fill="#193732" font-size="26" font-weight="650">追問</text>
+<path d="M320 245H331" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-ten-brinke-spot-liars-arrow)"/>
+<rect x="332" y="160" width="136" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="344" y="192" fill="#586b60" font-size="20">03</text>
+<text x="344" y="240" fill="#193732" font-size="26" font-weight="650">查證</text>
+<text x="344" y="274" fill="#193732" font-size="26" font-weight="650">細節</text>
+<path d="M468 245H479" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-ten-brinke-spot-liars-arrow)"/>
+<rect x="480" y="160" width="136" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="492" y="192" fill="#586b60" font-size="20">04</text>
+<text x="492" y="240" fill="#193732" font-size="26" font-weight="650">旁人</text>
+<text x="492" y="274" fill="#193732" font-size="26" font-weight="650">確認</text>
+<path d="M616 245H627" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-ten-brinke-spot-liars-arrow)"/>
+<rect x="628" y="160" width="136" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="640" y="192" fill="#586b60" font-size="20">05</text>
+<text x="640" y="240" fill="#193732" font-size="26" font-weight="650">界線</text>
+<text x="640" y="274" fill="#193732" font-size="26" font-weight="650">與問句</text>
+<text x="36" y="395" fill="#586b60" font-size="23">證據不足就維持「未知」</text>
+<text x="36" y="430" fill="#586b60" font-size="21">研究與數字為來賓說法；不能確實測謊</text>
+</svg>

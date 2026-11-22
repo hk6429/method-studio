@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="gaoxiao-ep0694-manager-delegation-part2-title gaoxiao-ep0694-manager-delegation-part2-desc"><title id="gaoxiao-ep0694-manager-delegation-part2-title">主管交辦制度：五步終結親力親為</title><desc id="gaoxiao-ep0694-manager-delegation-part2-desc">對齊目標 → 工作分析 → 建 KM → 分工分權 → 追蹤節奏。</desc>
+<defs><marker id="gaoxiao-ep0694-manager-delegation-part2-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">高效人生商學院 EP.0694 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">把交辦做成制度</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="150" width="424" height="96" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="44" y="180" fill="#d4e2d4" font-size="20">01</text>
+<text x="44" y="210" fill="#fffef9" font-size="30" font-weight="650">對齊目標</text>
+<text x="44" y="236" fill="#d4e2d4" font-size="20">上級期望＋KPI</text>
+<path d="M240 248V272" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gaoxiao-ep0694-manager-delegation-part2-arrow)"/>
+<rect x="28" y="274" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="304" fill="#586b60" font-size="20">02</text>
+<text x="44" y="334" fill="#193732" font-size="30" font-weight="650">工作分析</text>
+<text x="44" y="360" fill="#586b60" font-size="20">件數×工時</text>
+<path d="M240 372V396" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gaoxiao-ep0694-manager-delegation-part2-arrow)"/>
+<rect x="28" y="398" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="428" fill="#586b60" font-size="20">03</text>
+<text x="44" y="458" fill="#193732" font-size="30" font-weight="650">建 KM</text>
+<text x="44" y="484" fill="#586b60" font-size="20">先查再問</text>
+<path d="M240 496V520" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gaoxiao-ep0694-manager-delegation-part2-arrow)"/>
+<rect x="28" y="522" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="552" fill="#586b60" font-size="20">04</text>
+<text x="44" y="582" fill="#193732" font-size="30" font-weight="650">分工分權</text>
+<text x="44" y="608" fill="#586b60" font-size="20">小團隊也要分</text>
+<path d="M240 620V644" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#gaoxiao-ep0694-manager-delegation-part2-arrow)"/>
+<rect x="28" y="646" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="676" fill="#586b60" font-size="20">05</text>
+<text x="44" y="706" fill="#193732" font-size="30" font-weight="650">追蹤節奏</text>
+<text x="44" y="732" fill="#586b60" font-size="20">日報週檢月考</text>
+<text x="28" y="780" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

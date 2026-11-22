@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="ai-advantage-astra-20-examples-triage-title ai-advantage-astra-20-examples-triage-desc"><title id="ai-advantage-astra-20-examples-triage-title">看完 20 個 AI 展示後的實作方法</title><desc id="ai-advantage-astra-20-examples-triage-desc">抽原理、列分工清單、挖自己的資料、放手執行自查、另派複核、人驗收。</desc>
+<defs><marker id="ai-advantage-astra-20-examples-triage-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">THE AI ADVANTAGE · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">分工、驗證、放手</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="528" height="116" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="184" fill="#586b60" font-size="22">01</text>
+<text x="56" y="228" fill="#193732" font-size="36" font-weight="650">抽原理</text>
+<text x="286" y="228" fill="#586b60" font-size="25">案例歸三類</text>
+<path d="M564 208H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-advantage-astra-20-examples-triage-arrow)"/>
+<rect x="636" y="150" width="528" height="116" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="184" fill="#586b60" font-size="22">02</text>
+<text x="656" y="228" fill="#193732" font-size="36" font-weight="650">分工清單</text>
+<text x="886" y="228" fill="#586b60" font-size="25">AI 做／我決定</text>
+<path d="M900 266V290H72V290" stroke="none" fill="none"/>
+<rect x="36" y="290" width="528" height="116" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="324" fill="#586b60" font-size="22">03</text>
+<text x="56" y="368" fill="#193732" font-size="36" font-weight="650">挖自己資料</text>
+<text x="286" y="368" fill="#586b60" font-size="25">一項知識對現實</text>
+<path d="M564 348H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-advantage-astra-20-examples-triage-arrow)"/>
+<rect x="636" y="290" width="528" height="116" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="324" fill="#586b60" font-size="22">04</text>
+<text x="656" y="368" fill="#193732" font-size="36" font-weight="650">放手執行</text>
+<text x="886" y="368" fill="#586b60" font-size="25">完成標準＋自查</text>
+<path d="M900 406V430H72V430" stroke="none" fill="none"/>
+<rect x="36" y="430" width="528" height="116" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="464" fill="#586b60" font-size="22">05</text>
+<text x="56" y="508" fill="#193732" font-size="36" font-weight="650">另派複核</text>
+<text x="286" y="508" fill="#586b60" font-size="25">引用原始依據</text>
+<path d="M564 488H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-advantage-astra-20-examples-triage-arrow)"/>
+<rect x="636" y="430" width="528" height="116" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="656" y="464" fill="#d4e2d4" font-size="22">06</text>
+<text x="656" y="508" fill="#fffef9" font-size="36" font-weight="650">人驗收</text>
+<text x="886" y="508" fill="#d4e2d4" font-size="25">核對＋收斂權限</text>
+<path d="M900 266V280H300V290" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-advantage-astra-20-examples-triage-arrow)"/>
+<path d="M900 406V420H300V430" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-advantage-astra-20-examples-triage-arrow)"/>
+<text x="36" y="591" fill="#586b60" font-size="23">複核不一致就回到第 4 步重跑；最後一關由人核對</text>
+<text x="36" y="625" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>

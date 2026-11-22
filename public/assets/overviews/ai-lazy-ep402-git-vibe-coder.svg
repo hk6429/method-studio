@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="ai-lazy-ep402-git-vibe-coder-title ai-lazy-ep402-git-vibe-coder-desc"><title id="ai-lazy-ep402-git-vibe-coder-title">AI 時代的 Git 存檔與救援</title><desc id="ai-lazy-ep402-git-vibe-coder-desc">建忽略清單與第一次存檔 → 大改前先問現況 → 改壞先分辨三種情況 → 開分支試改 → 推雲端並同步 → worktree 讓兩個 AI 並行。</desc>
+<defs><marker id="ai-lazy-ep402-git-vibe-coder-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">GIT · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">AI 改壞了，先留一個回得去的點</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M776 248H816" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep402-git-vibe-coder-arrow)"/>
+<path d="M384 248H424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep402-git-vibe-coder-arrow)"/>
+<path d="M992 340V354H208V374" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep402-git-vibe-coder-arrow)"/>
+<path d="M384 466H424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep402-git-vibe-coder-arrow)"/>
+<path d="M776 466H816" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep402-git-vibe-coder-arrow)"/>
+<rect x="36" y="160" width="344" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="191" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="239" fill="#fffef9" font-size="34" font-weight="650">先建忽略清單</text>
+<text x="56" y="276" fill="#d4e2d4" font-size="25">再做第一次存檔</text>
+<rect x="428" y="160" width="344" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="448" y="191" fill="#586b60" font-size="23">02</text>
+<text x="448" y="239" fill="#193732" font-size="34" font-weight="650">大改前先問現況</text>
+<text x="448" y="276" fill="#586b60" font-size="25">完成後驗證有存</text>
+<rect x="820" y="160" width="344" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="840" y="191" fill="#586b60" font-size="23">03</text>
+<text x="840" y="239" fill="#193732" font-size="34" font-weight="650">改壞先分辨</text>
+<text x="840" y="276" fill="#586b60" font-size="25">未存／已存／已推</text>
+<rect x="36" y="378" width="344" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="409" fill="#586b60" font-size="23">04</text>
+<text x="56" y="457" fill="#193732" font-size="34" font-weight="650">開分支試改</text>
+<text x="56" y="494" fill="#586b60" font-size="25">不滿意整條丟掉</text>
+<rect x="428" y="378" width="344" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="448" y="409" fill="#586b60" font-size="23">05</text>
+<text x="448" y="457" fill="#193732" font-size="34" font-weight="650">推私人雲端</text>
+<text x="448" y="494" fill="#586b60" font-size="25">開工前先同步</text>
+<rect x="820" y="378" width="344" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="840" y="409" fill="#586b60" font-size="23">06</text>
+<text x="840" y="457" fill="#193732" font-size="34" font-weight="650">worktree 並行</text>
+<text x="840" y="494" fill="#586b60" font-size="25">兩個 AI 各一資料夾</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">同一問題 AI 修三次沒好就停手；用 revert，不用 reset</text>
+</svg>
