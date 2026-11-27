@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="ai-lazy-ep492-claude-code-code-mode-title ai-lazy-ep492-claude-code-code-mode-desc"><title id="ai-lazy-ep492-claude-code-code-mode-title">Claude Code 的 Code Mode 使用方法</title><desc id="ai-lazy-ep492-claude-code-code-mode-desc">判斷適不適合 → 確認版本並開啟 → 講清楚要回報什麼 → 串工具、讀進變數 → 檢查程式、設規則。</desc>
+<defs><marker id="ai-lazy-ep492-claude-code-code-mode-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">AI懶人報 EP492 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">Code Mode：先判斷，再開</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<path d="M240 254V276" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M240 384V406" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M240 514V536" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M240 644V666" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<rect x="28" y="150" width="424" height="104" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="180" fill="#d4e2d4" font-size="20">01</text>
+<text x="48" y="218" fill="#fffef9" font-size="28" font-weight="650">判斷適不適合</text>
+<text x="48" y="244" fill="#d4e2d4" font-size="19">終端機、多 MCP、常撞上限</text>
+<rect x="28" y="280" width="424" height="104" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="310" fill="#586b60" font-size="20">02</text>
+<text x="48" y="348" fill="#193732" font-size="28" font-weight="650">確認版本並開啟</text>
+<text x="48" y="374" fill="#586b60" font-size="19">Code Mode is on</text>
+<rect x="28" y="410" width="424" height="104" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="440" fill="#586b60" font-size="20">03</text>
+<text x="48" y="478" fill="#193732" font-size="28" font-weight="650">講清楚要回報什麼</text>
+<text x="48" y="504" fill="#586b60" font-size="19">範圍、篩選、數量上限</text>
+<rect x="28" y="540" width="424" height="104" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="570" fill="#586b60" font-size="20">04</text>
+<text x="48" y="608" fill="#193732" font-size="28" font-weight="650">串工具、讀進變數</text>
+<text x="48" y="634" fill="#586b60" font-size="19">同一段程式、連續追問</text>
+<rect x="28" y="670" width="424" height="104" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="700" fill="#586b60" font-size="20">05</text>
+<text x="48" y="738" fill="#193732" font-size="28" font-weight="650">檢查程式、設規則</text>
+<text x="48" y="764" fill="#586b60" font-size="19">Ctrl+O、Ask／Deny</text>
+<text x="28" y="790" fill="#586b60" font-size="17">圖解為編輯整理，並非成效證明；數字為節目稱</text>
+</svg>

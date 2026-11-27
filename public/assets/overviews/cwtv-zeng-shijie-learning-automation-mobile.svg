@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="cwtv-zeng-shijie-learning-automation-title cwtv-zeng-shijie-learning-automation-desc"><title id="cwtv-zeng-shijie-learning-automation-title">把基礎練到自動化的家庭方法</title><desc id="cwtv-zeng-shijie-learning-automation-desc">找起點、練自動化、限時比自己、有意義重複、補先備知識、累積小成功。</desc>
+<defs><marker id="cwtv-zeng-shijie-learning-automation-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">親子天下 Podcast · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">先做得到，再自動化</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<path d="M240 228V245" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<rect x="28" y="144" width="424" height="84" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="172" fill="#d4e2d4" font-size="19">01</text>
+<text x="48" y="199" fill="#fffef9" font-size="28" font-weight="650">找起點</text>
+<text x="48" y="221" fill="#d4e2d4" font-size="18">比現在稍簡單</text>
+<path d="M240 330V347" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<rect x="28" y="246" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="274" fill="#586b60" font-size="19">02</text>
+<text x="48" y="301" fill="#193732" font-size="28" font-weight="650">練自動化</text>
+<text x="48" y="323" fill="#586b60" font-size="18">九九乘法、字形</text>
+<path d="M240 432V449" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<rect x="28" y="348" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="376" fill="#586b60" font-size="19">03</text>
+<text x="48" y="403" fill="#193732" font-size="28" font-weight="650">限時比自己</text>
+<text x="48" y="425" fill="#586b60" font-size="18">流暢性與秒數</text>
+<path d="M240 534V551" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<rect x="28" y="450" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="478" fill="#586b60" font-size="19">04</text>
+<text x="48" y="505" fill="#193732" font-size="28" font-weight="650">有意義重複</text>
+<text x="48" y="527" fill="#586b60" font-size="18">同一本書聽讀</text>
+<path d="M240 636V653" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<rect x="28" y="552" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="580" fill="#586b60" font-size="19">05</text>
+<text x="48" y="607" fill="#193732" font-size="28" font-weight="650">補先備知識</text>
+<text x="48" y="629" fill="#586b60" font-size="18">影音、書與故事</text>
+<rect x="28" y="654" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="682" fill="#586b60" font-size="19">06</text>
+<text x="48" y="709" fill="#193732" font-size="28" font-weight="650">累積小成功</text>
+<text x="48" y="731" fill="#586b60" font-size="18">睡前故事再聊</text>
+<text x="28" y="788" fill="#586b60" font-size="16">研究數字為講者稱，圖解為編輯整理</text>
+</svg>

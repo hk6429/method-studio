@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="yuanjian-housing-four-indicators-buy-t yuanjian-housing-four-indicators-buy-d"><title id="yuanjian-housing-four-indicators-buy-t">自住看房四指標</title><desc id="yuanjian-housing-four-indicators-buy-d">居住人口 → 工作機會 → 現有交通 → 未來公共工程只加分；再對照戶籍坪數與三個價格。非投資建議。</desc>
+<defs><marker id="yuanjian-housing-four-indicators-buy-a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">看房四指標 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">自住看房四指標</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<path d="M240 269V291" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuanjian-housing-four-indicators-buy-a)"/>
+<path d="M240 415V437" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuanjian-housing-four-indicators-buy-a)"/>
+<path d="M240 561V583" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuanjian-housing-four-indicators-buy-a)"/>
+<rect x="28" y="154" width="424" height="115" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="189" fill="#d4e2d4" font-size="21">01</text>
+<text x="48" y="239" fill="#fffef9" font-size="30" font-weight="650">居住人口</text>
+<text x="48" y="255" fill="#d4e2d4" font-size="20">行政區人口夠不夠</text>
+<rect x="28" y="300" width="424" height="115" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="335" fill="#586b60" font-size="21">02</text>
+<text x="48" y="385" fill="#193732" font-size="30" font-weight="650">工作機會</text>
+<text x="48" y="401" fill="#586b60" font-size="20">附近有哪些就業點</text>
+<rect x="28" y="446" width="424" height="115" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="481" fill="#586b60" font-size="21">03</text>
+<text x="48" y="531" fill="#193732" font-size="30" font-weight="650">現有交通</text>
+<text x="48" y="547" fill="#586b60" font-size="20">只算已通車的</text>
+<rect x="28" y="592" width="424" height="115" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="627" fill="#586b60" font-size="21">04</text>
+<text x="48" y="677" fill="#193732" font-size="30" font-weight="650">未來工程</text>
+<text x="48" y="693" fill="#586b60" font-size="20">前三項過關才加分</text>
+<text x="28" y="741" fill="#586b60" font-size="18">圖解為編輯整理，非投資建議</text>
+<text x="28" y="775" fill="#586b60" font-size="19">數字皆為影片稱；前三項先成立，公共工程只加分</text>
+</svg>

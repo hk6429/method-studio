@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="ai-lazy-ep492-claude-code-code-mode-title ai-lazy-ep492-claude-code-code-mode-desc"><title id="ai-lazy-ep492-claude-code-code-mode-title">Claude Code 的 Code Mode 使用方法</title><desc id="ai-lazy-ep492-claude-code-code-mode-desc">判斷適不適合 → 確認版本並開啟 → 講清楚要回報什麼 → 串工具、讀進變數 → 檢查程式、設規則。</desc>
+<defs><marker id="ai-lazy-ep492-claude-code-code-mode-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI懶人報 EP492 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="40" font-weight="650">Code Mode：先判斷，再開，再檢查</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M388 248H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M776 248H808" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M988 336V357H212V372" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M388 466H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="32" font-weight="650">判斷適不適合</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="23">終端機、多 MCP、常撞上限</text>
+<rect x="424" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="195" fill="#586b60" font-size="23">02</text>
+<text x="444" y="245" fill="#193732" font-size="32" font-weight="650">確認版本並開啟</text>
+<text x="444" y="292" fill="#586b60" font-size="23">Code Mode is on</text>
+<rect x="812" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="195" fill="#586b60" font-size="23">03</text>
+<text x="832" y="245" fill="#193732" font-size="32" font-weight="650">講清楚要回報什麼</text>
+<text x="832" y="292" fill="#586b60" font-size="23">範圍、篩選、數量上限</text>
+<rect x="36" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">04</text>
+<text x="56" y="463" fill="#193732" font-size="32" font-weight="650">串工具、讀進變數</text>
+<text x="56" y="510" fill="#586b60" font-size="23">同一段程式、連續追問</text>
+<rect x="424" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="413" fill="#586b60" font-size="23">05</text>
+<text x="444" y="463" fill="#193732" font-size="32" font-weight="650">檢查程式、設規則</text>
+<text x="444" y="510" fill="#586b60" font-size="23">Ctrl+O、Ask／Deny</text>
+<text x="812" y="440" fill="#586b60" font-size="23">不適合：小問題、Desktop、</text>
+<text x="812" y="472" fill="#586b60" font-size="23">VS Code 先等等</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明；數字為節目稱</text>
+<text x="36" y="625" fill="#586b60" font-size="23">用 Code Mode 開的對話，之後只能在 Code Mode 接續</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="cole-medin-hack-yourself-first-title cole-medin-hack-yourself-first-desc"><title id="cole-medin-hack-yourself-first-title">先攻擊自己，再補漏洞</title><desc id="cole-medin-hack-yourself-first-desc">劃範圍 → 獵人撒網 → 獨立驗證 → 跑稽核 skill → 證明再修補 → 發布前再跑</desc>
+<defs><marker id="cole-medin-hack-yourself-first-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">HACK YOURSELF · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">先攻擊自己，再補漏洞</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M388 248H423" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-hack-yourself-first-arrow)"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">劃範圍</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="27">自己的應用＋五問</text>
+<path d="M776 248H811" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-hack-yourself-first-arrow)"/>
+<rect x="424" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="195" fill="#586b60" font-size="23">02</text>
+<text x="444" y="245" fill="#193732" font-size="38" font-weight="650">獵人撒網</text>
+<text x="444" y="292" fill="#586b60" font-size="27">寧可多報</text>
+<rect x="812" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="195" fill="#586b60" font-size="23">03</text>
+<text x="832" y="245" fill="#193732" font-size="38" font-weight="650">獨立驗證</text>
+<text x="832" y="292" fill="#586b60" font-size="27">專職推翻</text>
+<path d="M388 466H423" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-hack-yourself-first-arrow)"/>
+<rect x="36" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">04</text>
+<text x="56" y="463" fill="#193732" font-size="38" font-weight="650">跑稽核 skill</text>
+<text x="56" y="510" fill="#586b60" font-size="27">平行獵人＋驗證</text>
+<path d="M776 466H811" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-hack-yourself-first-arrow)"/>
+<rect x="424" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="413" fill="#586b60" font-size="23">05</text>
+<text x="444" y="463" fill="#193732" font-size="38" font-weight="650">證明再修補</text>
+<text x="444" y="510" fill="#586b60" font-size="27">重現測試＋PR</text>
+<rect x="812" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="413" fill="#586b60" font-size="23">06</text>
+<text x="832" y="463" fill="#193732" font-size="38" font-weight="650">發布前再跑</text>
+<text x="832" y="510" fill="#586b60" font-size="27">依賴變動也跑</text>
+<path d="M1000 336V354H212V368" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-hack-yourself-first-arrow)"/>
+<text x="36" y="591" fill="#586b60" font-size="23">只對自己擁有的應用使用；驗證者只推翻，不新增發現</text>
+<text x="36" y="625" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>

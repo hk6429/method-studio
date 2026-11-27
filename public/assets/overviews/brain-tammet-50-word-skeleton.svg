@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="brain-tammet-title brain-tammet-desc"><title id="brain-tammet-title">50 詞骨架法</title><desc id="brain-tammet-desc">功能詞 → 對照閱讀 → 童書報紙 → 替換造句 → 防錯閉環 → 固定搭配；圖解為編輯整理。</desc>
+<defs><marker id="brain-tammet-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">BRAIN 學霸 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">先抓骨架，再把單字連成句子</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="528" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="182" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="230" fill="#fffef9" font-size="36" font-weight="650">功能詞</text>
+<text x="56" y="266" fill="#d4e2d4" font-size="24">約 50 個，分五組</text>
+<rect x="636" y="150" width="528" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="182" fill="#586b60" font-size="22">02</text>
+<text x="656" y="230" fill="#193732" font-size="36" font-weight="650">對照閱讀</text>
+<text x="656" y="266" fill="#586b60" font-size="24">熟悉小說中英對看</text>
+<rect x="36" y="300" width="528" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="332" fill="#586b60" font-size="22">03</text>
+<text x="56" y="380" fill="#193732" font-size="36" font-weight="650">童書報紙</text>
+<text x="56" y="416" fill="#586b60" font-size="24">語序與高頻詞</text>
+<rect x="636" y="300" width="528" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="332" fill="#586b60" font-size="22">04</text>
+<text x="656" y="380" fill="#193732" font-size="36" font-weight="650">替換造句</text>
+<text x="656" y="416" fill="#586b60" font-size="24">換時間、人物、連接詞</text>
+<rect x="36" y="450" width="528" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="482" fill="#586b60" font-size="22">05</text>
+<text x="56" y="530" fill="#193732" font-size="36" font-weight="650">防錯閉環</text>
+<text x="56" y="566" fill="#586b60" font-size="24">自造、核對、重說</text>
+<rect x="636" y="450" width="528" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="482" fill="#586b60" font-size="22">06</text>
+<text x="656" y="530" fill="#193732" font-size="36" font-weight="650">固定搭配</text>
+<text x="656" y="566" fill="#586b60" font-size="24">chunks 整組替換</text>
+<path d="M564 215H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<path d="M564 365H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<path d="M564 515H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<path d="M900 280V292H300V300" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<path d="M900 430V442H300V450" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<text x="36" y="615" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明；影片數字為講者口述</text>
+</svg>

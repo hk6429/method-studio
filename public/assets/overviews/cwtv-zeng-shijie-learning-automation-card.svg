@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="cwtv-zeng-shijie-learning-automation-title cwtv-zeng-shijie-learning-automation-desc"><title id="cwtv-zeng-shijie-learning-automation-title">把基礎練到自動化的家庭方法</title><desc id="cwtv-zeng-shijie-learning-automation-desc">找起點、練自動化、限時比自己、有意義重複、補先備知識、累積小成功。</desc>
+<defs><marker id="cwtv-zeng-shijie-learning-automation-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">親子天下 Podcast · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">先做得到，再自動化</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<path d="M268 215H283" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<path d="M268 365H283" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<path d="M516 215H531" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<path d="M516 365H531" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<path d="M648 280V289H152V299" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cwtv-zeng-shijie-learning-automation-arrow)"/>
+<rect x="36" y="150" width="232" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="180" fill="#d4e2d4" font-size="20">01</text>
+<text x="56" y="234" fill="#fffef9" font-size="30" font-weight="650">找起點</text>
+<rect x="284" y="150" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="304" y="180" fill="#586b60" font-size="20">02</text>
+<text x="304" y="234" fill="#193732" font-size="30" font-weight="650">練自動化</text>
+<rect x="532" y="150" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="180" fill="#586b60" font-size="20">03</text>
+<text x="552" y="234" fill="#193732" font-size="30" font-weight="650">限時比自己</text>
+<rect x="36" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="330" fill="#586b60" font-size="20">04</text>
+<text x="56" y="384" fill="#193732" font-size="30" font-weight="650">有意義重複</text>
+<rect x="284" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="304" y="330" fill="#586b60" font-size="20">05</text>
+<text x="304" y="384" fill="#193732" font-size="30" font-weight="650">補先備知識</text>
+<rect x="532" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="330" fill="#586b60" font-size="20">06</text>
+<text x="552" y="384" fill="#193732" font-size="30" font-weight="650">累積小成功</text>
+<text x="36" y="462" fill="#586b60" font-size="20">小成功累積後，再把難度往上調一點</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="ai-lazy-ep493-claude-code-ship-title ai-lazy-ep493-claude-code-ship-desc"><title id="ai-lazy-ep493-claude-code-ship-title">/ship 上線流程</title><desc id="ai-lazy-ep493-claude-code-ship-desc">寫完功能、/ship 送出、自動審查、看守修正，最後由人按下合併。</desc>
+<defs><marker id="ai-lazy-ep493-claude-code-ship-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/><text x="48" y="60" fill="#586b60" font-size="26">/ship · 編輯整理</text><text x="48" y="116" fill="#193732" font-size="44" font-weight="650">AI 跑送件補件，人按合併</text><path d="M48 144H1152" stroke="#bdcbbb"/><rect x="48" y="200" width="304" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="66" y="230" fill="#586b60" font-size="20">01</text>
+<text x="66" y="286.8" fill="#193732" font-size="36" font-weight="650">寫完功能</text>
+<text x="66" y="326" fill="#586b60" font-size="18">先看過檔案</text><rect x="448" y="200" width="304" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="466" y="230" fill="#586b60" font-size="20">02</text>
+<text x="466" y="286.8" fill="#193732" font-size="36" font-weight="650">/ship 送出</text>
+<text x="466" y="326" fill="#586b60" font-size="18">commit、開 PR</text><rect x="848" y="200" width="304" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="866" y="230" fill="#586b60" font-size="20">03</text>
+<text x="866" y="286.8" fill="#193732" font-size="36" font-weight="650">自動審查</text>
+<text x="866" y="326" fill="#586b60" font-size="18">紅、黃、既有問題</text><rect x="248" y="400" width="304" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="266" y="430" fill="#586b60" font-size="20">04</text>
+<text x="266" y="486.8" fill="#193732" font-size="36" font-weight="650">看守修正</text>
+<text x="266" y="526" fill="#586b60" font-size="18">最長盯七天</text><rect x="648" y="400" width="304" height="140" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="666" y="430" fill="#d4e2d4" font-size="20">05</text>
+<text x="666" y="486.8" fill="#fffef9" font-size="36" font-weight="650">人按合併</text>
+<text x="666" y="526" fill="#d4e2d4" font-size="18">至少一人批准</text><path d="M352 270H446" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep493-claude-code-ship-arrow)"/><path d="M752 270H846" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep493-claude-code-ship-arrow)"/><path d="M1000 340V370H400V398" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep493-claude-code-ship-arrow)"/><path d="M552 470H646" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep493-claude-code-ship-arrow)"/><text x="48" y="610" fill="#586b60" font-size="24">合併規則：至少一人批准；新 commit 後舊批准失效；關閉自動合併</text></svg>
