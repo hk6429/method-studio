@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="brain-barry-farber-25-languages-title brain-barry-farber-25-languages-desc"><title id="brain-barry-farber-25-languages-title">多軌進攻：碎片時間學語言</title><desc id="brain-barry-farber-25-languages-desc">前五章文法 → 讀真實文章 → 荒謬聯想 → 零碎複習；每天換新文章再來一輪。</desc>
+<defs><marker id="brain-barry-farber-25-languages-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">Barry Farber · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">多軌進攻，用碎片時間學語言</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M564 248H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-barry-farber-25-languages-arrow)"/>
+<path d="M564 466H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-barry-farber-25-languages-arrow)"/>
+<path d="M900 336V354H300V378" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-barry-farber-25-languages-arrow)"/>
+<rect x="36" y="160" width="528" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="241" fill="#fffef9" font-size="38" font-weight="650">前五章文法</text>
+<text x="56" y="278" fill="#d4e2d4" font-size="27">語序、時態、介系詞</text>
+<rect x="636" y="160" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="195" fill="#586b60" font-size="22">02</text>
+<text x="656" y="241" fill="#193732" font-size="38" font-weight="650">讀真實文章</text>
+<text x="656" y="278" fill="#586b60" font-size="27">鉛筆畫線、做口袋卡</text>
+<rect x="36" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="22">03</text>
+<text x="56" y="459" fill="#193732" font-size="38" font-weight="650">荒謬聯想</text>
+<text x="56" y="496" fill="#586b60" font-size="27">為難字編誇張畫面</text>
+<rect x="636" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="413" fill="#586b60" font-size="22">04</text>
+<text x="656" y="459" fill="#193732" font-size="38" font-weight="650">零碎複習</text>
+<text x="656" y="496" fill="#586b60" font-size="27">等候時掏出卡片</text>
+<text x="36" y="591" fill="#586b60" font-size="23">每天換一篇新文章，再來一輪</text>
+<text x="36" y="625" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>

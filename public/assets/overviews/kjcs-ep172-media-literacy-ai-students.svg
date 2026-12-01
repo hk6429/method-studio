@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="kjcs-ep172-media-literacy-ai-students-title kjcs-ep172-media-literacy-ai-students-desc"><title id="kjcs-ep172-media-literacy-ai-students-title">停看問查負責：媒體素養五個動作</title><desc id="kjcs-ep172-media-literacy-ai-students-desc">停、看、問、查、負責；查證不足時回頭再問，最後決定是否轉傳。</desc>
+<defs><marker id="kjcs-ep172-media-literacy-ai-students-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">EP172 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">轉傳之前，先走五個動作</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M244 300H264" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep172-media-literacy-ai-students-arrow)"/>
+<rect x="36" y="200" width="208" height="200" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="52" y="240" fill="#d4e2d4" font-size="23">01</text>
+<text x="52" y="312" fill="#fffef9" font-size="64" font-weight="650">停</text>
+<text x="52" y="365" fill="#d4e2d4" font-size="21">先問為何急著信</text>
+<path d="M472 300H492" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep172-media-literacy-ai-students-arrow)"/>
+<rect x="264" y="200" width="208" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="280" y="240" fill="#586b60" font-size="23">02</text>
+<text x="280" y="312" fill="#193732" font-size="64" font-weight="650">看</text>
+<text x="280" y="365" fill="#586b60" font-size="21">分清內容類型</text>
+<path d="M700 300H720" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep172-media-literacy-ai-students-arrow)"/>
+<rect x="492" y="200" width="208" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="508" y="240" fill="#586b60" font-size="23">03</text>
+<text x="508" y="312" fill="#193732" font-size="64" font-weight="650">問</text>
+<text x="508" y="365" fill="#586b60" font-size="21">誰做的、誰受益</text>
+<path d="M928 300H948" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep172-media-literacy-ai-students-arrow)"/>
+<rect x="720" y="200" width="208" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="736" y="240" fill="#586b60" font-size="23">04</text>
+<text x="736" y="312" fill="#193732" font-size="64" font-weight="650">查</text>
+<text x="736" y="365" fill="#586b60" font-size="21">溯源、事實與推論</text>
+<rect x="948" y="200" width="208" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="964" y="240" fill="#586b60" font-size="23">05</text>
+<text x="964" y="312" fill="#193732" font-size="46" font-weight="650">負責</text>
+<text x="964" y="365" fill="#586b60" font-size="21">轉傳會影響誰</text>
+<path d="M816 400V430H494V412" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep172-media-literacy-ai-students-arrow)"/>
+<text x="36" y="500" fill="#193732" font-size="28">查不到來源，就回到「問」再追一次</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">做完再決定：轉傳、更正，或不轉</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="small-talk-ep710-talent-meaning-title small-talk-ep710-talent-meaning-desc"><title id="small-talk-ep710-talent-meaning-title">找到相對天賦的六步</title><desc id="small-talk-ep710-talent-meaning-desc">換定義 → 看回饋 → 疊能力 → 先選天賦 → 拆解 → 下場試。</desc>
+<defs><marker id="small-talk-ep710-talent-meaning-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">大人學 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">先找相對天賦，再下場試</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="150" width="424" height="76" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="46" y="196" fill="#d4e2d4" font-size="21">01</text>
+<text x="86" y="184" fill="#fffef9" font-size="28" font-weight="650">換定義</text>
+<text x="86" y="212" fill="#d4e2d4" font-size="19">找相對天賦</text>
+<path d="M240 226V242" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep710-talent-meaning-arrow)"/>
+<rect x="28" y="244" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="290" fill="#586b60" font-size="21">02</text>
+<text x="86" y="278" fill="#193732" font-size="28" font-weight="650">看回饋</text>
+<text x="86" y="306" fill="#586b60" font-size="19">稱讚、求助、專注</text>
+<path d="M240 320V336" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep710-talent-meaning-arrow)"/>
+<rect x="28" y="338" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="384" fill="#586b60" font-size="21">03</text>
+<text x="86" y="372" fill="#193732" font-size="28" font-weight="650">疊能力</text>
+<text x="86" y="400" fill="#586b60" font-size="19">兩三項前 25%</text>
+<path d="M240 414V430" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep710-talent-meaning-arrow)"/>
+<rect x="28" y="432" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="478" fill="#586b60" font-size="21">04</text>
+<text x="86" y="466" fill="#193732" font-size="28" font-weight="650">先選天賦</text>
+<text x="86" y="494" fill="#586b60" font-size="19">練熟再看熱情</text>
+<path d="M240 508V524" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep710-talent-meaning-arrow)"/>
+<rect x="28" y="526" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="572" fill="#586b60" font-size="21">05</text>
+<text x="86" y="560" fill="#193732" font-size="28" font-weight="650">拆解</text>
+<text x="86" y="588" fill="#586b60" font-size="19">不喜歡≠沒天賦</text>
+<path d="M240 602V618" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep710-talent-meaning-arrow)"/>
+<rect x="28" y="620" width="424" height="76" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="666" fill="#586b60" font-size="21">06</text>
+<text x="86" y="654" fill="#193732" font-size="28" font-weight="650">下場試</text>
+<text x="86" y="682" fill="#586b60" font-size="19">研究兩三成就去</text>
+<text x="28" y="741" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+<text x="28" y="775" fill="#586b60" font-size="19">用結果修正判斷，再回到「看回饋」</text>
+</svg>

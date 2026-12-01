@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="title desc"><title id="title">聰明用 AI 的五個動作</title><desc id="desc">自製工具 → 拉高品質 → 代理盯看 → 外包跑腿 → 點子自己出；構想與判斷留給自己。</desc>
+<defs><marker id="paul-lipsky-five-genius-ai-uses-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">AI 分工 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">點子留給自己，其餘分工</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="150" width="424" height="96" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="185" fill="#d4e2d4" font-size="20">01</text>
+<text x="48" y="210" fill="#fffef9" font-size="28" font-weight="650">自製工具</text>
+<text x="48" y="234" fill="#d4e2d4" font-size="19">先做再決定付費</text>
+<path d="M240 246V260" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<rect x="28" y="262" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="297" fill="#586b60" font-size="20">02</text>
+<text x="48" y="322" fill="#193732" font-size="28" font-weight="650">拉高品質</text>
+<text x="48" y="346" fill="#586b60" font-size="19">挑工具、學會再產出</text>
+<path d="M240 358V372" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<rect x="28" y="374" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="409" fill="#586b60" font-size="20">03</text>
+<text x="48" y="434" fill="#193732" font-size="28" font-weight="650">代理盯看</text>
+<text x="48" y="458" fill="#586b60" font-size="19">只在需要你時通知</text>
+<path d="M240 470V484" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<rect x="28" y="486" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="521" fill="#586b60" font-size="20">04</text>
+<text x="48" y="546" fill="#193732" font-size="28" font-weight="650">外包跑腿</text>
+<text x="48" y="570" fill="#586b60" font-size="19">打電話、查訂閱</text>
+<path d="M240 582V596" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<rect x="28" y="598" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="633" fill="#586b60" font-size="20">05</text>
+<text x="48" y="658" fill="#193732" font-size="28" font-weight="650">點子自己出</text>
+<text x="48" y="682" fill="#586b60" font-size="19">AI 只挑漏洞</text>
+<text x="28" y="741" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+<text x="28" y="775" fill="#586b60" font-size="19">付款、刪除與對外回覆，仍由自己最後確認</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="cole-medin-claude-code-computer-use-skill-title cole-medin-claude-code-computer-use-skill-desc"><title id="cole-medin-claude-code-computer-use-skill-title">用 coding agent 驅動螢幕的五步方法</title><desc id="cole-medin-claude-code-computer-use-skill-desc">判斷是否需要螢幕控制，交代任務並驗證環境，照找窗、截圖、聚焦、操作的迴圈執行，把踩雷寫成規則與腳本，最後只用在簡單任務並由人接手。</desc>
+<defs><marker id="cole-medin-claude-code-computer-use-skill-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">DRIVE SCREEN · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">讓 coding agent 開電腦，先問值不值得</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M396 250H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<path d="M780 250H804" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<path d="M984 340V355H216V370" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<path d="M396 460H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<rect x="36" y="160" width="360" height="180" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="248" fill="#fffef9" font-size="38" font-weight="650">判斷</text>
+<text x="56" y="295" fill="#d4e2d4" font-size="25">真的需要控制螢幕嗎</text>
+<rect x="420" y="160" width="360" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="440" y="195" fill="#586b60" font-size="23">02</text>
+<text x="440" y="248" fill="#193732" font-size="38" font-weight="650">交代</text>
+<text x="440" y="295" fill="#586b60" font-size="25">一句任務，先驗環境</text>
+<rect x="804" y="160" width="360" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="824" y="195" fill="#586b60" font-size="23">03</text>
+<text x="824" y="248" fill="#193732" font-size="38" font-weight="650">控制迴圈</text>
+<text x="824" y="295" fill="#586b60" font-size="24">找窗→截圖→聚焦→操作</text>
+<rect x="36" y="370" width="360" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="405" fill="#586b60" font-size="23">04</text>
+<text x="56" y="458" fill="#193732" font-size="38" font-weight="650">變規則</text>
+<text x="56" y="505" fill="#586b60" font-size="25">踩雷寫成規則與腳本</text>
+<rect x="420" y="370" width="360" height="180" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="440" y="405" fill="#586b60" font-size="23">05</text>
+<text x="440" y="458" fill="#193732" font-size="38" font-weight="650">留人接手</text>
+<text x="440" y="505" fill="#586b60" font-size="25">簡單任務，人保有決定權</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明；影片稱 Mac、Linux、Windows 皆測過</text>
+<text x="36" y="625" fill="#586b60" font-size="23">螢幕控制最慢也最不可靠，能用瀏覽器自動化就不用它</text>
+</svg>

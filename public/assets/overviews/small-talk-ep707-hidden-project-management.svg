@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="small-talk-ep707-hidden-project-management-title small-talk-ep707-hidden-project-management-desc"><title id="small-talk-ep707-hidden-project-management-title">沒有 PM 頭銜也能做的專案管理</title><desc id="small-talk-ep707-hidden-project-management-desc">認出專案 → 拆工作 → 定責任 → 算變更 → 一頁圖表 → 預計與實際；用數字讓老闆看懂。</desc>
+<defs><marker id="small-talk-ep707-hidden-project-management-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">大人的 SMALL TALK EP707 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">把「很趕」變成一頁數字</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="352" height="190" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="198" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="260" fill="#fffef9" font-size="38" font-weight="650">認出專案</text>
+<text x="56" y="310" fill="#d4e2d4" font-size="26">有起迄、有目標</text>
+<path d="M388 255H438" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep707-hidden-project-management-arrow)"/>
+<rect x="440" y="160" width="352" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="460" y="198" fill="#586b60" font-size="23">02</text>
+<text x="460" y="260" fill="#193732" font-size="38" font-weight="650">拆工作</text>
+<text x="460" y="310" fill="#586b60" font-size="26">全部攤開、標依賴</text>
+<path d="M792 255H842" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep707-hidden-project-management-arrow)"/>
+<rect x="844" y="160" width="352" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="864" y="198" fill="#586b60" font-size="23">03</text>
+<text x="864" y="260" fill="#193732" font-size="38" font-weight="650">定責任</text>
+<text x="864" y="310" fill="#586b60" font-size="26">每項一位負責人</text>
+<rect x="36" y="390" width="352" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="428" fill="#586b60" font-size="23">04</text>
+<text x="56" y="490" fill="#193732" font-size="38" font-weight="650">算變更</text>
+<text x="56" y="540" fill="#586b60" font-size="26">先分析再列選項</text>
+<path d="M388 485H438" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep707-hidden-project-management-arrow)"/>
+<rect x="440" y="390" width="352" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="460" y="428" fill="#586b60" font-size="23">05</text>
+<text x="460" y="490" fill="#193732" font-size="38" font-weight="650">一頁圖表</text>
+<text x="460" y="540" fill="#586b60" font-size="26">用數字取代很趕</text>
+<path d="M792 485H842" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep707-hidden-project-management-arrow)"/>
+<rect x="844" y="390" width="352" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="864" y="428" fill="#586b60" font-size="23">06</text>
+<text x="864" y="490" fill="#193732" font-size="38" font-weight="650">預計與實際</text>
+<text x="864" y="540" fill="#586b60" font-size="26">兩欄落差表</text>
+<path d="M1020 350V370H212V388" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep707-hidden-project-management-arrow)"/>
+<text x="36" y="625" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>

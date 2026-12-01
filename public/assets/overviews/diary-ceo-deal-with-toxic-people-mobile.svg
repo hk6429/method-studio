@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="diary-ceo-deal-with-toxic-people-title diary-ceo-deal-with-toxic-people-desc"><title id="diary-ceo-deal-with-toxic-people-title">應對難相處的人：五個動作</title><desc id="diary-ceo-deal-with-toxic-people-desc">立規則 → 限權力 → 給獎勵 → 共同身分 → 文字紀錄；有安全疑慮時尋求協助。</desc>
+<defs><marker id="diary-ceo-deal-with-toxic-people-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">The Diary Of A CEO · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">先用規則與紀錄保護自己</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="148" width="424" height="100" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="182" fill="#d4e2d4" font-size="20">01</text>
+<text x="48" y="216" fill="#fffef9" font-size="28" font-weight="650">立規則</text>
+<text x="48" y="238" fill="#d4e2d4" font-size="20">具體、公開、可檢查</text>
+<path d="M240 248V272" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-deal-with-toxic-people-arrow)"/>
+<rect x="28" y="272" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="306" fill="#586b60" font-size="20">02</text>
+<text x="48" y="340" fill="#193732" font-size="28" font-weight="650">限權力</text>
+<text x="48" y="362" fill="#586b60" font-size="20">重要決定多人確認</text>
+<path d="M240 372V396" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-deal-with-toxic-people-arrow)"/>
+<rect x="28" y="396" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="430" fill="#586b60" font-size="20">03</text>
+<text x="48" y="464" fill="#193732" font-size="28" font-weight="650">給獎勵</text>
+<text x="48" y="486" fill="#586b60" font-size="20">找雙贏，肯定好行為</text>
+<path d="M240 496V520" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-deal-with-toxic-people-arrow)"/>
+<rect x="28" y="520" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="554" fill="#586b60" font-size="20">04</text>
+<text x="48" y="588" fill="#193732" font-size="28" font-weight="650">共同身分</text>
+<text x="48" y="610" fill="#586b60" font-size="20">批評前先說共同目標</text>
+<path d="M240 620V644" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#diary-ceo-deal-with-toxic-people-arrow)"/>
+<rect x="28" y="644" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="678" fill="#586b60" font-size="20">05</text>
+<text x="48" y="712" fill="#193732" font-size="28" font-weight="650">文字紀錄</text>
+<text x="48" y="734" fill="#586b60" font-size="20">約定寫下來，細節可查</text>
+<text x="28" y="780" fill="#586b60" font-size="18">編輯整理，圖解不是成效證明</text>
+</svg>

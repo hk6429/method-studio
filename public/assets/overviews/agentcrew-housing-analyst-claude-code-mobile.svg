@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="agentcrew-housing-analyst-claude-code-mtitle agentcrew-housing-analyst-claude-code-mdesc"><title id="agentcrew-housing-analyst-claude-code-mtitle">不會寫程式也能做內部系統</title><desc id="agentcrew-housing-analyst-claude-code-mdesc">說清需求 → 排計畫 → 拆模組做 → 驗證理解 → 閉環維護；看不懂就退回重做。</desc>
+<defs><marker id="agentcrew-housing-analyst-claude-code-marrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="18">CLAUDE CODE · 編輯整理</text>
+<text x="28" y="94" fill="#193732" font-size="30" font-weight="650">不會寫程式也能做內部系統</text>
+<path d="M28 116H452" stroke="#bdcbbb"/>
+<rect x="28" y="140" width="424" height="86" rx="8" fill="#193732" stroke="#bdcbbb"/>
+<text x="46" y="174" fill="#d4e2d4" font-size="18">01</text>
+<text x="92" y="180" fill="#fffef9" font-size="30" font-weight="650">說清需求</text>
+<text x="92" y="208" fill="#d4e2d4" font-size="16">誰用、解決什麼</text>
+<path d="M240 230V254" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#agentcrew-housing-analyst-claude-code-marrow)"/>
+<rect x="28" y="258" width="424" height="86" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="292" fill="#586b60" font-size="18">02</text>
+<text x="92" y="298" fill="#193732" font-size="30" font-weight="650">排計畫</text>
+<text x="92" y="326" fill="#586b60" font-size="16">架構＋提示詞順序</text>
+<path d="M240 348V372" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#agentcrew-housing-analyst-claude-code-marrow)"/>
+<rect x="28" y="376" width="424" height="86" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="410" fill="#586b60" font-size="18">03</text>
+<text x="92" y="416" fill="#193732" font-size="30" font-weight="650">拆模組做</text>
+<text x="92" y="444" fill="#586b60" font-size="16">一次一個功能</text>
+<path d="M240 466V490" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#agentcrew-housing-analyst-claude-code-marrow)"/>
+<rect x="28" y="494" width="424" height="86" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="528" fill="#586b60" font-size="18">04</text>
+<text x="92" y="534" fill="#193732" font-size="30" font-weight="650">驗證理解</text>
+<text x="92" y="562" fill="#586b60" font-size="16">講得出來源與算法</text>
+<path d="M240 584V608" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#agentcrew-housing-analyst-claude-code-marrow)"/>
+<rect x="28" y="612" width="424" height="86" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="646" fill="#586b60" font-size="18">05</text>
+<text x="92" y="652" fill="#193732" font-size="30" font-weight="650">閉環維護</text>
+<text x="92" y="680" fill="#586b60" font-size="16">自動更新＋健檢</text>
+<text x="28" y="760" fill="#586b60" font-size="18">看不懂 → 退回上一步重做</text>
+</svg>

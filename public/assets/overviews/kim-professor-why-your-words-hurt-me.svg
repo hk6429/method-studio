@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="kim-professor-why-your-words-hurt-me-title kim-professor-why-your-words-hurt-me-desc"><title id="kim-professor-why-your-words-hurt-me-title">被家人一句話刺痛時的四步</title><desc id="kim-professor-why-your-words-hurt-me-desc">分開事實與詮釋 → 找出需要 → 觀察感受需要請求 → 請求與界線；用三行紀錄找出自己的模式。</desc>
+<defs><marker id="kim-professor-why-your-words-hurt-me-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">非暴力溝通 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">被刺痛時，先拆話再開口</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M564 248H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kim-professor-why-your-words-hurt-me-arrow)"/>
+<path d="M564 466H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kim-professor-why-your-words-hurt-me-arrow)"/>
+<path d="M900 336V354H300V368" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kim-professor-why-your-words-hurt-me-arrow)"/>
+<rect x="36" y="160" width="528" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">分開事實與詮釋</text>
+<text x="56" y="310" fill="#d4e2d4" font-size="27">他說的／我聽成的</text>
+<rect x="636" y="160" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="195" fill="#586b60" font-size="23">02</text>
+<text x="656" y="245" fill="#193732" font-size="38" font-weight="650">找出背後需要</text>
+<text x="656" y="310" fill="#586b60" font-size="27">我真正想要什麼</text>
+<rect x="36" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">03</text>
+<text x="56" y="463" fill="#193732" font-size="38" font-weight="650">四句話表達</text>
+<text x="56" y="528" fill="#586b60" font-size="27">觀察、感受、需要、請求</text>
+<rect x="636" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="413" fill="#586b60" font-size="23">04</text>
+<text x="656" y="463" fill="#193732" font-size="38" font-weight="650">請求與界線</text>
+<text x="656" y="528" fill="#586b60" font-size="27">可被拒絕；不合理就設界線</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">每次刺痛後寫三行：他說的、我的解讀、我想要的</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="kjcs-ep173-ai-fact-check-names-places-title kjcs-ep173-ai-fact-check-names-places-desc"><title id="kjcs-ep173-ai-fact-check-names-places-title">地名人名大偵探：用 AI 做真假對照</title><desc id="kjcs-ep173-ai-fact-check-names-places-desc">引發好奇 → 真假雙版本 → 並排比較 → 查第一手 → 比較工具 → 證據說話；證據鏈有缺口就回頭查來源。</desc>
+<defs><marker id="kjcs-ep173-ai-fact-check-names-places-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">謙懿科技 EP173 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">先懷疑，再查證：地名真假對照</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="352" height="170" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="186" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="248" fill="#fffef9" font-size="38" font-weight="650">引發好奇</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="24">一真一假，先猜</text>
+<path d="M392 235H422" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep173-ai-fact-check-names-places-arrow)"/>
+<rect x="424" y="150" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="186" fill="#586b60" font-size="23">02</text>
+<text x="444" y="248" fill="#193732" font-size="38" font-weight="650">真假雙版本</text>
+<text x="444" y="292" fill="#586b60" font-size="24">標註「AI 模擬」</text>
+<path d="M780 235H810" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep173-ai-fact-check-names-places-arrow)"/>
+<rect x="812" y="150" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="186" fill="#586b60" font-size="23">03</text>
+<text x="832" y="248" fill="#193732" font-size="38" font-weight="650">並排比較</text>
+<text x="832" y="292" fill="#586b60" font-size="24">圈出可疑細節</text>
+<rect x="36" y="350" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="386" fill="#586b60" font-size="23">04</text>
+<text x="56" y="448" fill="#193732" font-size="38" font-weight="650">查第一手</text>
+<text x="56" y="492" fill="#586b60" font-size="24">原始檔、區誌、多方</text>
+<path d="M392 435H422" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep173-ai-fact-check-names-places-arrow)"/>
+<rect x="424" y="350" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="386" fill="#586b60" font-size="23">05</text>
+<text x="444" y="448" fill="#193732" font-size="38" font-weight="650">比較工具</text>
+<text x="444" y="492" fill="#586b60" font-size="24">逐段驗證證據鏈</text>
+<path d="M780 435H810" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep173-ai-fact-check-names-places-arrow)"/>
+<rect x="812" y="350" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="386" fill="#586b60" font-size="23">06</text>
+<text x="832" y="448" fill="#193732" font-size="38" font-weight="650">證據說話</text>
+<text x="832" y="492" fill="#586b60" font-size="24">有多少證據說多少話</text>
+<path d="M988 520V536H212V524" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kjcs-ep173-ai-fact-check-names-places-arrow)"/>
+<text x="36" y="590" fill="#586b60" font-size="23">證據鏈有缺口，就回頭查來源；假版本標註「AI 模擬」，只用於教學辨證</text>
+<text x="36" y="624" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>
