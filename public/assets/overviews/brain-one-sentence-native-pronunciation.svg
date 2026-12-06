@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="brain-one-sentence-native-pronunciation-title brain-one-sentence-native-pronunciation-desc"><title id="brain-one-sentence-native-pronunciation-title">單句發音練習循環</title><desc id="brain-one-sentence-native-pronunciation-desc">挑一句、三級評價、聽示範、模仿、收回饋；還不夠自然就回到聽示範，達標再換下一句。</desc>
+<defs><marker id="brain-one-sentence-native-pronunciation-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">英文口說 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">只練一句，把發音磨自然</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M400 248H440" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-one-sentence-native-pronunciation-arrow)"/>
+<rect x="36" y="160" width="360" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="36" font-weight="650">挑一句</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="25">日常、短、有原聲</text>
+<path d="M808 248H848" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-one-sentence-native-pronunciation-arrow)"/>
+<rect x="444" y="160" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="464" y="195" fill="#586b60" font-size="23">02</text>
+<text x="464" y="245" fill="#193732" font-size="36" font-weight="650">三級評價</text>
+<text x="464" y="292" fill="#586b60" font-size="25">設定目標</text>
+<rect x="852" y="160" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="872" y="195" fill="#586b60" font-size="23">03</text>
+<text x="872" y="245" fill="#193732" font-size="36" font-weight="650">聽示範</text>
+<text x="872" y="292" fill="#586b60" font-size="25">節奏、重音、音高</text>
+<path d="M400 466H440" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-one-sentence-native-pronunciation-arrow)"/>
+<rect x="36" y="378" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">04</text>
+<text x="56" y="463" fill="#193732" font-size="36" font-weight="650">模仿</text>
+<text x="56" y="510" fill="#586b60" font-size="25">錄下自己的版本</text>
+<path d="M808 466H848" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-one-sentence-native-pronunciation-arrow)"/>
+<rect x="444" y="378" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="464" y="413" fill="#586b60" font-size="23">05</text>
+<text x="464" y="463" fill="#193732" font-size="36" font-weight="650">收回饋</text>
+<text x="464" y="510" fill="#586b60" font-size="25">母語者或 AI 教練</text>
+<rect x="852" y="378" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="872" y="413" fill="#586b60" font-size="23">06</text>
+<text x="872" y="463" fill="#193732" font-size="36" font-weight="650">換下一句</text>
+<text x="872" y="510" fill="#586b60" font-size="25">同句練二到三天</text>
+<path d="M1032 338V357H216V376" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-one-sentence-native-pronunciation-arrow)"/>
+<text x="36" y="610" fill="#586b60" font-size="22">還不夠自然，就回到「聽示範」再模仿；達標才換句。</text>
+</svg>

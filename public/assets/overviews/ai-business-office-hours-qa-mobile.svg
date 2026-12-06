@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="m-t m-d"><title id="m-t">AI 接案起步五步</title><desc id="m-d">練工具 → 免費第一案 → 作品與低價 → 經營熟客 → 月費合作；客人滿意再追加。</desc>
+<defs><marker id="m-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">AI 接案 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">熟人第一案到月費合作</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="148" width="424" height="100" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="44" y="177" fill="#d4e2d4" font-size="19">01</text>
+<text x="44" y="217" fill="#fffef9" font-size="28" font-weight="650">練工具</text>
+<text x="44" y="249" fill="#d4e2d4" font-size="18">三個可展示小成品</text>
+<path d="M240 248V268" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#m-arrow)"/>
+<rect x="28" y="270" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="299" fill="#586b60" font-size="19">02</text>
+<text x="44" y="339" fill="#193732" font-size="28" font-weight="650">免費第一案</text>
+<text x="44" y="371" fill="#586b60" font-size="18">熟人、前後對比</text>
+<path d="M240 370V390" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#m-arrow)"/>
+<rect x="28" y="392" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="421" fill="#586b60" font-size="19">03</text>
+<text x="44" y="461" fill="#193732" font-size="28" font-weight="650">作品與低價</text>
+<text x="44" y="493" fill="#586b60" font-size="18">接案平台、早期優惠</text>
+<path d="M240 492V512" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#m-arrow)"/>
+<rect x="28" y="514" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="543" fill="#586b60" font-size="19">04</text>
+<text x="44" y="583" fill="#193732" font-size="28" font-weight="650">經營熟客</text>
+<text x="44" y="615" fill="#586b60" font-size="18">四到五位、不追大企業</text>
+<path d="M240 614V634" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#m-arrow)"/>
+<rect x="28" y="636" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="665" fill="#586b60" font-size="19">05</text>
+<text x="44" y="705" fill="#193732" font-size="28" font-weight="650">月費合作</text>
+<text x="44" y="737" fill="#586b60" font-size="18">建置費＋每月維護</text>
+<text x="28" y="776" fill="#586b60" font-size="18">圖解為編輯整理，並非收入或成效證明</text>
+</svg>

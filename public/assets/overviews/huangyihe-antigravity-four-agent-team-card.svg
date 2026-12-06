@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="huangyihe-antigravity-four-agent-team-title huangyihe-antigravity-four-agent-team-desc"><title id="huangyihe-antigravity-four-agent-team-title">四個 AI 代理串成有把關的團隊</title><desc id="huangyihe-antigravity-four-agent-team-desc">規劃與執行分開 → 固定角色 → 開 issue → 平行研究 → 交叉比對 → 寫成自己的系統。</desc>
+<defs><marker id="huangyihe-antigravity-four-agent-team-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AGENT TEAM · 編輯整理</text>
+<text x="36" y="96" fill="#193732" font-size="34" font-weight="650">四個代理，分工把關</text>
+<path d="M36 114H764" stroke="#bdcbbb"/>
+<rect x="36" y="134" width="336" height="96" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="164" fill="#d4e2d4" font-size="20">01</text>
+<text x="56" y="204" fill="#fffef9" font-size="28" font-weight="650">規劃與執行分開</text>
+<rect x="428" y="134" width="336" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="448" y="164" fill="#586b60" font-size="20">02</text>
+<text x="448" y="204" fill="#193732" font-size="28" font-weight="650">固定角色</text>
+<rect x="36" y="244" width="336" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="274" fill="#586b60" font-size="20">03</text>
+<text x="56" y="314" fill="#193732" font-size="28" font-weight="650">開 issue</text>
+<rect x="428" y="244" width="336" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="448" y="274" fill="#586b60" font-size="20">04</text>
+<text x="448" y="314" fill="#193732" font-size="28" font-weight="650">平行研究</text>
+<rect x="36" y="354" width="336" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="384" fill="#586b60" font-size="20">05</text>
+<text x="56" y="424" fill="#193732" font-size="28" font-weight="650">交叉比對</text>
+<rect x="428" y="354" width="336" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="448" y="384" fill="#586b60" font-size="20">06</text>
+<text x="448" y="424" fill="#193732" font-size="28" font-weight="650">寫成自己的系統</text>
+</svg>

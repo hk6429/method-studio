@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="tina-huang-raspberry-pi-local-ai-memory-title tina-huang-raspberry-pi-local-ai-memory-desc"><title id="tina-huang-raspberry-pi-local-ai-memory-title">本地 AI 記憶庫五步法</title><desc id="tina-huang-raspberry-pi-local-ai-memory-desc">認清風險 → 備齊工具 → 匯入記憶 → 本地查詢 → 排程共用。</desc>
+<defs><marker id="tina-huang-raspberry-pi-local-ai-memory-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">Tina Huang · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">本地 AI 記憶庫</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<path d="M169 270H183" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-raspberry-pi-local-ai-memory-arrow)"/>
+<rect x="36" y="170" width="132" height="200" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="204" fill="#d4e2d4" font-size="20">01</text>
+<text x="48" y="270" fill="#fffef9" font-size="24" font-weight="650">認清風險</text>
+<path d="M318 270H332" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-raspberry-pi-local-ai-memory-arrow)"/>
+<rect x="185" y="170" width="132" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="197" y="204" fill="#586b60" font-size="20">02</text>
+<text x="197" y="270" fill="#193732" font-size="24" font-weight="650">備齊工具</text>
+<path d="M467 270H481" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-raspberry-pi-local-ai-memory-arrow)"/>
+<rect x="334" y="170" width="132" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="346" y="204" fill="#586b60" font-size="20">03</text>
+<text x="346" y="270" fill="#193732" font-size="24" font-weight="650">匯入記憶</text>
+<path d="M616 270H630" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-raspberry-pi-local-ai-memory-arrow)"/>
+<rect x="483" y="170" width="132" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="495" y="204" fill="#586b60" font-size="20">04</text>
+<text x="495" y="270" fill="#193732" font-size="24" font-weight="650">本地查詢</text>
+<rect x="632" y="170" width="132" height="200" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="644" y="204" fill="#586b60" font-size="20">05</text>
+<text x="644" y="270" fill="#193732" font-size="24" font-weight="650">排程共用</text>
+<text x="36" y="430" fill="#586b60" font-size="22">圖解為編輯整理，並非成效證明</text>
+</svg>

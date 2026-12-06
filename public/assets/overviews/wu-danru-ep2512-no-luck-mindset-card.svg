@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="wu-danru-ep2512-no-luck-mindset-title wu-danru-ep2512-no-luck-mindset-desc"><title id="wu-danru-ep2512-no-luck-mindset-title">不僥倖的存錢紀律</title><desc id="wu-danru-ep2512-no-luck-mindset-desc">分用途、問動機、固定存、不梭哈、每季回顧；編輯整理，非買賣建議。</desc>
+<defs><marker id="wu-danru-ep2512-no-luck-mindset-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="32" y="48" fill="#586b60" font-size="20">吳淡如 EP2512 · 編輯整理</text>
+<text x="32" y="104" fill="#193732" font-size="38" font-weight="650">不靠僥倖的存錢紀律</text>
+<path d="M32 126H768" stroke="#bdcbbb"/>
+<rect x="32" y="170" width="132" height="170" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="46" y="200" fill="#d4e2d4" font-size="16">01</text>
+<text x="46" y="250" fill="#fffef9" font-size="26" font-weight="650">分用途</text>
+<path d="M164 255H180" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#wu-danru-ep2512-no-luck-mindset-arrow)"/>
+<rect x="180" y="170" width="132" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="194" y="200" fill="#586b60" font-size="16">02</text>
+<text x="194" y="250" fill="#193732" font-size="26" font-weight="650">問動機</text>
+<path d="M312 255H328" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#wu-danru-ep2512-no-luck-mindset-arrow)"/>
+<rect x="328" y="170" width="132" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="342" y="200" fill="#586b60" font-size="16">03</text>
+<text x="342" y="250" fill="#193732" font-size="26" font-weight="650">固定存</text>
+<path d="M460 255H476" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#wu-danru-ep2512-no-luck-mindset-arrow)"/>
+<rect x="476" y="170" width="132" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="490" y="200" fill="#586b60" font-size="16">04</text>
+<text x="490" y="250" fill="#193732" font-size="26" font-weight="650">不梭哈</text>
+<path d="M608 255H624" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#wu-danru-ep2512-no-luck-mindset-arrow)"/>
+<rect x="624" y="170" width="132" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="638" y="200" fill="#586b60" font-size="16">05</text>
+<text x="638" y="250" fill="#193732" font-size="26" font-weight="650">每季回顧</text>
+<text x="32" y="400" fill="#586b60" font-size="22">眼紅先暫停，照比例存，每季回顧</text>
+<text x="32" y="440" fill="#586b60" font-size="18">非買賣建議，不含標的推薦</text>
+</svg>

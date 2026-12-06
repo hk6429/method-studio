@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="harry-lee-claude-code-video-editing-title harry-lee-claude-code-video-editing-desc"><title id="harry-lee-claude-code-video-editing-title">口播剪輯：人只做兩件事</title><desc id="harry-lee-claude-code-video-editing-desc">選開頭寫全稿 → 照稿錄並粗剪 → 審粗剪一次標記 → 完成後製 → 自查交片並存規則。</desc>
+<defs><marker id="harry-lee-claude-code-video-editing-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">李哈利 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">口播剪輯：人只做兩件事</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="170" width="140" height="220" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="50" y="204" fill="#d4e2d4" font-size="20">01</text>
+<text x="50" y="260" fill="#fffef9" font-size="22" font-weight="650">選開頭</text>
+<text x="50" y="290" fill="#fffef9" font-size="22" font-weight="650">寫全稿</text>
+<path d="M177 280H191" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-claude-code-video-editing-arrow)"/>
+<rect x="192" y="170" width="140" height="220" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="206" y="204" fill="#586b60" font-size="20">02</text>
+<text x="206" y="260" fill="#193732" font-size="22" font-weight="650">照稿錄</text>
+<text x="206" y="290" fill="#193732" font-size="22" font-weight="650">AI 粗剪</text>
+<path d="M333 280H347" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-claude-code-video-editing-arrow)"/>
+<rect x="348" y="170" width="140" height="220" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="362" y="204" fill="#586b60" font-size="20">03</text>
+<text x="362" y="260" fill="#193732" font-size="22" font-weight="650">審粗剪</text>
+<text x="362" y="290" fill="#193732" font-size="22" font-weight="650">一次標記</text>
+<path d="M489 280H503" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-claude-code-video-editing-arrow)"/>
+<rect x="504" y="170" width="140" height="220" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="518" y="204" fill="#586b60" font-size="20">04</text>
+<text x="518" y="260" fill="#193732" font-size="22" font-weight="650">完成</text>
+<text x="518" y="290" fill="#193732" font-size="22" font-weight="650">後製</text>
+<path d="M645 280H659" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-claude-code-video-editing-arrow)"/>
+<rect x="660" y="170" width="140" height="220" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="674" y="204" fill="#586b60" font-size="20">05</text>
+<text x="674" y="260" fill="#193732" font-size="22" font-weight="650">自查交片</text>
+<text x="674" y="290" fill="#193732" font-size="22" font-weight="650">存規則</text>
+<text x="36" y="440" fill="#586b60" font-size="23">審粗剪有問題 → 一次標記、一次改完</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="agentcrew-ai-wrong-four-moves-title agentcrew-ai-wrong-four-moves-desc"><title id="agentcrew-ai-wrong-four-moves-title">AI 協作四招</title><desc id="agentcrew-ai-wrong-four-moves-desc">先給目的與邊界、開工前先被訪問、看不懂要求白話、犯錯追根因並寫進規則。</desc>
+<defs><marker id="agentcrew-ai-wrong-four-moves-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AgentCrew Academy · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">把 AI 當成沒有脈絡的新同事</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M564 248H634" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#agentcrew-ai-wrong-four-moves-arrow)"/>
+<path d="M900 336V378" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#agentcrew-ai-wrong-four-moves-arrow)"/>
+<path d="M636 466H566" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#agentcrew-ai-wrong-four-moves-arrow)"/>
+<rect x="36" y="160" width="528" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">目的與邊界</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="27">先講結果，再講原因</text>
+<rect x="636" y="160" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="195" fill="#586b60" font-size="23">02</text>
+<text x="656" y="245" fill="#193732" font-size="38" font-weight="650">先訪問後放手</text>
+<text x="656" y="292" fill="#586b60" font-size="27">問清楚，再做到底</text>
+<rect x="36" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">03</text>
+<text x="56" y="463" fill="#193732" font-size="38" font-weight="650">白話驗收</text>
+<text x="56" y="510" fill="#586b60" font-size="27">看不懂就重講</text>
+<rect x="636" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="413" fill="#586b60" font-size="23">04</text>
+<text x="656" y="463" fill="#193732" font-size="38" font-weight="650">追根因寫規則</text>
+<text x="656" y="510" fill="#586b60" font-size="27">犯錯收尾不重教</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">先講目的與原因，可逆的事放手，不可逆的事先問</text>
+</svg>
