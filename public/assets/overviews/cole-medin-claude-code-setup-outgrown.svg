@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="cole-medin-claude-code-setup-outgrown-t cole-medin-claude-code-setup-outgrown-d"><title id="cole-medin-claude-code-setup-outgrown-t">定期替 Claude Code 設定做健檢</title><desc id="cole-medin-claude-code-setup-outgrown-d">盤點 → 稽核 → 重複驗證 → 四桶判斷 → 消融測試 → 保留拆小流程。</desc>
+<defs><marker id="cole-medin-claude-code-setup-outgrown-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">COLE MEDIN · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">模型變強，舊補丁就該檢查</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="528" height="124" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="184" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="228" fill="#fffef9" font-size="36" font-weight="650">盤點補丁</text>
+<text x="56" y="260" fill="#d4e2d4" font-size="24">每項設定當初補哪個缺陷</text>
+<path d="M564 212H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-setup-outgrown-arrow)"/>
+<rect x="636" y="150" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="184" fill="#586b60" font-size="22">02</text>
+<text x="656" y="228" fill="#193732" font-size="36" font-weight="650">跑 Harness Audit</text>
+<text x="656" y="260" fill="#586b60" font-size="24">內建稽核，約 5 分鐘</text>
+<rect x="36" y="298" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="332" fill="#586b60" font-size="22">03</text>
+<text x="56" y="376" fill="#193732" font-size="36" font-weight="650">重複跑幾次</text>
+<text x="56" y="408" fill="#586b60" font-size="24">只處理反覆出現的</text>
+<path d="M564 360H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-setup-outgrown-arrow)"/>
+<rect x="636" y="298" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="332" fill="#586b60" font-size="22">04</text>
+<text x="656" y="376" fill="#193732" font-size="36" font-weight="650">分四桶判斷</text>
+<text x="656" y="408" fill="#586b60" font-size="24">可移除、重調、量測、保留</text>
+<rect x="36" y="446" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="480" fill="#586b60" font-size="22">05</text>
+<text x="56" y="524" fill="#193732" font-size="36" font-weight="650">做消融測試</text>
+<text x="56" y="556" fill="#586b60" font-size="24">同一任務有／無各跑一次</text>
+<path d="M564 508H636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-setup-outgrown-arrow)"/>
+<rect x="636" y="446" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="480" fill="#586b60" font-size="22">06</text>
+<text x="656" y="524" fill="#193732" font-size="36" font-weight="650">守住拆小</text>
+<text x="656" y="556" fill="#586b60" font-size="24">細工作階段不隨建議放掉</text>
+<text x="36" y="623" fill="#586b60" font-size="23">安全、權限、驗證與專案知識不在移除之列；圖解為編輯整理，並非成效證明</text>
+</svg>

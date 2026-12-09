@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="lee-hungyi-xiaojin-ai-parents-teachers-title lee-hungyi-xiaojin-ai-parents-teachers-desc"><title id="lee-hungyi-xiaojin-ai-parents-teachers-title">把 AI agent 當孩子帶的五步</title><desc id="lee-hungyi-xiaojin-ai-parents-teachers-desc">只給目標 → 名字與目標 → 校正記憶 → 就事論事 → 回饋迴圈；不對時回到回饋。</desc>
+<defs><marker id="lee-hungyi-xiaojin-ai-parents-teachers-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="24" y="48" fill="#586b60" font-size="22">親師關鍵字 EP.112 · 編輯整理</text>
+<text x="24" y="96" fill="#193732" font-size="32" font-weight="650">只給目標，再用回饋帶好</text>
+<path d="M24 118H456" stroke="#bdcbbb"/>
+<rect x="24" y="140" width="432" height="92" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="44" y="175" fill="#d4e2d4" font-size="23">01</text>
+<text x="44" y="212" fill="#fffef9" font-size="34" font-weight="650">只給目標</text>
+<text x="274" y="212" fill="#d4e2d4" font-size="21">不先教步驟</text>
+<path d="M240 232V258" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#lee-hungyi-xiaojin-ai-parents-teachers-arrow)"/>
+<rect x="24" y="260" width="432" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="295" fill="#586b60" font-size="23">02</text>
+<text x="44" y="332" fill="#193732" font-size="34" font-weight="650">名字與目標</text>
+<text x="274" y="332" fill="#586b60" font-size="21">別讓它空白</text>
+<path d="M240 352V378" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#lee-hungyi-xiaojin-ai-parents-teachers-arrow)"/>
+<rect x="24" y="380" width="432" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="415" fill="#586b60" font-size="23">03</text>
+<text x="44" y="452" fill="#193732" font-size="34" font-weight="650">校正記憶</text>
+<text x="274" y="452" fill="#586b60" font-size="21">請它自我介紹</text>
+<path d="M240 472V498" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#lee-hungyi-xiaojin-ai-parents-teachers-arrow)"/>
+<rect x="24" y="500" width="432" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="535" fill="#586b60" font-size="23">04</text>
+<text x="44" y="572" fill="#193732" font-size="34" font-weight="650">就事論事</text>
+<text x="274" y="572" fill="#586b60" font-size="21">說哪裡不對</text>
+<path d="M240 592V618" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#lee-hungyi-xiaojin-ai-parents-teachers-arrow)"/>
+<rect x="24" y="620" width="432" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="655" fill="#586b60" font-size="23">05</text>
+<text x="44" y="692" fill="#193732" font-size="34" font-weight="650">回饋迴圈</text>
+<text x="274" y="692" fill="#586b60" font-size="21">整份成品都看</text>
+<text x="24" y="765" fill="#586b60" font-size="20">圖解為編輯整理，並非成效證明</text>
+</svg>

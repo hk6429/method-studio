@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="draw-andrew-hirenze-conversation-style-title draw-andrew-hirenze-conversation-style-desc"><title id="draw-andrew-hirenze-conversation-style-title">說話改寫六步</title><desc id="draw-andrew-hirenze-conversation-style-desc">認出說話陰影 → 改用我開頭 → 問前先補脈絡 → 輕鬆說做了什麼 → 依對象給背景 → 坦白自己的模式。</desc>
+<defs><marker id="draw-andrew-hirenze-conversation-style-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">DRAW ANDREW · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">先管第一句話，再談對錯</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="144" width="424" height="88" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="168.64" fill="#d4e2d4" font-size="18">01</text>
+<text x="48" y="195.04" fill="#fffef9" font-size="26" font-weight="650">認出說話陰影</text>
+<text x="48" y="217.92000000000002" fill="#d4e2d4" font-size="18">想贏、討肯定、想控制</text>
+<path d="M240 232V248" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-hirenze-conversation-style-arrow)"/>
+<rect x="28" y="248" width="424" height="88" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="272.64" fill="#586b60" font-size="18">02</text>
+<text x="48" y="299.04" fill="#193732" font-size="26" font-weight="650">改用「我」開頭</text>
+<text x="48" y="321.92" fill="#586b60" font-size="18">說感受與需求</text>
+<path d="M240 336V352" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-hirenze-conversation-style-arrow)"/>
+<rect x="28" y="352" width="424" height="88" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="376.64" fill="#586b60" font-size="18">03</text>
+<text x="48" y="403.04" fill="#193732" font-size="26" font-weight="650">問前先補脈絡</text>
+<text x="48" y="425.92" fill="#586b60" font-size="18">說明為何問</text>
+<path d="M240 440V456" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-hirenze-conversation-style-arrow)"/>
+<rect x="28" y="456" width="424" height="88" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="480.64" fill="#586b60" font-size="18">04</text>
+<text x="48" y="507.04" fill="#193732" font-size="26" font-weight="650">輕鬆說做了什麼</text>
+<text x="48" y="529.92" fill="#586b60" font-size="18">情緒累積前提一句</text>
+<path d="M240 544V560" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-hirenze-conversation-style-arrow)"/>
+<rect x="28" y="560" width="424" height="88" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="584.64" fill="#586b60" font-size="18">05</text>
+<text x="48" y="611.04" fill="#193732" font-size="26" font-weight="650">依對象給背景</text>
+<text x="48" y="633.92" fill="#586b60" font-size="18">目的、判準、期待</text>
+<path d="M240 648V664" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-hirenze-conversation-style-arrow)"/>
+<rect x="28" y="664" width="424" height="88" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="688.64" fill="#586b60" font-size="18">06</text>
+<text x="48" y="715.04" fill="#193732" font-size="26" font-weight="650">坦白自己的模式</text>
+<text x="48" y="737.92" fill="#586b60" font-size="18">成因加「我會試著」</text>
+<text x="28" y="780" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

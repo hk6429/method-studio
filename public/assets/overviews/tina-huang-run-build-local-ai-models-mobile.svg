@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="tina-huang-run-build-local-ai-models-title tina-huang-run-build-local-ai-models-desc"><title id="tina-huang-run-build-local-ai-models-title">本地 AI 三階段方法</title><desc id="tina-huang-run-build-local-ai-models-desc">定用途 → 選模型 → 跑起來 → 加 harness → 做產品；硬體不夠就回頭重選。</desc>
+<defs><marker id="tina-huang-run-build-local-ai-models-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">LOCAL AI · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">本地 AI 五步</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="146" width="424" height="92" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="172" fill="#d4e2d4" font-size="18">01</text>
+<text x="48" y="202" fill="#fffef9" font-size="28" font-weight="650">定用途</text>
+<text x="48" y="226" fill="#d4e2d4" font-size="19">常開？RAM 多少？</text>
+<path d="M240 238V262" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<rect x="28" y="264" width="424" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="290" fill="#586b60" font-size="18">02</text>
+<text x="48" y="320" fill="#193732" font-size="28" font-weight="650">選模型</text>
+<text x="48" y="344" fill="#586b60" font-size="19">RAM×75%÷0.6，挑 Q4</text>
+<path d="M240 356V380" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<rect x="28" y="382" width="424" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="408" fill="#586b60" font-size="18">03</text>
+<text x="48" y="438" fill="#193732" font-size="28" font-weight="650">跑起來</text>
+<text x="48" y="462" fill="#586b60" font-size="19">Ollama 下載、對話</text>
+<path d="M240 474V498" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<rect x="28" y="500" width="424" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="526" fill="#586b60" font-size="18">04</text>
+<text x="48" y="556" fill="#193732" font-size="28" font-weight="650">加 harness</text>
+<text x="48" y="580" fill="#586b60" font-size="19">工具＋記憶＝agent</text>
+<path d="M240 592V616" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<rect x="28" y="618" width="424" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="644" fill="#586b60" font-size="18">05</text>
+<text x="48" y="674" fill="#193732" font-size="28" font-weight="650">做產品</text>
+<text x="48" y="698" fill="#586b60" font-size="19">內部工具、記憶系統</text>
+<text x="28" y="775" fill="#586b60" font-size="19">圖解為編輯整理，並非成效證明</text>
+</svg>

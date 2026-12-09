@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="doac-tina-seelig-make-your-luck-title doac-tina-seelig-make-your-luck-desc"><title id="doac-tina-seelig-make-your-luck-title">運氣的六個每日槓桿</title><desc id="doac-tina-seelig-make-your-luck-desc">分機運與運氣 → 當天跟進 → 小請求 → 風險輪廓 → 失敗履歷 → 重寫人生故事，每週回頭更新。</desc>
+<defs><marker id="doac-tina-seelig-make-your-luck-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">Diary Of A CEO · Tina Seelig · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">把運氣，拆成六個可練的動作</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="528" height="120" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="182" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="226" fill="#fffef9" font-size="36" font-weight="650">分機運與運氣</text>
+<text x="56" y="258" fill="#d4e2d4" font-size="25">兩欄履歷</text>
+<rect x="636" y="150" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="182" fill="#586b60" font-size="22">02</text>
+<text x="656" y="226" fill="#193732" font-size="36" font-weight="650">當天跟進</text>
+<text x="656" y="258" fill="#586b60" font-size="25">24 小時內寄出</text>
+<rect x="36" y="290" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="322" fill="#586b60" font-size="22">03</text>
+<text x="56" y="366" fill="#193732" font-size="36" font-weight="650">小而具體的請求</text>
+<text x="56" y="398" fill="#586b60" font-size="25">五分鐘小忙＋感謝</text>
+<rect x="636" y="290" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="322" fill="#586b60" font-size="22">04</text>
+<text x="656" y="366" fill="#193732" font-size="36" font-weight="650">風險輪廓</text>
+<text x="656" y="398" fill="#586b60" font-size="25">六種風險蜘蛛圖</text>
+<rect x="36" y="430" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="462" fill="#586b60" font-size="22">05</text>
+<text x="56" y="506" fill="#193732" font-size="36" font-weight="650">失敗履歷</text>
+<text x="56" y="538" fill="#586b60" font-size="25">下次怎麼做</text>
+<rect x="636" y="430" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="462" fill="#586b60" font-size="22">06</text>
+<text x="656" y="506" fill="#193732" font-size="36" font-weight="650">重寫人生故事</text>
+<text x="656" y="538" fill="#586b60" font-size="25">舊故事的好處</text>
+<path d="M564 210H632" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#doac-tina-seelig-make-your-luck-arrow)"/>
+<path d="M564 350H632" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#doac-tina-seelig-make-your-luck-arrow)"/>
+<path d="M564 490H632" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#doac-tina-seelig-make-your-luck-arrow)"/>
+<path d="M900 270V280H300V284" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#doac-tina-seelig-make-your-luck-arrow)"/>
+<path d="M900 410V420H300V424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#doac-tina-seelig-make-your-luck-arrow)"/>
+<text x="36" y="598" fill="#586b60" font-size="22">每週回頭更新運氣履歷，再選下一個小行動</text>
+<text x="36" y="628" fill="#586b60" font-size="22">圖解為編輯整理，並非成效證明；數字皆為講者所稱</text>
+</svg>

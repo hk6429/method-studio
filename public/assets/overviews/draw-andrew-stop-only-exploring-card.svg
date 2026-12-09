@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="draw-andrew-stop-only-exploring-title draw-andrew-stop-only-exploring-desc"><title id="draw-andrew-stop-only-exploring-title">探索期六步法</title><desc id="draw-andrew-stop-only-exploring-desc">拆開不滿 → 親身去試 → 禮貌離開 → 四面向打分 → 先白紙想 → 找有回應的方向。</desc>
+<defs><marker id="draw-andrew-stop-only-exploring-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">EXPLORE · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">探索期六步法</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="224" height="120" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="54" y="182" fill="#d4e2d4" font-size="20">01</text>
+<text x="54" y="222" fill="#fffef9" font-size="28" font-weight="650">拆開不滿</text>
+<text x="54" y="254" fill="#d4e2d4" font-size="16">想離職 vs 現況不滿</text>
+<rect x="288" y="150" width="224" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="306" y="182" fill="#586b60" font-size="20">02</text>
+<text x="306" y="222" fill="#193732" font-size="28" font-weight="650">親身去試</text>
+<text x="306" y="254" fill="#586b60" font-size="16">實習、打工、換環境</text>
+<rect x="540" y="150" width="224" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="558" y="182" fill="#586b60" font-size="20">03</text>
+<text x="558" y="222" fill="#193732" font-size="28" font-weight="650">禮貌離開</text>
+<text x="558" y="254" fill="#586b60" font-size="16">留關係、能回頭</text>
+<rect x="36" y="310" width="224" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="54" y="342" fill="#586b60" font-size="20">04</text>
+<text x="54" y="382" fill="#193732" font-size="28" font-weight="650">四面向打分</text>
+<text x="54" y="414" fill="#586b60" font-size="16">財務職涯關係健康</text>
+<rect x="288" y="310" width="224" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="306" y="342" fill="#586b60" font-size="20">05</text>
+<text x="306" y="382" fill="#193732" font-size="28" font-weight="650">先白紙想</text>
+<text x="306" y="414" fill="#586b60" font-size="16">再聽別人意見</text>
+<rect x="540" y="310" width="224" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="558" y="342" fill="#586b60" font-size="20">06</text>
+<text x="558" y="382" fill="#193732" font-size="28" font-weight="650">找回應</text>
+<text x="558" y="414" fill="#586b60" font-size="16">有人需要就投入</text>
+<text x="36" y="462" fill="#586b60" font-size="18">編輯整理 · 圖解並非成效證明</text>
+</svg>

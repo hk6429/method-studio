@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="jeff-su-gemini-15-minutes-title jeff-su-gemini-15-minutes-desc"><title id="jeff-su-gemini-15-minutes-title">Gemini 日常工作流六步</title><desc id="jeff-su-gemini-15-minutes-desc">選對外殼 → 基本設定 → 總資料夾 → 主力模型 → 先訪談與側問 → 關閉隱私開關。</desc>
+<defs><marker id="jeff-su-gemini-15-minutes-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">Jeff Su · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">模型加外殼：Gemini 工作流六步</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="528" height="120" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="182.4" fill="#d4e2d4" font-size="28">01</text>
+<text x="56" y="219.6" fill="#fffef9" font-size="36" font-weight="650">選對外殼</text>
+<text x="56" y="253.2" fill="#d4e2d4" font-size="25">看能接哪些工具</text>
+<rect x="636" y="150" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="182.4" fill="#586b60" font-size="28">02</text>
+<text x="656" y="219.6" fill="#193732" font-size="36" font-weight="650">基本設定</text>
+<text x="656" y="253.2" fill="#586b60" font-size="25">版面、瀏覽器、快捷鍵</text>
+<rect x="36" y="290" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="322.4" fill="#586b60" font-size="28">03</text>
+<text x="56" y="359.6" fill="#193732" font-size="36" font-weight="650">總資料夾</text>
+<text x="56" y="393.2" fill="#586b60" font-size="25">一份 agents.md</text>
+<rect x="636" y="290" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="322.4" fill="#586b60" font-size="28">04</text>
+<text x="656" y="359.6" fill="#193732" font-size="36" font-weight="650">主力模型</text>
+<text x="656" y="393.2" fill="#586b60" font-size="25">簡單活給便宜款</text>
+<rect x="36" y="430" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="462.4" fill="#586b60" font-size="28">05</text>
+<text x="56" y="499.6" fill="#193732" font-size="36" font-weight="650">先訪談</text>
+<text x="56" y="533.2" fill="#586b60" font-size="25">Grill Me＋/btw 側問</text>
+<rect x="636" y="430" width="528" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="462.4" fill="#586b60" font-size="28">06</text>
+<text x="656" y="499.6" fill="#193732" font-size="36" font-weight="650">隱私開關</text>
+<text x="656" y="533.2" fill="#586b60" font-size="25">訓練資料與遙測</text>
+<path d="M564 210H632" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jeff-su-gemini-15-minutes-arrow)"/>
+<path d="M900 270V280H300V284" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jeff-su-gemini-15-minutes-arrow)"/>
+<path d="M564 350H632" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jeff-su-gemini-15-minutes-arrow)"/>
+<path d="M900 410V420H300V424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jeff-su-gemini-15-minutes-arrow)"/>
+<path d="M564 490H632" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jeff-su-gemini-15-minutes-arrow)"/>
+<text x="36" y="598" fill="#586b60" font-size="22">每個大任務都從「先訪談」起手，再交給 AI 執行</text>
+<text x="36" y="628" fill="#586b60" font-size="22">圖解為編輯整理，並非成效證明；模型表現皆為講者所稱</text>
+</svg>

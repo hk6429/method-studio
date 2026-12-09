@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="tina-huang-run-build-local-ai-models-title tina-huang-run-build-local-ai-models-desc"><title id="tina-huang-run-build-local-ai-models-title">本地 AI 三階段方法</title><desc id="tina-huang-run-build-local-ai-models-desc">定用途 → 選模型 → 跑起來 → 加 harness → 做產品；硬體不夠就回頭重選。</desc>
+<defs><marker id="tina-huang-run-build-local-ai-models-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">LOCAL AI · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">本地 AI：先跑起來，再變成自己的</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M372 248H418" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<path d="M756 248H802" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<path d="M900 336V357H200V376" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<path d="M372 466H418" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tina-huang-run-build-local-ai-models-arrow)"/>
+<rect x="36" y="160" width="336" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">定用途</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="24">常開？RAM 多少？</text>
+<rect x="420" y="160" width="336" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="440" y="195" fill="#586b60" font-size="23">02</text>
+<text x="440" y="245" fill="#193732" font-size="38" font-weight="650">選模型</text>
+<text x="440" y="292" fill="#586b60" font-size="24">RAM×75%÷0.6，挑 Q4</text>
+<rect x="804" y="160" width="336" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="824" y="195" fill="#586b60" font-size="23">03</text>
+<text x="824" y="245" fill="#193732" font-size="38" font-weight="650">跑起來</text>
+<text x="824" y="292" fill="#586b60" font-size="24">Ollama 下載、對話</text>
+<rect x="36" y="378" width="336" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">04</text>
+<text x="56" y="463" fill="#193732" font-size="38" font-weight="650">加 harness</text>
+<text x="56" y="510" fill="#586b60" font-size="24">工具＋記憶＝agent</text>
+<rect x="420" y="378" width="336" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="440" y="413" fill="#586b60" font-size="23">05</text>
+<text x="440" y="463" fill="#193732" font-size="38" font-weight="650">做產品</text>
+<text x="440" y="510" fill="#586b60" font-size="24">內部工具、記憶系統</text>
+<text x="804" y="438" fill="#586b60" font-size="23">硬體不夠，回頭重選</text>
+<text x="36" y="591" fill="#586b60" font-size="23">影片稱的公式與數字，未經實測</text>
+<text x="36" y="625" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>

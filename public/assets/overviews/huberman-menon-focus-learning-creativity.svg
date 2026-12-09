@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="huberman-menon-focus-learning-creativity-title huberman-menon-focus-learning-creativity-desc"><title id="huberman-menon-focus-learning-creativity-title">專注、學習與創意的六步方法</title><desc id="huberman-menon-focus-learning-creativity-desc">貼標籤 → 白紙速記 → 外部焦點 → 反應或反思 → AI 出題考你 → 抽離沉澱</desc>
+<defs><marker id="huberman-menon-focus-learning-creativity-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">HUBERMAN LAB · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">先分辨分心，再決定怎麼用腦</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="36" font-weight="650">貼標籤</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="25">外部或內部通知</text>
+<path d="M392 248H412" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-menon-focus-learning-creativity-arrow)"/>
+<rect x="416" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="436" y="195" fill="#586b60" font-size="23">02</text>
+<text x="436" y="245" fill="#193732" font-size="36" font-weight="650">白紙速記</text>
+<text x="436" y="292" fill="#586b60" font-size="25">念頭寫下再回任務</text>
+<path d="M772 248H792" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-menon-focus-learning-creativity-arrow)"/>
+<rect x="796" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="816" y="195" fill="#586b60" font-size="23">03</text>
+<text x="816" y="245" fill="#193732" font-size="36" font-weight="650">外部焦點</text>
+<text x="816" y="292" fill="#586b60" font-size="25">燭火、聲音、跑步</text>
+<rect x="36" y="372" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="407" fill="#586b60" font-size="23">04</text>
+<text x="56" y="457" fill="#193732" font-size="36" font-weight="650">反應或反思</text>
+<text x="56" y="504" fill="#586b60" font-size="25">先分清此刻需要哪種</text>
+<path d="M392 460H412" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-menon-focus-learning-creativity-arrow)"/>
+<rect x="416" y="372" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="436" y="407" fill="#586b60" font-size="23">05</text>
+<text x="436" y="457" fill="#193732" font-size="36" font-weight="650">AI 出題考你</text>
+<text x="436" y="504" fill="#586b60" font-size="25">先不要給答案</text>
+<path d="M772 460H792" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-menon-focus-learning-creativity-arrow)"/>
+<rect x="796" y="372" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="816" y="407" fill="#586b60" font-size="23">06</text>
+<text x="816" y="457" fill="#193732" font-size="36" font-weight="650">抽離沉澱</text>
+<text x="816" y="504" fill="#586b60" font-size="25">散步、睡前靜下來</text>
+<path d="M1010 336V348H212V358" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-menon-focus-learning-creativity-arrow)"/>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">專注外界或安靜反思，依任務選擇</text>
+</svg>

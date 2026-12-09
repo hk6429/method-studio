@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="yuedu-hope-small-habits-five-t yuedu-hope-small-habits-five-d"><title id="yuedu-hope-small-habits-five-t">希望微習慣五步</title><desc id="yuedu-hope-small-habits-five-d">自評希望 → 反思暫停 → 情緒冒險 → 釋放出口 → 接納重述，再收成每天一個小行動。</desc>
+<defs><marker id="yuedu-hope-small-habits-five-ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="48" y="64" fill="#586b60" font-size="28">閱讀人導讀 · 編輯整理</text><text x="48" y="124" fill="#193732" font-size="44" font-weight="650">低潮裡的五個希望微習慣</text><path d="M48 150H1152" stroke="#bdcbbb"/>
+<rect x="48" y="250" width="200" height="150" rx="7" fill="#193732" stroke="#bdcbbb"/><text x="68" y="284" fill="#d4e2d4" font-size="24">01</text><text x="68" y="376" fill="#fffef9" font-size="36" font-weight="650">自評希望</text>
+<path d="M251 325H271" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-hope-small-habits-five-ar)"/>
+<rect x="274" y="250" width="200" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/><text x="294" y="284" fill="#586b60" font-size="24">02</text><text x="294" y="376" fill="#193732" font-size="36" font-weight="650">反思暫停</text>
+<path d="M477 325H497" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-hope-small-habits-five-ar)"/>
+<rect x="500" y="250" width="200" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/><text x="520" y="284" fill="#586b60" font-size="24">03</text><text x="520" y="376" fill="#193732" font-size="36" font-weight="650">情緒冒險</text>
+<path d="M703 325H723" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-hope-small-habits-five-ar)"/>
+<rect x="726" y="250" width="200" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/><text x="746" y="284" fill="#586b60" font-size="24">04</text><text x="746" y="376" fill="#193732" font-size="36" font-weight="650">釋放出口</text>
+<path d="M929 325H949" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-hope-small-habits-five-ar)"/>
+<rect x="952" y="250" width="200" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/><text x="972" y="284" fill="#586b60" font-size="24">05</text><text x="972" y="376" fill="#193732" font-size="36" font-weight="650">接納重述</text>
+<text x="48" y="500" fill="#586b60" font-size="28">每天一個小行動，隔週再自評一次</text></svg>
