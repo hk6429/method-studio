@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="huberman-lembke-overcome-addictions-title huberman-lembke-overcome-addictions-desc"><title id="huberman-lembke-overcome-addictions-title">放手的六個日常練習</title><desc id="huberman-lembke-overcome-addictions-desc">認出控制桿 → 分可控與不可控 → 不讀心 → 晨間不碰螢幕 → 一件不公開的事 → 30 天實驗；非醫療建議。</desc>
+<defs><marker id="huberman-lembke-overcome-addictions-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">HUBERMAN LAB · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">放手的六個日常練習</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<path d="M260 205H295" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-lembke-overcome-addictions-arrow)"/>
+<rect x="36" y="150" width="224" height="110" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="50" y="175.2" fill="#d4e2d4" font-size="18">01</text>
+<text x="50" y="206.39999999999998" fill="#fffef9" font-size="24" font-weight="650">認出控制桿</text>
+<text x="50" y="230.39999999999998" fill="#d4e2d4" font-size="16">寫下三件放不下的事</text>
+<path d="M520 205H555" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-lembke-overcome-addictions-arrow)"/>
+<rect x="296" y="150" width="224" height="110" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="310" y="175.2" fill="#586b60" font-size="18">02</text>
+<text x="310" y="206.39999999999998" fill="#193732" font-size="24" font-weight="650">分可控與不可控</text>
+<text x="310" y="230.39999999999998" fill="#586b60" font-size="16">只做下一件對的事</text>
+<rect x="556" y="150" width="224" height="110" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="570" y="175.2" fill="#586b60" font-size="18">03</text>
+<text x="570" y="206.39999999999998" fill="#193732" font-size="24" font-weight="650">不讀心</text>
+<text x="570" y="230.39999999999998" fill="#586b60" font-size="16">用問句取代揣測</text>
+<path d="M260 345H295" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-lembke-overcome-addictions-arrow)"/>
+<rect x="36" y="290" width="224" height="110" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="50" y="315.2" fill="#586b60" font-size="18">04</text>
+<text x="50" y="346.4" fill="#193732" font-size="24" font-weight="650">晨間不碰螢幕</text>
+<text x="50" y="370.4" fill="#586b60" font-size="16">裝置只當工具</text>
+<path d="M520 345H555" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-lembke-overcome-addictions-arrow)"/>
+<rect x="296" y="290" width="224" height="110" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="310" y="315.2" fill="#586b60" font-size="18">05</text>
+<text x="310" y="346.4" fill="#193732" font-size="24" font-weight="650">一件不公開的事</text>
+<text x="310" y="370.4" fill="#586b60" font-size="16">不記錄只享受</text>
+<rect x="556" y="290" width="224" height="110" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="570" y="315.2" fill="#586b60" font-size="18">06</text>
+<text x="570" y="346.4" fill="#193732" font-size="24" font-weight="650">30 天實驗</text>
+<text x="570" y="370.4" fill="#586b60" font-size="16">檢視一個過度習慣</text>
+<text x="36" y="450" fill="#586b60" font-size="20">非醫療建議 · 講者自述觀點</text>
+</svg>

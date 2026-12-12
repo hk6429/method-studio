@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="cwtv-teen-mq-explore-fit-choice-title cwtv-teen-mq-explore-fit-choice-desc"><title id="cwtv-teen-mq-explore-fit-choice-title">孩子怎麼知道選的適不適合</title><desc id="cwtv-teen-mq-explore-fit-choice-desc">先拆開稱讚與傾向、拿工具報告當線索、換到陌生人群試、給選擇權與陪伴、走錯也留下能力、問大人怎麼選職業。</desc>
+<defs><marker id="cwtv-teen-mq-explore-fit-choice-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">少年特有種 EP.55 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">孩子怎麼知道選的適不適合</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="232" height="120" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="52" y="192" fill="#d4e2d4" font-size="20">01</text>
+<text x="52" y="236" fill="#fffef9" font-size="22" font-weight="650">拆開稱讚與傾向</text>
+<text x="52" y="264" fill="#d4e2d4" font-size="16">把行為和動機分開看</text>
+<rect x="284" y="160" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="300" y="192" fill="#586b60" font-size="20">02</text>
+<text x="300" y="236" fill="#193732" font-size="22" font-weight="650">測評當線索</text>
+<text x="300" y="264" fill="#586b60" font-size="16">排出先試什麼，不下定論</text>
+<rect x="532" y="160" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="548" y="192" fill="#586b60" font-size="20">03</text>
+<text x="548" y="236" fill="#193732" font-size="22" font-weight="650">陌生人群試</text>
+<text x="548" y="264" fill="#586b60" font-size="16">熟人默契會擋住新發現</text>
+<rect x="36" y="300" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="52" y="332" fill="#586b60" font-size="20">04</text>
+<text x="52" y="376" fill="#193732" font-size="22" font-weight="650">選擇權與陪伴</text>
+<text x="52" y="404" fill="#586b60" font-size="16">分數自己扛，大人不焦慮</text>
+<rect x="284" y="300" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="300" y="332" fill="#586b60" font-size="20">05</text>
+<text x="300" y="376" fill="#193732" font-size="22" font-weight="650">走錯留能力</text>
+<text x="300" y="404" fill="#586b60" font-size="16">興趣會換，才能還在</text>
+<rect x="532" y="300" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="548" y="332" fill="#586b60" font-size="20">06</text>
+<text x="548" y="376" fill="#193732" font-size="22" font-weight="650">問大人怎麼選</text>
+<text x="548" y="404" fill="#586b60" font-size="16">決定常是長期累積的結果</text>
+<text x="36" y="455" fill="#586b60" font-size="22">先累積資料，走錯再調整</text>
+</svg>

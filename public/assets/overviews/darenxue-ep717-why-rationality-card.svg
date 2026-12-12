@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="darenxue-ep717-why-rationality-t darenxue-ep717-why-rationality-d"><title id="darenxue-ep717-why-rationality-t">先暫停，再選擇</title><desc id="darenxue-ep717-why-rationality-d">認出本能 → 補知識 → 暫停對話 → 拆小步驟 → 選擇行動 → 每週回顧</desc>
+<defs><marker id="darenxue-ep717-why-rationality-a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">編輯整理 · 大人學 EP717</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">先暫停，再選擇</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="232" height="120" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="52" y="184" fill="#d4e2d4" font-size="22">01</text>
+<text x="52" y="238" fill="#fffef9" font-size="32" font-weight="650">認出本能</text>
+<path d="M268 210H286" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#darenxue-ep717-why-rationality-a)"/>
+<rect x="286" y="150" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="302" y="184" fill="#586b60" font-size="22">02</text>
+<text x="302" y="238" fill="#193732" font-size="32" font-weight="650">補知識</text>
+<path d="M518 210H536" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#darenxue-ep717-why-rationality-a)"/>
+<rect x="536" y="150" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="184" fill="#586b60" font-size="22">03</text>
+<text x="552" y="238" fill="#193732" font-size="32" font-weight="650">暫停對話</text>
+<rect x="36" y="300" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="52" y="334" fill="#586b60" font-size="22">04</text>
+<text x="52" y="388" fill="#193732" font-size="32" font-weight="650">拆小步驟</text>
+<path d="M268 360H286" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#darenxue-ep717-why-rationality-a)"/>
+<rect x="286" y="300" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="302" y="334" fill="#586b60" font-size="22">05</text>
+<text x="302" y="388" fill="#193732" font-size="32" font-weight="650">選擇行動</text>
+<path d="M518 360H536" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#darenxue-ep717-why-rationality-a)"/>
+<rect x="536" y="300" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="334" fill="#586b60" font-size="22">06</text>
+<text x="552" y="388" fill="#193732" font-size="32" font-weight="650">每週回顧</text>
+<text x="36" y="455" fill="#586b60" font-size="22">感覺出現 → 先暫停 → 再選擇</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="yuedu-wan-bian-hospice-those-who-stay-title yuedu-wan-bian-hospice-those-who-stay-desc"><title id="yuedu-wan-bian-hospice-those-who-stay-title">替留下來的人先做好準備</title><desc id="yuedu-wan-bian-hospice-those-who-stay-desc">寫下意願、醫院諮詢、家人共識、處理遺憾、儀式判準，五步讓留下的人安心。</desc>
+<defs><marker id="yuedu-wan-bian-hospice-those-who-stay-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="48" y="62" fill="#586b60" font-size="28">閱讀人 · 編輯整理</text>
+<text x="48" y="120" fill="#193732" font-size="46" font-weight="650">替留下來的人先做好準備</text>
+<path d="M48 148H1152" stroke="#bdcbbb"/>
+<rect x="48" y="190" width="340" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="66" y="220" fill="#d4e2d4" font-size="20">01</text>
+<text x="66" y="270.6" fill="#fffef9" font-size="34" font-weight="650">寫三張清單</text>
+<text x="66" y="306" fill="#d4e2d4" font-size="17">醫療、儀式、心願</text>
+<rect x="430" y="190" width="340" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="448" y="220" fill="#586b60" font-size="20">02</text>
+<text x="448" y="270.6" fill="#193732" font-size="34" font-weight="650">醫院諮詢</text>
+<text x="448" y="306" fill="#586b60" font-size="17">聽專人說明限制</text>
+<rect x="812" y="190" width="340" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="830" y="220" fill="#586b60" font-size="20">03</text>
+<text x="830" y="270.6" fill="#193732" font-size="34" font-weight="650">家人共識</text>
+<text x="830" y="306" fill="#586b60" font-size="17">直系親屬都同意</text>
+<rect x="239" y="380" width="340" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="257" y="410" fill="#586b60" font-size="20">04</text>
+<text x="257" y="460.6" fill="#193732" font-size="34" font-weight="650">處理遺憾</text>
+<text x="257" y="496" fill="#586b60" font-size="17">趁清醒道歉</text>
+<rect x="621" y="380" width="340" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="639" y="410" fill="#586b60" font-size="20">05</text>
+<text x="639" y="460.6" fill="#193732" font-size="34" font-weight="650">儀式判準</text>
+<text x="639" y="496" fill="#586b60" font-size="17">以生死兩相安為準</text>
+<path d="M388 255H428" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-wan-bian-hospice-those-who-stay-arrow)"/>
+<path d="M770 255H810" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-wan-bian-hospice-those-who-stay-arrow)"/>
+<path d="M982 320V350H409V378" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-wan-bian-hospice-those-who-stay-arrow)"/>
+<path d="M579 445H619" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#yuedu-wan-bian-hospice-those-who-stay-arrow)"/>
+<text x="48" y="600" fill="#586b60" font-size="24">家人不同意 → 回頭溝通，不急著簽名　｜　影片稱，非法律或醫療建議</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc"><title id="title">Gemini 任務模式：接上三個工具</title><desc id="desc">接聯結器 → 建資料夾 → 串接任務 → 三工具成品 → 人工驗收；不合用時回頭補條件。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">GEMINI 任務 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">接上 Kahoot、Canva、Padlet</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="228" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="184" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="222" fill="#fffef9" font-size="30" font-weight="650">接聯結器</text>
+<path d="M264 215H280" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="280" y="150" width="228" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="300" y="184" fill="#586b60" font-size="22">02</text>
+<text x="300" y="222" fill="#193732" font-size="30" font-weight="650">建資料夾</text>
+<path d="M508 215H524" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="524" y="150" width="228" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="544" y="184" fill="#586b60" font-size="22">03</text>
+<text x="544" y="222" fill="#193732" font-size="30" font-weight="650">串接任務</text>
+<rect x="36" y="300" width="228" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="334" fill="#586b60" font-size="22">04</text>
+<text x="56" y="372" fill="#193732" font-size="30" font-weight="650">三工具成品</text>
+<path d="M264 365H280" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="280" y="300" width="228" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="300" y="334" fill="#586b60" font-size="22">05</text>
+<text x="300" y="372" fill="#193732" font-size="30" font-weight="650">人工驗收</text>
+<text x="36" y="455" fill="#586b60" font-size="23">不合用 → 補條件 → 再跑任務</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="qiyu-parents-journey-inner-child-title qiyu-parents-journey-inner-child-desc"><title id="qiyu-parents-journey-inner-child-title">放下期待，帶童年的自己回家</title><desc id="qiyu-parents-journey-inner-child-desc">六步：觀察者視角、寫下落差、放下期待、辨認黑洞、幸福帳本、三隻腳；圖解為編輯整理。</desc>
+<defs><marker id="qiyu-parents-journey-inner-child-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="48" y="64" fill="#586b60" font-size="28">親子天下 Podcast · 編輯整理</text>
+<text x="48" y="118" fill="#193732" font-size="46" font-weight="650">放下期待，帶童年的自己回家</text>
+<path d="M48 146H1152" stroke="#bdcbbb"/>
+<rect x="48" y="186" width="336" height="170" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="68" y="220" fill="#d4e2d4" font-size="32">01</text>
+<text x="68" y="285" fill="#fffef9" font-size="44" font-weight="650">觀察者視角</text>
+<text x="68" y="334" fill="#d4e2d4" font-size="24">像記者重看處境</text>
+<path d="M392 271H448" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#qiyu-parents-journey-inner-child-arrow)"/>
+<rect x="456" y="186" width="336" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="476" y="220" fill="#586b60" font-size="32">02</text>
+<text x="476" y="285" fill="#193732" font-size="44" font-weight="650">寫下落差</text>
+<text x="476" y="334" fill="#586b60" font-size="24">期待 vs 事實</text>
+<path d="M800 271H856" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#qiyu-parents-journey-inner-child-arrow)"/>
+<rect x="864" y="186" width="336" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="884" y="220" fill="#586b60" font-size="32">03</text>
+<text x="884" y="285" fill="#193732" font-size="44" font-weight="650">放下期待</text>
+<text x="884" y="334" fill="#586b60" font-size="24">用好奇認識對方</text>
+<rect x="48" y="396" width="336" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="68" y="430" fill="#586b60" font-size="32">04</text>
+<text x="68" y="495" fill="#193732" font-size="44" font-weight="650">辨認黑洞</text>
+<text x="68" y="544" fill="#586b60" font-size="24">我想換到什麼</text>
+<path d="M392 481H448" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#qiyu-parents-journey-inner-child-arrow)"/>
+<rect x="456" y="396" width="336" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="476" y="430" fill="#586b60" font-size="32">05</text>
+<text x="476" y="495" fill="#193732" font-size="44" font-weight="650">幸福帳本</text>
+<text x="476" y="544" fill="#586b60" font-size="24">蒐集被在乎的事</text>
+<path d="M800 481H856" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#qiyu-parents-journey-inner-child-arrow)"/>
+<rect x="864" y="396" width="336" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="884" y="430" fill="#586b60" font-size="32">06</text>
+<text x="884" y="495" fill="#193732" font-size="44" font-weight="650">三隻腳</text>
+<text x="884" y="544" fill="#586b60" font-size="24">閱讀、寫作、感恩</text>
+<path d="M1032 356V376H216V388" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#qiyu-parents-journey-inner-child-arrow)"/>
+<text x="48" y="612" fill="#586b60" font-size="24">隔一段時間，回到第一步重看 · 不是治療，也不取代專業協助</text>
+</svg>

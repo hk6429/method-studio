@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="harry-lee-artifact-title harry-lee-artifact-desc"><title id="harry-lee-artifact-title">Claude Artifact 變團隊桌面 App</title><desc id="harry-lee-artifact-desc">先分大小 → 挑一件事 → 交代四件事 → 裝成 App → 一次一個 → 資料留自己。</desc>
+<defs><marker id="harry-lee-artifact-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">CLAUDE ARTIFACT · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">一句話做出團隊專屬小工具</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M388 245H422" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-artifact-arrow)"/>
+<path d="M776 245H810" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-artifact-arrow)"/>
+<path d="M388 465H422" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-artifact-arrow)"/>
+<path d="M776 465H810" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-artifact-arrow)"/>
+<path d="M988 340V355H212V368" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#harry-lee-artifact-arrow)"/>
+<rect x="36" y="160" width="352" height="170" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="194" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="240" fill="#fffef9" font-size="36" font-weight="650">先分大小</text>
+<text x="56" y="278" fill="#d4e2d4" font-size="24">取代小工具</text>
+<rect x="424" y="160" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="194" fill="#586b60" font-size="23">02</text>
+<text x="444" y="240" fill="#193732" font-size="36" font-weight="650">挑一件事</text>
+<text x="444" y="278" fill="#586b60" font-size="24">每週都做的</text>
+<rect x="812" y="160" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="194" fill="#586b60" font-size="23">03</text>
+<text x="832" y="240" fill="#193732" font-size="36" font-weight="650">交代四件事</text>
+<text x="832" y="278" fill="#586b60" font-size="24">誰、決定、好壞、資料</text>
+<rect x="36" y="380" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="414" fill="#586b60" font-size="23">04</text>
+<text x="56" y="460" fill="#193732" font-size="36" font-weight="650">裝成 App</text>
+<text x="56" y="498" fill="#586b60" font-size="24">依信任給權限</text>
+<rect x="424" y="380" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="414" fill="#586b60" font-size="23">05</text>
+<text x="444" y="460" fill="#193732" font-size="36" font-weight="650">一次一個</text>
+<text x="444" y="498" fill="#586b60" font-size="24">用滿再做下個</text>
+<rect x="812" y="380" width="352" height="170" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="414" fill="#586b60" font-size="23">06</text>
+<text x="832" y="460" fill="#193732" font-size="36" font-weight="650">資料留自己</text>
+<text x="832" y="498" fill="#586b60" font-size="24">Artifact 只當窗</text>
+<text x="36" y="615" fill="#586b60" font-size="23">做好一個、用滿再做下一個；資料留在自己手上</text>
+<text x="36" y="585" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="huberman-rational-supplementation-title huberman-rational-supplementation-desc"><title id="huberman-rational-supplementation-title">理性看待補充品的思考步驟</title><desc id="huberman-rational-supplementation-desc">排層次 → 問需求 → 一次試一種 → 小而可控；出現不適就停用，增減前先問醫師。</desc>
+<defs><marker id="huberman-rational-supplementation-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">Huberman Lab · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">補充品先想清楚，再一次試一種</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M571 248H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-rational-supplementation-arrow)"/>
+<path d="M571 466H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-rational-supplementation-arrow)"/>
+<path d="M900 341V354H300V368" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-rational-supplementation-arrow)"/>
+<rect x="36" y="160" width="528" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="247" fill="#fffef9" font-size="38" font-weight="650">先排層次</text>
+<text x="56" y="290" fill="#d4e2d4" font-size="27">行為、營養在前</text>
+<rect x="636" y="160" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="195" fill="#586b60" font-size="23">02</text>
+<text x="656" y="247" fill="#193732" font-size="38" font-weight="650">問需求</text>
+<text x="656" y="290" fill="#586b60" font-size="27">睡得好就不必補</text>
+<rect x="36" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">03</text>
+<text x="56" y="465" fill="#193732" font-size="38" font-weight="650">一次試一種</text>
+<text x="56" y="508" fill="#586b60" font-size="27">其餘條件不變</text>
+<rect x="636" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="413" fill="#586b60" font-size="23">04</text>
+<text x="656" y="465" fill="#193732" font-size="38" font-weight="650">小而可控</text>
+<text x="656" y="508" fill="#586b60" font-size="27">有疑慮先問醫師</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，不構成醫療建議</text>
+<text x="36" y="625" fill="#586b60" font-size="23">出現不適就停用；增減任何項目前先問合格醫師</text>
+</svg>

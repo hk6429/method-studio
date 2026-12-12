@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="small-talk-ep705-yang-guo-prove-them-wrong-title small-talk-ep705-yang-guo-prove-them-wrong-desc"><title id="small-talk-ep705-yang-guo-prove-them-wrong-title">從證明給你看，走到我想要</title><desc id="small-talk-ep705-yang-guo-prove-them-wrong-desc">寫下標籤 → 分辨動機 → 找回選項 → 問想要 → 肯定句 → 動機檢查；發現仍在對抗就回到問想要。</desc>
+<defs><marker id="small-talk-ep705-yang-guo-prove-them-wrong-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">大人學 EP705 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">從證明給你看，走到我想要</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="220" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="178" fill="#d4e2d4" font-size="20">01</text>
+<text x="56" y="222" fill="#fffef9" font-size="30" font-weight="650">寫下標籤</text>
+<rect x="290" y="150" width="220" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="310" y="178" fill="#586b60" font-size="20">02</text>
+<text x="310" y="222" fill="#193732" font-size="30" font-weight="650">分辨動機</text>
+<rect x="544" y="150" width="220" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="564" y="178" fill="#586b60" font-size="20">03</text>
+<text x="564" y="222" fill="#193732" font-size="30" font-weight="650">找回選項</text>
+<rect x="36" y="300" width="220" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="328" fill="#d4e2d4" font-size="20">04</text>
+<text x="56" y="372" fill="#fffef9" font-size="30" font-weight="650">問想要</text>
+<rect x="290" y="300" width="220" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="310" y="328" fill="#586b60" font-size="20">05</text>
+<text x="310" y="372" fill="#193732" font-size="30" font-weight="650">肯定句</text>
+<rect x="544" y="300" width="220" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="564" y="328" fill="#586b60" font-size="20">06</text>
+<text x="564" y="372" fill="#193732" font-size="30" font-weight="650">動機檢查</text>
+<path d="M256 215H288" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep705-yang-guo-prove-them-wrong-arrow)"/>
+<path d="M510 215H542" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep705-yang-guo-prove-them-wrong-arrow)"/>
+<path d="M654 280V290H146V298" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep705-yang-guo-prove-them-wrong-arrow)"/>
+<path d="M256 365H288" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep705-yang-guo-prove-them-wrong-arrow)"/>
+<path d="M510 365H542" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#small-talk-ep705-yang-guo-prove-them-wrong-arrow)"/>
+<text x="36" y="468" fill="#586b60" font-size="20">仍在對抗，就回到「問想要」</text>
+</svg>

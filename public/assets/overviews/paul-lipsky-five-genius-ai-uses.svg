@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc"><title id="title">聰明用 AI 的五個動作</title><desc id="desc">自製工具 → 拉高品質 → 代理盯看 → 外包跑腿 → 點子自己出；構想與判斷留給自己。</desc>
+<defs><marker id="paul-lipsky-five-genius-ai-uses-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI 分工 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">只外包 AI 擅長的，點子留給自己</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M388 248H430" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<path d="M784 248H826" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<path d="M1004 336V357H212V376" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<path d="M388 466H430" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#paul-lipsky-five-genius-ai-uses-arrow)"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">自製工具</text>
+<text x="56" y="310" fill="#d4e2d4" font-size="25">先做再決定付費</text>
+<rect x="432" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="452" y="195" fill="#586b60" font-size="23">02</text>
+<text x="452" y="245" fill="#193732" font-size="38" font-weight="650">拉高品質</text>
+<text x="452" y="310" fill="#586b60" font-size="25">挑工具、學會再產出</text>
+<rect x="828" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="848" y="195" fill="#586b60" font-size="23">03</text>
+<text x="848" y="245" fill="#193732" font-size="38" font-weight="650">代理盯看</text>
+<text x="848" y="310" fill="#586b60" font-size="25">只在需要你時通知</text>
+<rect x="36" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">04</text>
+<text x="56" y="463" fill="#193732" font-size="38" font-weight="650">外包跑腿</text>
+<text x="56" y="528" fill="#586b60" font-size="25">打電話、查訂閱</text>
+<rect x="432" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="452" y="413" fill="#586b60" font-size="23">05</text>
+<text x="452" y="463" fill="#193732" font-size="38" font-weight="650">點子自己出</text>
+<text x="452" y="528" fill="#586b60" font-size="25">AI 只挑漏洞</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">付款、刪除與對外回覆，仍由自己最後確認</text>
+</svg>

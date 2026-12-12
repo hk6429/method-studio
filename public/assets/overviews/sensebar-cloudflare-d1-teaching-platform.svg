@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="sensebar-cloudflare-d1-teaching-platform-t sensebar-cloudflare-d1-teaching-platform-d"><title id="sensebar-cloudflare-d1-teaching-platform-t">不用 GAS 的教學網頁</title><desc id="sensebar-cloudflare-d1-teaching-platform-d">判斷痛點 → 估額度規劃庫 → 前端先上線 → 老師審內容 → 加 D1 → 加 AI 小老師</desc>
+<defs><marker id="sensebar-cloudflare-d1-teaching-platform-m" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="48" y="64" fill="#586b60" font-size="28">CLOUDFLARE + D1 · 編輯整理</text>
+<text x="48" y="120" fill="#193732" font-size="44" font-weight="650">不用 GAS 的教學網頁</text>
+<path d="M48 146H1152" stroke="#bdcbbb"/>
+<rect x="48" y="190" width="320" height="150" rx="8" fill="#193732" stroke="#bdcbbb"/>
+<text x="68" y="224" fill="#d4e2d4" font-size="22">01</text>
+<text x="68" y="276.5" fill="#fffef9" font-size="34" font-weight="650">判斷痛點</text>
+<text x="68" y="320" fill="#d4e2d4" font-size="22">GAS 部署授權太繁</text>
+<path d="M376 265H432" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-cloudflare-d1-teaching-platform-m)"/>
+<rect x="440" y="190" width="320" height="150" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="460" y="224" fill="#586b60" font-size="22">02</text>
+<text x="460" y="276.5" fill="#193732" font-size="34" font-weight="650">估額度規劃庫</text>
+<text x="460" y="320" fill="#586b60" font-size="22">共用分表、先問再建</text>
+<path d="M768 265H824" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-cloudflare-d1-teaching-platform-m)"/>
+<rect x="832" y="190" width="320" height="150" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="852" y="224" fill="#586b60" font-size="22">03</text>
+<text x="852" y="276.5" fill="#193732" font-size="34" font-weight="650">前端先上線</text>
+<text x="852" y="320" fill="#586b60" font-size="22">取得固定網址</text>
+<rect x="48" y="420" width="320" height="150" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="68" y="454" fill="#586b60" font-size="22">04</text>
+<text x="68" y="506.5" fill="#193732" font-size="34" font-weight="650">老師審內容</text>
+<text x="68" y="550" fill="#586b60" font-size="22">圖形、公式核對</text>
+<path d="M376 495H432" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-cloudflare-d1-teaching-platform-m)"/>
+<rect x="440" y="420" width="320" height="150" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="460" y="454" fill="#586b60" font-size="22">05</text>
+<text x="460" y="506.5" fill="#193732" font-size="34" font-weight="650">加 D1</text>
+<text x="460" y="550" fill="#586b60" font-size="22">班級、座號、分數、錯題</text>
+<path d="M768 495H824" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-cloudflare-d1-teaching-platform-m)"/>
+<rect x="832" y="420" width="320" height="150" rx="8" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="852" y="454" fill="#586b60" font-size="22">06</text>
+<text x="852" y="506.5" fill="#193732" font-size="34" font-weight="650">加 AI 小老師</text>
+<text x="852" y="550" fill="#586b60" font-size="22">金鑰放環境變數</text>
+<path d="M992 346V374H208V414" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#sensebar-cloudflare-d1-teaching-platform-m)"/>
+<text x="48" y="625" fill="#586b60" font-size="22">答案不合理 → 回頭審內容；金鑰與姓名不進對話</text>
+</svg>

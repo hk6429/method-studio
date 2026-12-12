@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="readerman-heli-an-training-stronger-title readerman-heli-an-training-stronger-desc"><title id="readerman-heli-an-training-stronger-title">微量訓練法：每週一天加幾下</title><desc id="readerman-heli-an-training-stronger-desc">極簡篩選 → 每週重量日 → 運動點心 → 心肺力竭 → 回頭記錄加量。</desc>
+<defs><marker id="readerman-heli-an-training-stronger-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">閱讀人專訪 何立安 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">微量訓練：每週一天加幾下</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M386 248H421" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-heli-an-training-stronger-arrow)"/>
+<path d="M775 248H810" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-heli-an-training-stronger-arrow)"/>
+<path d="M989 336V357H211V374" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-heli-an-training-stronger-arrow)"/>
+<path d="M580 466H615" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-heli-an-training-stronger-arrow)"/>
+
+<rect x="36" y="160" width="350" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">極簡篩選</text>
+<text x="56" y="312" fill="#d4e2d4" font-size="24">只留三塊必要</text>
+<rect x="425" y="160" width="350" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="445" y="195" fill="#586b60" font-size="23">02</text>
+<text x="445" y="245" fill="#193732" font-size="38" font-weight="650">重量日</text>
+<text x="445" y="312" fill="#586b60" font-size="24">每週一天幾下</text>
+<rect x="814" y="160" width="350" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="834" y="195" fill="#586b60" font-size="23">03</text>
+<text x="834" y="245" fill="#193732" font-size="38" font-weight="650">運動點心</text>
+<text x="834" y="312" fill="#586b60" font-size="24">久坐每半小時動</text>
+<rect x="36" y="378" width="350" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">04</text>
+<text x="56" y="463" fill="#193732" font-size="38" font-weight="650">心肺力竭</text>
+<text x="56" y="530" fill="#586b60" font-size="24">每週一兩次</text>
+<rect x="425" y="378" width="350" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="445" y="413" fill="#586b60" font-size="23">05</text>
+<text x="445" y="463" fill="#193732" font-size="38" font-weight="650">回頭加量</text>
+<text x="445" y="530" fill="#586b60" font-size="24">記錄再決定</text>
+<path d="M386 466H421" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-heli-an-training-stronger-arrow)"/>
+<text x="36" y="591" fill="#586b60" font-size="23">進步後回到重量日調整；圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">有疼痛、傷病或高齡風險者，請先請教醫師或合格教練</text>
+</svg>

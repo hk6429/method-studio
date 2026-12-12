@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="brain-tammet-title brain-tammet-desc"><title id="brain-tammet-title">50 詞骨架法</title><desc id="brain-tammet-desc">功能詞 → 對照閱讀 → 童書報紙 → 替換造句 → 防錯閉環 → 固定搭配；圖解為編輯整理。</desc>
+<defs><marker id="brain-tammet-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">BRAIN 學霸 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">50 詞骨架法</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="146" width="328" height="84" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="174" fill="#d4e2d4" font-size="20">01</text>
+<text x="56" y="210" fill="#fffef9" font-size="32" font-weight="650">功能詞</text>
+
+<rect x="436" y="146" width="328" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="456" y="174" fill="#586b60" font-size="20">02</text>
+<text x="456" y="210" fill="#193732" font-size="32" font-weight="650">對照閱讀</text>
+
+<rect x="36" y="246" width="328" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="274" fill="#586b60" font-size="20">03</text>
+<text x="56" y="310" fill="#193732" font-size="32" font-weight="650">童書報紙</text>
+
+<rect x="436" y="246" width="328" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="456" y="274" fill="#586b60" font-size="20">04</text>
+<text x="456" y="310" fill="#193732" font-size="32" font-weight="650">替換造句</text>
+
+<rect x="36" y="346" width="328" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="374" fill="#586b60" font-size="20">05</text>
+<text x="56" y="410" fill="#193732" font-size="32" font-weight="650">防錯閉環</text>
+
+<rect x="436" y="346" width="328" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="456" y="374" fill="#586b60" font-size="20">06</text>
+<text x="456" y="410" fill="#193732" font-size="32" font-weight="650">固定搭配</text>
+
+<path d="M364 188H436" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<path d="M364 288H436" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<path d="M364 388H436" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#brain-tammet-arrow)"/>
+<text x="36" y="455" fill="#586b60" font-size="22">先骨架 → 再閱讀 → 替換造句 → 核對</text>
+</svg>

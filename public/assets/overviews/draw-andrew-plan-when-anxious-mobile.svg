@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="draw-andrew-plan-when-anxious-title draw-andrew-plan-when-anxious-desc"><title id="draw-andrew-plan-when-anxious-title">年度規劃：焦慮時先做計畫</title><desc id="draw-andrew-plan-when-anxious-desc">四類目標 → 年度關鍵字 → 一年願望清單 → 週與日例行 → 身分宣告 → 紀錄回顧；圖解為編輯整理。</desc>
+<defs><marker id="draw-andrew-plan-when-anxious-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">年度規劃 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">焦慮時，先排出這一年</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="148" width="424" height="82" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="180" fill="#d4e2d4" font-size="21">01</text>
+<text x="92" y="184" fill="#fffef9" font-size="28" font-weight="650">四類目標</text>
+<text x="92" y="212" fill="#d4e2d4" font-size="19">心智身體工作金錢</text>
+<path d="M240 230V246" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-plan-when-anxious-arrow)"/>
+<rect x="28" y="248" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="280" fill="#586b60" font-size="21">02</text>
+<text x="92" y="284" fill="#193732" font-size="28" font-weight="650">年度關鍵字</text>
+<text x="92" y="312" fill="#586b60" font-size="19">一到三個詞</text>
+<path d="M240 330V346" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-plan-when-anxious-arrow)"/>
+<rect x="28" y="348" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="380" fill="#586b60" font-size="21">03</text>
+<text x="92" y="384" fill="#193732" font-size="28" font-weight="650">一年願望清單</text>
+<text x="92" y="412" fill="#586b60" font-size="19">12 格每月一項</text>
+<path d="M240 430V446" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-plan-when-anxious-arrow)"/>
+<rect x="28" y="448" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="480" fill="#586b60" font-size="21">04</text>
+<text x="92" y="484" fill="#193732" font-size="28" font-weight="650">週與日例行</text>
+<text x="92" y="512" fill="#586b60" font-size="19">早晨白天夜晚</text>
+<path d="M240 530V546" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-plan-when-anxious-arrow)"/>
+<rect x="28" y="548" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="580" fill="#586b60" font-size="21">05</text>
+<text x="92" y="584" fill="#193732" font-size="28" font-weight="650">身分宣告</text>
+<text x="92" y="612" fill="#586b60" font-size="19">每天早上念一次</text>
+<path d="M240 630V646" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-plan-when-anxious-arrow)"/>
+<rect x="28" y="648" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="680" fill="#586b60" font-size="21">06</text>
+<text x="92" y="684" fill="#193732" font-size="28" font-weight="650">紀錄回顧</text>
+<text x="92" y="712" fill="#586b60" font-size="19">綠黃紅一眼看全貌</text>
+<text x="28" y="765" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

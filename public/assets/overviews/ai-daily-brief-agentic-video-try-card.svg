@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="ai-daily-brief-agentic-video-try-title ai-daily-brief-agentic-video-try-desc"><title id="ai-daily-brief-agentic-video-try-title">AI 影片入門方法</title><desc id="ai-daily-brief-agentic-video-try-desc">五條件判斷 → 剪既有素材 → 走查概念影片 → 活資產 → 三層入門。</desc>
+<defs><marker id="ai-daily-brief-agentic-video-try-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="32" y="52" fill="#586b60" font-size="20">THE AI DAILY BRIEF · 編輯整理</text>
+<text x="32" y="112" fill="#193732" font-size="40" font-weight="650">AI 影片入門</text>
+<text x="32" y="156" fill="#586b60" font-size="24">先判斷，再一層一層做</text>
+<path d="M32 180H768" stroke="#bdcbbb"/>
+<rect x="32" y="206" width="136" height="150" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="46" y="238" fill="#d4e2d4" font-size="18">01</text>
+<text x="46" y="290" fill="#fffef9" font-size="20" font-weight="650">五條件判斷</text>
+<rect x="180" y="206" width="136" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="194" y="238" fill="#586b60" font-size="18">02</text>
+<text x="194" y="290" fill="#193732" font-size="20" font-weight="650">剪既有素材</text>
+<rect x="328" y="206" width="136" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="342" y="238" fill="#586b60" font-size="18">03</text>
+<text x="342" y="290" fill="#193732" font-size="20" font-weight="650">走查概念影片</text>
+<rect x="476" y="206" width="136" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="490" y="238" fill="#586b60" font-size="18">04</text>
+<text x="490" y="290" fill="#193732" font-size="20" font-weight="650">活資產</text>
+<rect x="624" y="206" width="136" height="150" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="638" y="238" fill="#586b60" font-size="18">05</text>
+<text x="638" y="290" fill="#193732" font-size="20" font-weight="650">三層入門</text>
+<text x="32" y="420" fill="#586b60" font-size="20">圖解為編輯整理，並非成效證明</text>
+<text x="32" y="450" fill="#586b60" font-size="20">先剪既有素材，再往上一層</text>
+</svg>

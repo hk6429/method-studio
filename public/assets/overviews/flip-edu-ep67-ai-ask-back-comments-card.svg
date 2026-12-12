@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc"><title id="title">期末備課：讓 AI 先反問你</title><desc id="desc">請 AI 問五題、快速回答、檢查教案、觸發清單發散，最後做評語與挖空考卷小工具。</desc>
+<defs><marker id="flip-edu-ep67-ai-ask-back-comments-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">翻轉教育 EP.67 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">先反問，再備課</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="185" fill="#586b60" font-size="20">01</text>
+<text x="56" y="235" fill="#193732" font-size="28" font-weight="650">先問一次</text>
+<path d="M269 215H283" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="284" y="150" width="232" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="304" y="185" fill="#d4e2d4" font-size="20">02</text>
+<text x="304" y="235" fill="#fffef9" font-size="28" font-weight="650">請 AI 問五題</text>
+<path d="M517 215H531" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="532" y="150" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="185" fill="#586b60" font-size="20">03</text>
+<text x="552" y="235" fill="#193732" font-size="28" font-weight="650">快速回答</text>
+<rect x="36" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="335" fill="#586b60" font-size="20">04</text>
+<text x="56" y="385" fill="#193732" font-size="28" font-weight="650">檢查教案</text>
+<path d="M269 365H283" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="284" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="304" y="335" fill="#586b60" font-size="20">05</text>
+<text x="304" y="385" fill="#193732" font-size="28" font-weight="650">觸發清單</text>
+<path d="M517 365H531" stroke="#586b60" fill="none" stroke-width="2" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="532" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="335" fill="#586b60" font-size="20">06</text>
+<text x="552" y="385" fill="#193732" font-size="28" font-weight="650">做小工具</text>
+<text x="36" y="455" fill="#586b60" font-size="23">AI 先問你 → 你回答 → 你挑選與修改</text>
+</svg>

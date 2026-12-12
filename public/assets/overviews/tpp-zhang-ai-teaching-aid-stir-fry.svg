@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="tpp-zhang-ai-teaching-aid-stir-fry-title tpp-zhang-ai-teaching-aid-stir-fry-desc"><title id="tpp-zhang-ai-teaching-aid-stir-fry-title">把學校文書交給 AI 代理人</title><desc id="tpp-zhang-ai-teaching-aid-stir-fry-desc">建工作資料夾 → 放檔並指名 → 講清規則 → 舊檔當範本 → 逐頁審題；有問題回到講清規則補充。</desc>
+<defs><marker id="tpp-zhang-ai-teaching-aid-stir-fry-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI 代理人 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">舊檔當範本，文書交給 AI</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M388 248H436" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tpp-zhang-ai-teaching-aid-stir-fry-arrow)"/>
+<path d="M792 248H840" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tpp-zhang-ai-teaching-aid-stir-fry-arrow)"/>
+<path d="M1020 336V358H212V376" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tpp-zhang-ai-teaching-aid-stir-fry-arrow)"/>
+<path d="M388 468H436" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tpp-zhang-ai-teaching-aid-stir-fry-arrow)"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="194" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="238" fill="#fffef9" font-size="38" font-weight="650">建工作資料夾</text>
+<text x="56" y="312" fill="#d4e2d4" font-size="25">所有檔案都放這裡</text>
+<rect x="440" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="460" y="194" fill="#586b60" font-size="23">02</text>
+<text x="460" y="238" fill="#193732" font-size="38" font-weight="650">放檔並指名</text>
+<text x="460" y="312" fill="#586b60" font-size="25">@ 加檔名讓 AI 讀</text>
+<rect x="844" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="864" y="194" fill="#586b60" font-size="23">03</text>
+<text x="864" y="238" fill="#193732" font-size="38" font-weight="650">講清規則</text>
+<text x="864" y="312" fill="#586b60" font-size="25">版面要求＋能改檔模式</text>
+<rect x="36" y="380" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="414" fill="#586b60" font-size="23">04</text>
+<text x="56" y="458" fill="#193732" font-size="38" font-weight="650">舊檔當範本</text>
+<text x="56" y="532" fill="#586b60" font-size="25">只給今年的數字</text>
+<rect x="440" y="380" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="460" y="414" fill="#586b60" font-size="23">05</text>
+<text x="460" y="458" fill="#193732" font-size="38" font-weight="650">逐頁審題</text>
+<text x="460" y="532" fill="#586b60" font-size="25">檢查、修改再交出</text>
+<path d="M732 556V586H904V560" stroke="#586b60" fill="none" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#tpp-zhang-ai-teaching-aid-stir-fry-arrow)"/>
+<text x="36" y="625" fill="#586b60" font-size="23">有問題就回到「講清規則」補充再重做</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+
+</svg>

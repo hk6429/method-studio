@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="fanjiao-mars-grandpa-reframe-title fanjiao-mars-grandpa-reframe-desc"><title id="fanjiao-mars-grandpa-reframe-title">五步轉念練習</title><desc id="fanjiao-mars-grandpa-reframe-desc">接納事實 → 好奇旁觀 → 素材創作 → 換角度看 → 走出現場；新經驗回到下一次練習。</desc>
+<defs><marker id="fanjiao-mars-grandpa-reframe-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">轉念練習 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">把限制活成素材</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="180" width="132" height="190" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="210" fill="#d4e2d4" font-size="18">01</text>
+<text x="48" y="260" fill="#fffef9" font-size="24" font-weight="650">接納事實</text>
+<text x="48" y="300" fill="#d4e2d4" font-size="15">分清能不能改</text>
+<rect x="184" y="180" width="132" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="196" y="210" fill="#586b60" font-size="18">02</text>
+<text x="196" y="260" fill="#193732" font-size="24" font-weight="650">好奇旁觀</text>
+<text x="196" y="300" fill="#586b60" font-size="15">第三人稱記錄</text>
+<rect x="332" y="180" width="132" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="344" y="210" fill="#586b60" font-size="18">03</text>
+<text x="344" y="260" fill="#193732" font-size="24" font-weight="650">素材創作</text>
+<text x="344" y="300" fill="#586b60" font-size="15">做成什麼作品</text>
+<rect x="480" y="180" width="132" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="492" y="210" fill="#586b60" font-size="18">04</text>
+<text x="492" y="260" fill="#193732" font-size="24" font-weight="650">換角度看</text>
+<text x="492" y="300" fill="#586b60" font-size="15">改寫人與事</text>
+<rect x="628" y="180" width="132" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="640" y="210" fill="#586b60" font-size="18">05</text>
+<text x="640" y="260" fill="#193732" font-size="24" font-weight="650">走出現場</text>
+<text x="640" y="300" fill="#586b60" font-size="15">新經驗替換舊念</text>
+<text x="36" y="430" fill="#586b60" font-size="20">編輯整理，並非成效證明</text>
+</svg>

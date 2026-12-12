@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="gaoxiao-ep0697-ai-before-security-lights-t gaoxiao-ep0697-ai-before-security-lights-d"><title id="gaoxiao-ep0697-ai-before-security-lights-t">想法在 AI 之前</title><desc id="gaoxiao-ep0697-ai-before-security-lights-d">先想清楚再用 AI，並用紅黃綠燈分級資料。</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<rect x="24" y="24" width="752" height="432" rx="9" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="84" fill="#586b60" font-size="24">Podcast · AI 工作流</text>
+<text x="56" y="170" fill="#193732" font-size="56" font-weight="650">想法在 AI 之前</text>
+<text x="56" y="240" fill="#193732" font-size="34">資料先分紅黃綠燈</text>
+<rect x="56" y="290" width="688" height="2" fill="#bdcbbb"/>
+<text x="56" y="352" fill="#586b60" font-size="26">紙筆想法 → PRD → 試跑 → SDD → 燈號</text>
+<text x="56" y="420" fill="#586b60" font-size="20">編輯整理</text>
+</svg>

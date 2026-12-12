@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="readerman-title readerman-desc"><title id="readerman-title">從被安排到自己選的六步</title><desc id="readerman-desc">自己選、攤開多條路、BMSE、反思對話、週練習、出聲複述。</desc>
+<defs><marker id="readerman-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">閱讀人導讀 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">自己選的六步</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="150" width="424" height="78" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="46" y="184" fill="#d4e2d4" font-size="18">01</text>
+<text x="90" y="186" fill="#fffef9" font-size="28" font-weight="650">自己選</text>
+<text x="90" y="214" fill="#d4e2d4" font-size="18">心甘情願，少禁止</text>
+<path d="M240 230V246" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-arrow)"/>
+<rect x="28" y="248" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="282" fill="#586b60" font-size="18">02</text>
+<text x="90" y="284" fill="#193732" font-size="28" font-weight="650">多條路</text>
+<text x="90" y="312" fill="#586b60" font-size="18">證照、作品集</text>
+<path d="M240 328V344" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-arrow)"/>
+<rect x="28" y="346" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="380" fill="#586b60" font-size="18">03</text>
+<text x="90" y="382" fill="#193732" font-size="28" font-weight="650">BMSE</text>
+<text x="90" y="410" fill="#586b60" font-size="18">信念到經驗</text>
+<path d="M240 426V442" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-arrow)"/>
+<rect x="28" y="444" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="478" fill="#586b60" font-size="18">04</text>
+<text x="90" y="480" fill="#193732" font-size="28" font-weight="650">反思對話</text>
+<text x="90" y="508" fill="#586b60" font-size="18">成功與下一步</text>
+<path d="M240 524V540" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-arrow)"/>
+<rect x="28" y="542" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="576" fill="#586b60" font-size="18">05</text>
+<text x="90" y="578" fill="#193732" font-size="28" font-weight="650">週練習</text>
+<text x="90" y="606" fill="#586b60" font-size="18">擔責逆境狂熱</text>
+<path d="M240 622V638" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#readerman-arrow)"/>
+<rect x="28" y="640" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="46" y="674" fill="#586b60" font-size="18">06</text>
+<text x="90" y="676" fill="#193732" font-size="28" font-weight="650">出聲複述</text>
+<text x="90" y="704" fill="#586b60" font-size="18">念、講、錄音</text>
+<text x="28" y="775" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

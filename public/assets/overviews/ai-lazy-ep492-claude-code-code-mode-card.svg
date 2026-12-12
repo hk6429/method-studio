@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="ai-lazy-ep492-claude-code-code-mode-title ai-lazy-ep492-claude-code-code-mode-desc"><title id="ai-lazy-ep492-claude-code-code-mode-title">Claude Code 的 Code Mode 使用方法</title><desc id="ai-lazy-ep492-claude-code-code-mode-desc">判斷適不適合 → 確認版本並開啟 → 講清楚要回報什麼 → 串工具、讀進變數 → 檢查程式、設規則。</desc>
+<defs><marker id="ai-lazy-ep492-claude-code-code-mode-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI懶人報 EP492 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">Code Mode：先判斷，再開</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="232" height="130" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="186" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="230" fill="#fffef9" font-size="32" font-weight="650">判斷</text>
+<rect x="284" y="150" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="304" y="186" fill="#586b60" font-size="22">02</text>
+<text x="304" y="230" fill="#193732" font-size="32" font-weight="650">開啟</text>
+<rect x="532" y="150" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="186" fill="#586b60" font-size="22">03</text>
+<text x="552" y="230" fill="#193732" font-size="32" font-weight="650">講清楚</text>
+<rect x="160" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="180" y="336" fill="#586b60" font-size="22">04</text>
+<text x="180" y="380" fill="#193732" font-size="32" font-weight="650">串工具</text>
+<rect x="408" y="300" width="232" height="130" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="428" y="336" fill="#586b60" font-size="22">05</text>
+<text x="428" y="380" fill="#193732" font-size="32" font-weight="650">檢查</text>
+<path d="M272 215H280" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M520 215H528" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M648 280V290H276V296" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<path d="M392 365H404" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep492-claude-code-code-mode-arrow)"/>
+<text x="36" y="455" fill="#586b60" font-size="22">小任務、Desktop、VS Code 先等等</text>
+</svg>

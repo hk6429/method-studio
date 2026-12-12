@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc"><title id="title">把一份工作交給 AI 員工</title><desc id="desc">挑職位 → 接資料與評分 → 定期回報 → 裝護欄 → 追蹤一致率與花費，四週後決定放大或收掉。</desc>
+<defs><marker id="behind-the-craft-ai-employees-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI EMPLOYEE · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">把一份工作交給 AI 員工</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M376 248H428" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<path d="M770 248H822" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<path d="M994 336V357H206V376" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<rect x="36" y="160" width="340" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="240" fill="#fffef9" font-size="36" font-weight="650">挑職位</text>
+<text x="56" y="280" fill="#d4e2d4" font-size="26">一份重複工作</text>
+<rect x="430" y="160" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="450" y="195" fill="#586b60" font-size="23">02</text>
+<text x="450" y="240" fill="#193732" font-size="36" font-weight="650">接資料·評分</text>
+<text x="450" y="280" fill="#586b60" font-size="26">來源與證據</text>
+<rect x="824" y="160" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="844" y="195" fill="#586b60" font-size="23">03</text>
+<text x="844" y="240" fill="#193732" font-size="36" font-weight="650">定期回報</text>
+<text x="844" y="280" fill="#586b60" font-size="26">像同事交成果</text>
+<rect x="36" y="378" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">04</text>
+<text x="56" y="458" fill="#193732" font-size="36" font-weight="650">裝護欄</text>
+<text x="56" y="498" fill="#586b60" font-size="26">對外動作先擋</text>
+<rect x="430" y="378" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="450" y="413" fill="#586b60" font-size="23">05</text>
+<text x="450" y="458" fill="#193732" font-size="36" font-weight="650">追蹤再放大</text>
+<text x="450" y="498" fill="#586b60" font-size="26">一致率與花費</text>
+<path d="M376 466H428" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<text x="36" y="610" fill="#586b60" font-size="23">先小範圍試四週，再決定放大、調整或收掉</text>
+<text x="36" y="636" fill="#586b60" font-size="21">圖解為編輯整理，並非成效證明</text>
+</svg>

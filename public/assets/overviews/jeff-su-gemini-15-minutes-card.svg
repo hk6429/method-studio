@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="jeff-su-gemini-15-minutes-title jeff-su-gemini-15-minutes-desc"><title id="jeff-su-gemini-15-minutes-title">Gemini 日常工作流六步</title><desc id="jeff-su-gemini-15-minutes-desc">選對外殼 → 基本設定 → 總資料夾 → 主力模型 → 先訪談與側問 → 關閉隱私開關。</desc>
+<defs><marker id="jeff-su-gemini-15-minutes-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="24">Jeff Su · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="34" font-weight="650">Gemini 工作流六步</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="150" width="232" height="120" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="52" y="182.4" fill="#d4e2d4" font-size="16">01</text>
+<text x="52" y="219.6" fill="#fffef9" font-size="24" font-weight="650">選對外殼</text>
+<text x="52" y="253.2" fill="#d4e2d4" font-size="16">看能接哪些工具</text>
+<rect x="284" y="150" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="300" y="182.4" fill="#586b60" font-size="16">02</text>
+<text x="300" y="219.6" fill="#193732" font-size="24" font-weight="650">基本設定</text>
+<text x="300" y="253.2" fill="#586b60" font-size="16">版面、瀏覽器、快捷鍵</text>
+<rect x="532" y="150" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="548" y="182.4" fill="#586b60" font-size="16">03</text>
+<text x="548" y="219.6" fill="#193732" font-size="24" font-weight="650">總資料夾</text>
+<text x="548" y="253.2" fill="#586b60" font-size="16">一份 agents.md</text>
+<rect x="36" y="290" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="52" y="322.4" fill="#586b60" font-size="16">04</text>
+<text x="52" y="359.6" fill="#193732" font-size="24" font-weight="650">主力模型</text>
+<text x="52" y="393.2" fill="#586b60" font-size="16">簡單活給便宜款</text>
+<rect x="284" y="290" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="300" y="322.4" fill="#586b60" font-size="16">05</text>
+<text x="300" y="359.6" fill="#193732" font-size="24" font-weight="650">先訪談</text>
+<text x="300" y="393.2" fill="#586b60" font-size="16">Grill Me＋/btw 側問</text>
+<rect x="532" y="290" width="232" height="120" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="548" y="322.4" fill="#586b60" font-size="16">06</text>
+<text x="548" y="359.6" fill="#193732" font-size="24" font-weight="650">隱私開關</text>
+<text x="548" y="393.2" fill="#586b60" font-size="16">訓練資料與遙測</text>
+<text x="36" y="456" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

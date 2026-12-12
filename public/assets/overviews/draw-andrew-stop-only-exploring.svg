@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="draw-andrew-stop-only-exploring-title draw-andrew-stop-only-exploring-desc"><title id="draw-andrew-stop-only-exploring-title">探索期六步法</title><desc id="draw-andrew-stop-only-exploring-desc">拆開不滿 → 親身去試 → 禮貌離開 → 四面向打分 → 先白紙想 → 找有回應的方向。</desc>
+<defs><marker id="draw-andrew-stop-only-exploring-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">EXPLORE · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">探索期：別只探索，先拆開、再試、再打分</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="340" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="240" fill="#fffef9" font-size="36" font-weight="650">拆開不滿</text>
+<text x="56" y="278" fill="#d4e2d4" font-size="24">想離職 vs 現況不滿</text>
+<rect x="430" y="160" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="450" y="195" fill="#586b60" font-size="23">02</text>
+<text x="450" y="240" fill="#193732" font-size="36" font-weight="650">親身去試</text>
+<text x="450" y="278" fill="#586b60" font-size="24">實習、打工、換環境</text>
+<rect x="824" y="160" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="844" y="195" fill="#586b60" font-size="23">03</text>
+<text x="844" y="240" fill="#193732" font-size="36" font-weight="650">禮貌離開</text>
+<text x="844" y="278" fill="#586b60" font-size="24">留關係、能回頭</text>
+<rect x="824" y="378" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="844" y="413" fill="#586b60" font-size="23">04</text>
+<text x="844" y="458" fill="#193732" font-size="36" font-weight="650">四面向打分</text>
+<text x="844" y="496" fill="#586b60" font-size="24">財務職涯關係健康</text>
+<rect x="430" y="378" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="450" y="413" fill="#586b60" font-size="23">05</text>
+<text x="450" y="458" fill="#193732" font-size="36" font-weight="650">先白紙想</text>
+<text x="450" y="496" fill="#586b60" font-size="24">再聽別人意見</text>
+<rect x="36" y="378" width="340" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">06</text>
+<text x="56" y="458" fill="#193732" font-size="36" font-weight="650">找回應</text>
+<text x="56" y="496" fill="#586b60" font-size="24">有人需要就投入</text>
+<path d="M376 248H428" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-stop-only-exploring-arrow)"/>
+<path d="M770 248H822" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-stop-only-exploring-arrow)"/>
+<path d="M994 336V376" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-stop-only-exploring-arrow)"/>
+<path d="M822 466H772" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-stop-only-exploring-arrow)"/>
+<path d="M428 466H378" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#draw-andrew-stop-only-exploring-arrow)"/>
+<text x="36" y="610" fill="#586b60" font-size="23">試做之後，回頭再拆一次不滿的來源</text>
+<text x="36" y="636" fill="#586b60" font-size="21">圖解為編輯整理，並非成效證明</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="ai-lazy-ep503-monaco-gtm-agent-title ai-lazy-ep503-monaco-gtm-agent-desc"><title id="ai-lazy-ep503-monaco-gtm-agent-title">把專家裝進 AI Agent：六步拆解法</title><desc id="ai-lazy-ep503-monaco-gtm-agent-desc">拆四塊本事 → 專業進五層 → 資料與記憶 → 兩種流程 → 專家定標準 → 專家進團隊。</desc>
+<defs><marker id="ai-lazy-ep503-monaco-gtm-agent-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI 懶人報 EP503 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">把專家裝進 AI Agent：六步拆解法</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="148" width="528" height="124" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="178" fill="#d4e2d4" font-size="22">01</text>
+<text x="56" y="220" fill="#fffef9" font-size="36" font-weight="650">拆四塊本事</text>
+<text x="56" y="258" fill="#d4e2d4" font-size="25">知識、判斷、流程、應變</text>
+<rect x="636" y="148" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="178" fill="#586b60" font-size="22">02</text>
+<text x="656" y="220" fill="#193732" font-size="36" font-weight="650">專業進五層</text>
+<text x="656" y="258" fill="#586b60" font-size="25">資料、空間、記憶、流程、評估</text>
+<rect x="36" y="298" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="328" fill="#586b60" font-size="22">03</text>
+<text x="56" y="370" fill="#193732" font-size="36" font-weight="650">資料與記憶</text>
+<text x="56" y="408" fill="#586b60" font-size="25">稀有資料，事件更新</text>
+<rect x="636" y="298" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="328" fill="#586b60" font-size="22">04</text>
+<text x="656" y="370" fill="#193732" font-size="36" font-weight="650">兩種流程</text>
+<text x="656" y="408" fill="#586b60" font-size="25">內建做法＋內行人自帶</text>
+<rect x="36" y="448" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="478" fill="#586b60" font-size="22">05</text>
+<text x="56" y="520" fill="#193732" font-size="36" font-weight="650">專家定標準</text>
+<text x="56" y="558" fill="#586b60" font-size="25">評分標準＋每步紀錄</text>
+<rect x="636" y="448" width="528" height="124" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="478" fill="#586b60" font-size="22">06</text>
+<text x="656" y="520" fill="#193732" font-size="36" font-weight="650">專家進團隊</text>
+<text x="656" y="558" fill="#586b60" font-size="25">第一批使用者與決策者</text>
+<path d="M571 210H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep503-monaco-gtm-agent-arrow)"/>
+<path d="M571 360H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep503-monaco-gtm-agent-arrow)"/>
+<path d="M571 510H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep503-monaco-gtm-agent-arrow)"/>
+<path d="M900 272V286H300V298" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep503-monaco-gtm-agent-arrow)"/>
+<path d="M900 422V436H300V448" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep503-monaco-gtm-agent-arrow)"/>
+<text x="36" y="625" fill="#586b60" font-size="22">好不好由領域專家說了算；圖解為編輯整理，並非成效證明</text>
+</svg>

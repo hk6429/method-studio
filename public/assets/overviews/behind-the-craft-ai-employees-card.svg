@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="title desc"><title id="title">把一份工作交給 AI 員工</title><desc id="desc">挑職位 → 接資料與評分 → 定期回報 → 裝護欄 → 追蹤一致率與花費，四週後決定放大或收掉。</desc>
+<defs><marker id="behind-the-craft-ai-employees-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI EMPLOYEE · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">把一份工作交給 AI 員工</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="224" height="112" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="54" y="195" fill="#d4e2d4" font-size="22">01</text>
+<text x="54" y="240" fill="#fffef9" font-size="30" font-weight="650">挑職位</text>
+<rect x="288" y="160" width="224" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="306" y="195" fill="#586b60" font-size="22">02</text>
+<text x="306" y="240" fill="#193732" font-size="30" font-weight="650">接資料·評分</text>
+<rect x="540" y="160" width="224" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="558" y="195" fill="#586b60" font-size="22">03</text>
+<text x="558" y="240" fill="#193732" font-size="30" font-weight="650">定期回報</text>
+<rect x="36" y="310" width="224" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="54" y="345" fill="#586b60" font-size="22">04</text>
+<text x="54" y="390" fill="#193732" font-size="30" font-weight="650">裝護欄</text>
+<rect x="288" y="310" width="224" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="306" y="345" fill="#586b60" font-size="22">05</text>
+<text x="306" y="390" fill="#193732" font-size="30" font-weight="650">追蹤再放大</text>
+<path d="M262 216H286" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<path d="M514 216H538" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<path d="M652 272V291H148V308" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<path d="M262 366H286" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#behind-the-craft-ai-employees-arrow)"/>
+<text x="36" y="455" fill="#586b60" font-size="23">先試四週，再決定放大或收掉</text>
+</svg>

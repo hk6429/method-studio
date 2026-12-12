@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="cole-medin-delusional-ai-prompts-title cole-medin-delusional-ai-prompts-desc"><title id="cole-medin-delusional-ai-prompts-title">妄想提示的前提：先有評分器</title><desc id="cole-medin-delusional-ai-prompts-desc">極端目標只是目標；先問評分是否清楚與做錯代價，備好證明門檻與不變條件，再放手讓代理跑。</desc>
+<defs><marker id="cole-medin-delusional-ai-prompts-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">DELUSIONAL PROMPT · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">先有評分器，再放手衝</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M571 248H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-delusional-ai-prompts-arrow)"/>
+<path d="M571 466H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-delusional-ai-prompts-arrow)"/>
+<path d="M900 341V354H300V368" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-delusional-ai-prompts-arrow)"/>
+<rect x="36" y="160" width="528" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">問兩題</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="27">評分清楚？做錯貴？</text>
+<rect x="636" y="160" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="195" fill="#586b60" font-size="23">02</text>
+<text x="656" y="245" fill="#193732" font-size="38" font-weight="650">對照象限</text>
+<text x="656" y="292" fill="#586b60" font-size="27">決定放手程度</text>
+<rect x="36" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="413" fill="#586b60" font-size="23">03</text>
+<text x="56" y="463" fill="#193732" font-size="38" font-weight="650">備評分器</text>
+<text x="56" y="510" fill="#586b60" font-size="27">證明門檻＋不變條件</text>
+<rect x="636" y="378" width="528" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="413" fill="#586b60" font-size="23">04</text>
+<text x="656" y="463" fill="#193732" font-size="38" font-weight="650">放手跑</text>
+<text x="656" y="510" fill="#586b60" font-size="27">人在迴路上看結果</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">不達標也要看代理說的取捨，再決定接受或再試</text>
+</svg>

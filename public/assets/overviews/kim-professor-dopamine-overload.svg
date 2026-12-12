@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc"><title id="title">手機放別間、先設停止點</title><desc id="desc">認出鉤子 → 手機放別間 → 設停止點 → 家長三不 → 每週四件事檢查。</desc>
+<defs><marker id="kim-professor-dopamine-overload-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">DOPAMINE · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">先改環境，再談意志力</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<path d="M564 225H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kim-professor-dopamine-overload-arrow)"/>
+<path d="M900 301V311H300V318" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kim-professor-dopamine-overload-arrow)"/>
+<path d="M564 395H624" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kim-professor-dopamine-overload-arrow)"/>
+<path d="M900 471V481H600V488" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#kim-professor-dopamine-overload-arrow)"/>
+<rect x="36" y="150" width="528" height="140" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="185" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="235" fill="#fffef9" font-size="38" font-weight="650">認出鉤子</text>
+<text x="56" y="278" fill="#d4e2d4" font-size="27">四個被利用的本能</text>
+<rect x="636" y="150" width="528" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="185" fill="#586b60" font-size="23">02</text>
+<text x="656" y="235" fill="#193732" font-size="38" font-weight="650">手機放別間</text>
+<text x="656" y="278" fill="#586b60" font-size="27">專心時先離開視線</text>
+<rect x="36" y="320" width="528" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="355" fill="#586b60" font-size="23">03</text>
+<text x="56" y="405" fill="#193732" font-size="38" font-weight="650">設停止點</text>
+<text x="56" y="448" fill="#586b60" font-size="27">開始前先決定怎麼停</text>
+<rect x="636" y="320" width="528" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="656" y="355" fill="#586b60" font-size="23">04</text>
+<text x="656" y="405" fill="#193732" font-size="38" font-weight="650">家長三不</text>
+<text x="656" y="448" fill="#586b60" font-size="27">不安撫、不取代、不無限</text>
+<rect x="36" y="490" width="1128" height="140" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="525" fill="#586b60" font-size="23">05</text>
+<text x="56" y="575" fill="#193732" font-size="38" font-weight="650">每週四件事</text>
+<text x="56" y="618" fill="#586b60" font-size="27">注意力、安靜、無聊、人與身體</text>
+<text x="36" y="640" fill="#586b60" font-size="22">圖解為編輯整理，並非成效證明</text>
+</svg>

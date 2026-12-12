@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="title desc"><title id="title">期末備課：讓 AI 先反問你</title><desc id="desc">請 AI 問五題、快速回答、檢查教案、觸發清單發散，最後做評語與挖空考卷小工具。</desc>
+<defs><marker id="flip-edu-ep67-ai-ask-back-comments-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">翻轉教育 EP.67 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">期末備課：讓 AI 先反問你</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="148" width="424" height="80" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="183" fill="#586b60" font-size="18">01</text>
+<text x="48" y="211" fill="#193732" font-size="26" font-weight="650">先問一次</text>
+<text x="452" y="216" text-anchor="end" fill="#586b60" font-size="18" transform="translate(-16 0)">看泛用大綱的缺口</text>
+<path d="M240 228V244" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="28" y="246" width="424" height="80" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="281" fill="#d4e2d4" font-size="18">02</text>
+<text x="48" y="309" fill="#fffef9" font-size="26" font-weight="650">請 AI 問五題</text>
+<text x="452" y="314" text-anchor="end" fill="#d4e2d4" font-size="18" transform="translate(-16 0)">只交代情境</text>
+<path d="M240 326V342" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="28" y="344" width="424" height="80" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="379" fill="#586b60" font-size="18">03</text>
+<text x="48" y="407" fill="#193732" font-size="26" font-weight="650">快速回答</text>
+<text x="452" y="412" text-anchor="end" fill="#586b60" font-size="18" transform="translate(-16 0)">像聊天，不寫長指令</text>
+<path d="M240 424V440" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="28" y="442" width="424" height="80" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="477" fill="#586b60" font-size="18">04</text>
+<text x="48" y="505" fill="#193732" font-size="26" font-weight="650">檢查教案</text>
+<text x="452" y="510" text-anchor="end" fill="#586b60" font-size="18" transform="translate(-16 0)">時間、填空、具體行動</text>
+<path d="M240 522V538" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="28" y="540" width="424" height="80" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="575" fill="#586b60" font-size="18">05</text>
+<text x="48" y="603" fill="#193732" font-size="26" font-weight="650">觸發清單</text>
+<text x="452" y="608" text-anchor="end" fill="#586b60" font-size="18" transform="translate(-16 0)">十個點子，挑選再發散</text>
+<path d="M240 620V636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#flip-edu-ep67-ai-ask-back-comments-arrow)"/>
+<rect x="28" y="638" width="424" height="80" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="673" fill="#586b60" font-size="18">06</text>
+<text x="48" y="701" fill="#193732" font-size="26" font-weight="650">做小工具</text>
+<text x="452" y="706" text-anchor="end" fill="#586b60" font-size="18" transform="translate(-16 0)">評語、挖空考卷</text>
+<text x="28" y="770" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

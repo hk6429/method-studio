@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="readerman-title readerman-desc"><title id="readerman-title">從被安排到自己選的六步</title><desc id="readerman-desc">自己選、攤開多條路、BMSE、反思對話、週練習、出聲複述。</desc>
+<defs><marker id="readerman-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">閱讀人導讀 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">從被安排到自己選</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="170" width="232" height="112" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="52" y="202" fill="#d4e2d4" font-size="20">01</text>
+<text x="52" y="252" fill="#fffef9" font-size="32" font-weight="650">自己選</text>
+<rect x="292" y="170" width="232" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="308" y="202" fill="#586b60" font-size="20">02</text>
+<text x="308" y="252" fill="#193732" font-size="32" font-weight="650">多條路</text>
+<rect x="548" y="170" width="232" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="564" y="202" fill="#586b60" font-size="20">03</text>
+<text x="564" y="252" fill="#193732" font-size="32" font-weight="650">BMSE</text>
+<rect x="36" y="310" width="232" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="52" y="342" fill="#586b60" font-size="20">04</text>
+<text x="52" y="392" fill="#193732" font-size="32" font-weight="650">反思對話</text>
+<rect x="292" y="310" width="232" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="308" y="342" fill="#586b60" font-size="20">05</text>
+<text x="308" y="392" fill="#193732" font-size="32" font-weight="650">週練習</text>
+<rect x="548" y="310" width="232" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="564" y="342" fill="#586b60" font-size="20">06</text>
+<text x="564" y="392" fill="#193732" font-size="32" font-weight="650">出聲複述</text>
+<text x="36" y="455" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+</svg>

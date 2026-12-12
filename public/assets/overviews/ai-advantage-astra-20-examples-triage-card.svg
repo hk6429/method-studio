@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="ai-advantage-astra-20-examples-triage-title ai-advantage-astra-20-examples-triage-desc"><title id="ai-advantage-astra-20-examples-triage-title">看完 20 個 AI 展示後的實作方法</title><desc id="ai-advantage-astra-20-examples-triage-desc">抽原理、列分工清單、挖自己的資料、放手執行自查、另派複核、人驗收。</desc>
+<defs><marker id="ai-advantage-astra-20-examples-triage-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="20">THE AI ADVANTAGE · 編輯整理</text>
+<text x="28" y="108" fill="#193732" font-size="38" font-weight="650">20 個 AI 展示之後</text>
+<text x="28" y="156" fill="#193732" font-size="30" font-weight="650">分工、驗證、放手</text>
+<path d="M28 180H772" stroke="#bdcbbb"/>
+<rect x="28" y="206" width="236" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="42" y="234" fill="#586b60" font-size="17">01</text>
+<text x="42" y="270" fill="#193732" font-size="26" font-weight="650">抽原理</text>
+<rect x="280" y="206" width="236" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="294" y="234" fill="#586b60" font-size="17">02</text>
+<text x="294" y="270" fill="#193732" font-size="26" font-weight="650">分工清單</text>
+<rect x="532" y="206" width="236" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="546" y="234" fill="#586b60" font-size="17">03</text>
+<text x="546" y="270" fill="#193732" font-size="26" font-weight="650">挖自己資料</text>
+<rect x="28" y="316" width="236" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="42" y="344" fill="#586b60" font-size="17">04</text>
+<text x="42" y="380" fill="#193732" font-size="26" font-weight="650">放手執行</text>
+<rect x="280" y="316" width="236" height="92" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="294" y="344" fill="#586b60" font-size="17">05</text>
+<text x="294" y="380" fill="#193732" font-size="26" font-weight="650">另派複核</text>
+<rect x="532" y="316" width="236" height="92" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="546" y="344" fill="#d4e2d4" font-size="17">06</text>
+<text x="546" y="380" fill="#fffef9" font-size="26" font-weight="650">人驗收</text>
+<text x="28" y="450" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+</svg>

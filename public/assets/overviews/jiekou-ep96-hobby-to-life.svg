@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="jiekou-ep96-hobby-to-life-t jiekou-ep96-hobby-to-life-d"><title id="jiekou-ep96-hobby-to-life-t">把興趣做成生活</title><desc id="jiekou-ep96-hobby-to-life-d">把興趣做成生活的六個檢查：顧身體、設關卡、三方檢查、砍到三個、停掉勉強、手不停。</desc>
+<defs><marker id="jiekou-ep96-hobby-to-life-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">人生解扣方程式 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">把興趣做成生活，不在低潮時下結論</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="360" height="190" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="38" font-weight="650">顧身體</text>
+<text x="56" y="280" fill="#d4e2d4" font-size="23">吃、動、睡，延後大決定</text>
+<path d="M396 255H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jiekou-ep96-hobby-to-life-arrow)"/>
+<rect x="420" y="160" width="360" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="440" y="195" fill="#586b60" font-size="23">02</text>
+<text x="440" y="245" fill="#193732" font-size="38" font-weight="650">設關卡</text>
+<text x="440" y="280" fill="#586b60" font-size="23">機會成本、退路、保底</text>
+<path d="M780 255H804" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jiekou-ep96-hobby-to-life-arrow)"/>
+<rect x="804" y="160" width="360" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="824" y="195" fill="#586b60" font-size="23">03</text>
+<text x="824" y="245" fill="#193732" font-size="38" font-weight="650">三方檢查</text>
+<text x="824" y="280" fill="#586b60" font-size="23">對象、合作方、自己</text>
+<rect x="36" y="380" width="360" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="415" fill="#586b60" font-size="23">04</text>
+<text x="56" y="465" fill="#193732" font-size="38" font-weight="650">砍到三個</text>
+<text x="56" y="500" fill="#586b60" font-size="23">承認一天只有那麼多</text>
+<path d="M396 475H420" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jiekou-ep96-hobby-to-life-arrow)"/>
+<rect x="420" y="380" width="360" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="440" y="415" fill="#586b60" font-size="23">05</text>
+<text x="440" y="465" fill="#193732" font-size="38" font-weight="650">停掉勉強</text>
+<text x="440" y="500" fill="#586b60" font-size="23">留下真誠的做法</text>
+<path d="M780 475H804" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jiekou-ep96-hobby-to-life-arrow)"/>
+<rect x="804" y="380" width="360" height="190" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="824" y="415" fill="#586b60" font-size="23">06</text>
+<text x="824" y="465" fill="#193732" font-size="38" font-weight="650">手不停</text>
+<text x="824" y="500" fill="#586b60" font-size="23">多做版本，只改可控</text>
+<path d="M936 350V365H216V380" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#jiekou-ep96-hobby-to-life-arrow)"/>
+<text x="36" y="625" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明；低潮再來時回到第一步</text>
+</svg>

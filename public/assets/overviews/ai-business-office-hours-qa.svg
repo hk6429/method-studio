@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="d-t d-d"><title id="d-t">AI 接案起步五步</title><desc id="d-d">練工具 → 免費第一案 → 作品與低價 → 經營熟客 → 月費合作；客人滿意再追加。</desc>
+<defs><marker id="d-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">AI 接案 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">從熟人第一案，走到月費合作</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="360" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="52" y="193" fill="#d4e2d4" font-size="23">01</text>
+<text x="52" y="241" fill="#fffef9" font-size="36" font-weight="650">練工具</text>
+<text x="52" y="277" fill="#d4e2d4" font-size="22">三個可展示小成品</text>
+<rect x="420" y="160" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="436" y="193" fill="#586b60" font-size="23">02</text>
+<text x="436" y="241" fill="#193732" font-size="36" font-weight="650">免費第一案</text>
+<text x="436" y="277" fill="#586b60" font-size="22">熟人、前後對比</text>
+<rect x="804" y="160" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="820" y="193" fill="#586b60" font-size="23">03</text>
+<text x="820" y="241" fill="#193732" font-size="36" font-weight="650">作品與低價</text>
+<text x="820" y="277" fill="#586b60" font-size="22">接案平台、早期優惠</text>
+<rect x="36" y="378" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="52" y="411" fill="#586b60" font-size="23">04</text>
+<text x="52" y="459" fill="#193732" font-size="36" font-weight="650">經營熟客</text>
+<text x="52" y="495" fill="#586b60" font-size="22">四到五位、不追大企業</text>
+<rect x="420" y="378" width="360" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="436" y="411" fill="#586b60" font-size="23">05</text>
+<text x="436" y="459" fill="#193732" font-size="36" font-weight="650">月費合作</text>
+<text x="436" y="495" fill="#586b60" font-size="22">建置費＋每月維護</text>
+<path d="M396 248H416" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+<path d="M780 248H800" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+<path d="M984 336V357H216V374" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+<path d="M396 466H416" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#d-arrow)"/>
+<text x="804" y="466" fill="#586b60" font-size="24">客人滿意，再追加</text>
+<text x="804" y="500" fill="#586b60" font-size="24">回到經營熟客</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非收入或成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">數字與案例皆為影片稱，未查證</text>
+</svg>

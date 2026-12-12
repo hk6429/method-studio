@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="smalltalk-ep705-yangguo-prove-them-wrong-t smalltalk-ep705-yangguo-prove-them-wrong-d"><title id="smalltalk-ep705-yangguo-prove-them-wrong-t">別為了證明而活，問我想要什麼</title><desc id="smalltalk-ep705-yangguo-prove-them-wrong-d">認出那句話 → 動機檢查 → 道歉測試 → 重開選項 → 肯定句自問 → 標籤退場；又在證明時回到動機檢查。</desc>
+<defs><marker id="smalltalk-ep705-yangguo-prove-them-wrong-ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">EP705 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">別為了證明而活，問我想要什麼</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="148" width="424" height="82" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="183" fill="#d4e2d4" font-size="22">01</text>
+<text x="48" y="219" fill="#fffef9" font-size="28" font-weight="650">認出那句話</text>
+
+<path d="M240 230V246" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep705-yangguo-prove-them-wrong-ar)"/>
+<rect x="28" y="246" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="281" fill="#586b60" font-size="22">02</text>
+<text x="48" y="317" fill="#193732" font-size="28" font-weight="650">動機檢查</text>
+
+<path d="M240 328V344" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep705-yangguo-prove-them-wrong-ar)"/>
+<rect x="28" y="344" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="379" fill="#586b60" font-size="22">03</text>
+<text x="48" y="415" fill="#193732" font-size="28" font-weight="650">道歉測試</text>
+
+<path d="M240 426V442" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep705-yangguo-prove-them-wrong-ar)"/>
+<rect x="28" y="442" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="477" fill="#586b60" font-size="22">04</text>
+<text x="48" y="513" fill="#193732" font-size="28" font-weight="650">重開選項</text>
+
+<path d="M240 524V540" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep705-yangguo-prove-them-wrong-ar)"/>
+<rect x="28" y="540" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="575" fill="#586b60" font-size="22">05</text>
+<text x="48" y="611" fill="#193732" font-size="28" font-weight="650">肯定句自問</text>
+
+<path d="M240 622V638" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#smalltalk-ep705-yangguo-prove-them-wrong-ar)"/>
+<rect x="28" y="638" width="424" height="82" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="673" fill="#586b60" font-size="22">06</text>
+<text x="48" y="709" fill="#193732" font-size="28" font-weight="650">標籤退場</text>
+
+<text x="28" y="765" fill="#586b60" font-size="19">又在證明時，回到「動機檢查」</text>
+<text x="28" y="787" fill="#586b60" font-size="17">圖解為編輯整理，並非成效證明</text>
+</svg>

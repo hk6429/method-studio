@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="nomad-coders-notion-ai-employee-t nomad-coders-notion-ai-employee-d"><title id="nomad-coders-notion-ai-employee-t">用一個檔案做出 Notion AI 員工</title><desc id="nomad-coders-notion-ai-employee-d">盤點資料 → 建專案 → 主鍵同步 → 安全網 → 加工具 → 授權 Agent；答不好時回頭調整工具描述。</desc>
+<defs><marker id="nomad-coders-notion-ai-employee-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">NOTION WORKERS · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="40" font-weight="650">資料同步，再讓 Agent 按需讀取</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="36" font-weight="650">盤點資料</text>
+<text x="56" y="312" fill="#d4e2d4" font-size="24">定時同步或按需查</text>
+<path d="M388 248H424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#nomad-coders-notion-ai-employee-arrow)"/>
+<rect x="424" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="195" fill="#586b60" font-size="23">02</text>
+<text x="444" y="245" fill="#193732" font-size="36" font-weight="650">建專案</text>
+<text x="444" y="312" fill="#586b60" font-size="24">index.ts 一個檔案</text>
+<path d="M776 248H812" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#nomad-coders-notion-ai-employee-arrow)"/>
+<rect x="812" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="195" fill="#586b60" font-size="23">03</text>
+<text x="832" y="245" fill="#193732" font-size="36" font-weight="650">主鍵同步</text>
+<text x="832" y="312" fill="#586b60" font-size="24">ID 存在就更新</text>
+<rect x="36" y="374" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="409" fill="#586b60" font-size="23">04</text>
+<text x="56" y="459" fill="#193732" font-size="36" font-weight="650">安全網</text>
+<text x="56" y="526" fill="#586b60" font-size="24">限速、分頁、預覽</text>
+<path d="M388 462H424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#nomad-coders-notion-ai-employee-arrow)"/>
+<rect x="424" y="374" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="409" fill="#586b60" font-size="23">05</text>
+<text x="444" y="459" fill="#193732" font-size="36" font-weight="650">加工具</text>
+<text x="444" y="526" fill="#586b60" font-size="24">唯讀、回傳 JSON</text>
+<path d="M776 462H812" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#nomad-coders-notion-ai-employee-arrow)"/>
+<rect x="812" y="374" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="409" fill="#586b60" font-size="23">06</text>
+<text x="832" y="459" fill="#193732" font-size="36" font-weight="650">授權 Agent</text>
+<text x="832" y="526" fill="#586b60" font-size="24">附數字下結論</text>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">答不好時，回頭調整工具描述與 Agent 指示</text>
+</svg>

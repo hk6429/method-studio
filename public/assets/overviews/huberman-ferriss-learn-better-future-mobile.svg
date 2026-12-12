@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="huberman-ferriss-learn-better-future-title huberman-ferriss-learn-better-future-desc"><title id="huberman-ferriss-learn-better-future-title">學得更快、走得更遠</title><desc id="huberman-ferriss-learn-better-future-desc">質疑絕對說法 → 找笨拙拼湊處 → 進密集場域 → 先補位 → 請人牽線 → 年度回顧。</desc>
+<defs><marker id="huberman-ferriss-learn-better-future-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">FERRISS · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">質疑說法，長出人脈</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="148" width="424" height="78" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="174" fill="#d4e2d4" font-size="18">01</text>
+<text x="48" y="200" fill="#fffef9" font-size="28" font-weight="650">質疑絕對說法</text>
+<text x="48" y="220" fill="#d4e2d4" font-size="18">壓力測試一句</text>
+<path d="M240 226V244" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-ferriss-learn-better-future-arrow)"/>
+<rect x="28" y="246" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="272" fill="#586b60" font-size="18">02</text>
+<text x="48" y="298" fill="#193732" font-size="28" font-weight="650">找笨拙拼湊處</text>
+<text x="48" y="318" fill="#586b60" font-size="18">哪裡還在土法煉鋼</text>
+<path d="M240 324V342" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-ferriss-learn-better-future-arrow)"/>
+<rect x="28" y="344" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="370" fill="#586b60" font-size="18">03</text>
+<text x="48" y="396" fill="#193732" font-size="28" font-weight="650">進密集場域</text>
+<text x="48" y="416" fill="#586b60" font-size="18">待三到六個月</text>
+<path d="M240 422V440" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-ferriss-learn-better-future-arrow)"/>
+<rect x="28" y="442" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="468" fill="#586b60" font-size="18">04</text>
+<text x="48" y="494" fill="#193732" font-size="28" font-weight="650">先補位</text>
+<text x="48" y="514" fill="#586b60" font-size="18">義工、準時、預先想到</text>
+<path d="M240 520V538" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-ferriss-learn-better-future-arrow)"/>
+<rect x="28" y="540" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="566" fill="#586b60" font-size="18">05</text>
+<text x="48" y="592" fill="#193732" font-size="28" font-weight="650">請人牽線</text>
+<text x="48" y="612" fill="#586b60" font-size="18">找主持人約咖啡</text>
+<path d="M240 618V636" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-ferriss-learn-better-future-arrow)"/>
+<rect x="28" y="638" width="424" height="78" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="664" fill="#586b60" font-size="18">06</text>
+<text x="48" y="690" fill="#193732" font-size="28" font-weight="650">年度回顧</text>
+<text x="48" y="710" fill="#586b60" font-size="18">多做／少做清單</text>
+<text x="28" y="765" fill="#586b60" font-size="18">圖解為編輯整理，並非成效證明</text>
+<text x="28" y="788" fill="#586b60" font-size="18">做完一輪，回到第 1 步再測下一句</text>
+</svg>

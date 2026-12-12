@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="tiago-forte-complain-before-goals-title tiago-forte-complain-before-goals-desc"><title id="tiago-forte-complain-before-goals-title">先抱怨，再設目標</title><desc id="tiago-forte-complain-before-goals-desc">承認失敗模式 → 寫滿不滿 → 圈出需求 → 興奮地圖 → 走進畫面；只有義務感就回頭多寫。</desc>
+<defs><marker id="tiago-forte-complain-before-goals-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="22">Tiago Forte · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="30" font-weight="650">先抱怨，再設目標</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<rect x="28" y="154" width="424" height="100" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="188" fill="#d4e2d4" font-size="22">01</text>
+<text x="48" y="224" fill="#fffef9" font-size="28" font-weight="650">承認失敗模式</text>
+<text x="48" y="255" fill="#d4e2d4" font-size="19">過去目標帶來什麼感受</text>
+<path d="M240 254V272" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-complain-before-goals-arrow)"/>
+<rect x="28" y="272" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="306" fill="#586b60" font-size="22">02</text>
+<text x="48" y="342" fill="#193732" font-size="28" font-weight="650">寫滿一頁不滿</text>
+<text x="48" y="373" fill="#586b60" font-size="19">誠實、不修飾</text>
+<path d="M240 372V390" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-complain-before-goals-arrow)"/>
+<rect x="28" y="390" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="424" fill="#586b60" font-size="22">03</text>
+<text x="48" y="460" fill="#193732" font-size="28" font-weight="650">圈出在意的需求</text>
+<text x="48" y="491" fill="#586b60" font-size="19">標三條最有感的</text>
+<path d="M240 490V508" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-complain-before-goals-arrow)"/>
+<rect x="28" y="508" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="542" fill="#586b60" font-size="22">04</text>
+<text x="48" y="578" fill="#193732" font-size="28" font-weight="650">興奮地圖</text>
+<text x="48" y="609" fill="#586b60" font-size="19">義務感還是期待感</text>
+<path d="M240 608V626" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-complain-before-goals-arrow)"/>
+<rect x="28" y="626" width="424" height="100" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="660" fill="#586b60" font-size="22">05</text>
+<text x="48" y="696" fill="#193732" font-size="28" font-weight="650">走進畫面</text>
+<text x="48" y="727" fill="#586b60" font-size="19">想像並寫五句，定下一步</text>
+<text x="28" y="775" fill="#586b60" font-size="19">只有義務感就回頭多寫不滿</text></svg>

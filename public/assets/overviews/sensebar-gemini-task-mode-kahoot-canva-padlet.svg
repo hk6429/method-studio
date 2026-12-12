@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc"><title id="title">Gemini 任務模式：接上三個工具</title><desc id="desc">接聯結器 → 建資料夾 → 串接任務 → 三工具成品 → 人工驗收；不合用時回頭補條件。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">GEMINI 任務 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">一句話串起文件、測驗、簡報與看板</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="194" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="240" fill="#fffef9" font-size="38" font-weight="650">接聯結器</text>
+<text x="56" y="277" fill="#d4e2d4" font-size="25">先登入，再貼 MCP 網址</text>
+<path d="M388 248H424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="424" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="194" fill="#586b60" font-size="23">02</text>
+<text x="444" y="240" fill="#193732" font-size="38" font-weight="650">建資料夾</text>
+<text x="444" y="277" fill="#586b60" font-size="25">指定位置與格式</text>
+<path d="M776 248H812" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="812" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="832" y="194" fill="#586b60" font-size="23">03</text>
+<text x="832" y="240" fill="#193732" font-size="38" font-weight="650">串接任務</text>
+<text x="832" y="277" fill="#586b60" font-size="25">搜尋→Word→簡報</text>
+<rect x="36" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="412" fill="#586b60" font-size="23">04</text>
+<text x="56" y="458" fill="#193732" font-size="38" font-weight="650">三工具成品</text>
+<text x="56" y="495" fill="#586b60" font-size="25">Kahoot、Canva、Padlet</text>
+<path d="M388 466H424" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="424" y="378" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="444" y="412" fill="#586b60" font-size="23">05</text>
+<text x="444" y="458" fill="#193732" font-size="38" font-weight="650">人工驗收</text>
+<text x="444" y="495" fill="#586b60" font-size="25">查題目、圖片、版面</text>
+<path d="M988 336V357H600V378" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#arrow)"/>
+<text x="36" y="591" fill="#586b60" font-size="23">圖解為編輯整理，並非成效證明</text>
+<text x="36" y="625" fill="#586b60" font-size="23">不合用時回到指令補條件，成品一律人工檢查</text>
+</svg>

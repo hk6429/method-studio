@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="ai-lazy-ep401-gpt6-astra-seven-changes-t ai-lazy-ep401-gpt6-astra-seven-changes-d"><title id="ai-lazy-ep401-gpt6-astra-seven-changes-t">新模型出現時的五步判斷</title><desc id="ai-lazy-ep401-gpt6-astra-seven-changes-d">看條件 → 算任務成本 → 三問判斷 → 獨立試跑 → 每月複查權限邊界。</desc>
+<defs><marker id="ai-lazy-ep401-gpt6-astra-seven-changes-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">EP401 · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">先改流程，再追分數</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="228" height="112" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="52" y="192" fill="#d4e2d4" font-size="20">01</text>
+<text x="52" y="240" fill="#fffef9" font-size="30" font-weight="650">看條件</text>
+<rect x="286" y="160" width="228" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="302" y="192" fill="#586b60" font-size="20">02</text>
+<text x="302" y="240" fill="#193732" font-size="30" font-weight="650">算任務成本</text>
+<rect x="536" y="160" width="228" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="552" y="192" fill="#586b60" font-size="20">03</text>
+<text x="552" y="240" fill="#193732" font-size="30" font-weight="650">三問判斷</text>
+<rect x="36" y="310" width="228" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="52" y="342" fill="#586b60" font-size="20">04</text>
+<text x="52" y="390" fill="#193732" font-size="30" font-weight="650">獨立試跑</text>
+<rect x="286" y="310" width="228" height="112" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="302" y="342" fill="#586b60" font-size="20">05</text>
+<text x="302" y="390" fill="#193732" font-size="30" font-weight="650">每月複查</text>
+<path d="M264 216H284" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep401-gpt6-astra-seven-changes-arrow)"/>
+<path d="M514 216H534" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep401-gpt6-astra-seven-changes-arrow)"/>
+<path d="M650 272V291H150V308" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep401-gpt6-astra-seven-changes-arrow)"/>
+<path d="M264 366H284" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#ai-lazy-ep401-gpt6-astra-seven-changes-arrow)"/>
+<text x="36" y="455" fill="#586b60" font-size="23">新模型再出現 → 回到 01</text>
+</svg>

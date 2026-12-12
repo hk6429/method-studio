@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="cole-medin-claude-code-computer-use-skill-title cole-medin-claude-code-computer-use-skill-desc"><title id="cole-medin-claude-code-computer-use-skill-title">用 coding agent 驅動螢幕的五步方法</title><desc id="cole-medin-claude-code-computer-use-skill-desc">判斷是否需要螢幕控制，交代任務並驗證環境，照找窗、截圖、聚焦、操作的迴圈執行，把踩雷寫成規則與腳本，最後只用在簡單任務並由人接手。</desc>
+<defs><marker id="cole-medin-claude-code-computer-use-skill-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="800" height="480" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">DRIVE SCREEN · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="36" font-weight="650">先問值不值得，再開電腦</text>
+<path d="M36 126H764" stroke="#bdcbbb"/>
+<path d="M168 270H184" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<path d="M316 270H332" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<path d="M464 270H480" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<path d="M612 270H628" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#cole-medin-claude-code-computer-use-skill-arrow)"/>
+<rect x="36" y="190" width="132" height="160" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="50" y="224" fill="#d4e2d4" font-size="22">01</text>
+<text x="50" y="290" fill="#fffef9" font-size="32" font-weight="650">判斷</text>
+<rect x="184" y="190" width="132" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="198" y="224" fill="#586b60" font-size="22">02</text>
+<text x="198" y="290" fill="#193732" font-size="32" font-weight="650">交代</text>
+<rect x="332" y="190" width="132" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="346" y="224" fill="#586b60" font-size="22">03</text>
+<text x="346" y="290" fill="#193732" font-size="32" font-weight="650">迴圈</text>
+<rect x="480" y="190" width="132" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="494" y="224" fill="#586b60" font-size="22">04</text>
+<text x="494" y="290" fill="#193732" font-size="32" font-weight="650">規則</text>
+<rect x="628" y="190" width="132" height="160" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="642" y="224" fill="#586b60" font-size="22">05</text>
+<text x="642" y="290" fill="#193732" font-size="32" font-weight="650">接手</text>
+<text x="36" y="425" fill="#586b60" font-size="23">螢幕控制最慢，能用別的就別用</text>
+</svg>

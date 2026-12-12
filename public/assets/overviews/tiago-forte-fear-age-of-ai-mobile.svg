@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="tiago-forte-fear-age-of-ai-title tiago-forte-fear-age-of-ai-desc"><title id="tiago-forte-fear-age-of-ai-title">怕 AI 時，先認出恐懼</title><desc id="tiago-forte-fear-age-of-ai-desc">認出恐懼 → 感受身體 → 讓情緒流過 → 反推內在恐懼 → 興奮測試 → 選四件事。</desc>
+<defs><marker id="tiago-forte-fear-age-of-ai-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="44" fill="#586b60" font-size="20">Tiago Forte × Joe Hudson · 編輯整理</text>
+<text x="28" y="92" fill="#193732" font-size="28" font-weight="650">怕 AI 時，先認出恐懼</text>
+<path d="M28 112H452" stroke="#bdcbbb"/>
+<rect x="28" y="126" width="424" height="84" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="48" y="150" fill="#d4e2d4" font-size="16">01</text>
+<text x="48" y="186" fill="#fffef9" font-size="26" font-weight="650">認出恐懼</text>
+<text x="48" y="215" fill="#d4e2d4" font-size="17">四個想法徵兆、三種身體反應</text>
+<path d="240 210V226" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-fear-age-of-ai-arrow)"/>
+<rect x="28" y="226" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="250" fill="#586b60" font-size="16">02</text>
+<text x="48" y="286" fill="#193732" font-size="26" font-weight="650">感受身體</text>
+<text x="48" y="315" fill="#586b60" font-size="17">閉眼 30 秒，好奇地問</text>
+<path d="240 310V326" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-fear-age-of-ai-arrow)"/>
+<rect x="28" y="326" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="350" fill="#586b60" font-size="16">03</text>
+<text x="48" y="386" fill="#193732" font-size="26" font-weight="650">讓情緒流過</text>
+<text x="48" y="415" fill="#586b60" font-size="17">允許憤怒與悲傷</text>
+<path d="240 410V426" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-fear-age-of-ai-arrow)"/>
+<rect x="28" y="426" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="450" fill="#586b60" font-size="16">04</text>
+<text x="48" y="486" fill="#193732" font-size="26" font-weight="650">內在恐懼</text>
+<text x="48" y="515" fill="#586b60" font-size="17">寫成一句關於我自己的話</text>
+<path d="240 510V526" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-fear-age-of-ai-arrow)"/>
+<rect x="28" y="526" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="550" fill="#586b60" font-size="16">05</text>
+<text x="48" y="586" fill="#193732" font-size="26" font-weight="650">興奮測試</text>
+<text x="48" y="615" fill="#586b60" font-size="17">說 10 次「我很興奮」</text>
+<path d="240 610V626" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#tiago-forte-fear-age-of-ai-arrow)"/>
+<rect x="28" y="626" width="424" height="84" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="48" y="650" fill="#586b60" font-size="16">06</text>
+<text x="48" y="686" fill="#193732" font-size="26" font-weight="650">選四件事</text>
+<text x="48" y="715" fill="#586b60" font-size="17">不加倍努力，換個方法</text>
+<text x="28" y="765" fill="#586b60" font-size="17">恐懼再出現，就回到第 1 步</text>
+<text x="28" y="788" fill="#586b60" font-size="16">圖解為編輯整理，並非成效證明</text>
+</svg>

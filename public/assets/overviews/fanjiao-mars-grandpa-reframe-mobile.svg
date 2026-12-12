@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 800" role="img" aria-labelledby="fanjiao-mars-grandpa-reframe-title fanjiao-mars-grandpa-reframe-desc"><title id="fanjiao-mars-grandpa-reframe-title">五步轉念練習</title><desc id="fanjiao-mars-grandpa-reframe-desc">接納事實 → 好奇旁觀 → 素材創作 → 換角度看 → 走出現場；新經驗回到下一次練習。</desc>
+<defs><marker id="fanjiao-mars-grandpa-reframe-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="480" height="800" fill="#f0f2e9"/>
+<text x="28" y="48" fill="#586b60" font-size="22">轉念練習 · 編輯整理</text>
+<text x="28" y="100" fill="#193732" font-size="27" font-weight="650">把限制活成素材</text>
+<path d="M28 126H452" stroke="#bdcbbb"/>
+<path d="M240 250V268" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#fanjiao-mars-grandpa-reframe-arrow)"/>
+<path d="M240 366V384" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#fanjiao-mars-grandpa-reframe-arrow)"/>
+<path d="M240 482V500" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#fanjiao-mars-grandpa-reframe-arrow)"/>
+<path d="M240 598V616" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#fanjiao-mars-grandpa-reframe-arrow)"/>
+<rect x="28" y="154" width="424" height="96" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="44" y="186" fill="#d4e2d4" font-size="18">01</text>
+<text x="44" y="230" fill="#fffef9" font-size="30" font-weight="650">接納事實</text>
+<text x="44" y="262" fill="#d4e2d4" font-size="20">分清能不能改</text>
+<rect x="28" y="270" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="302" fill="#586b60" font-size="18">02</text>
+<text x="44" y="346" fill="#193732" font-size="30" font-weight="650">好奇旁觀</text>
+<text x="44" y="378" fill="#586b60" font-size="20">第三人稱記錄</text>
+<rect x="28" y="386" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="418" fill="#586b60" font-size="18">03</text>
+<text x="44" y="462" fill="#193732" font-size="30" font-weight="650">素材創作</text>
+<text x="44" y="494" fill="#586b60" font-size="20">做成什麼作品</text>
+<rect x="28" y="502" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="534" fill="#586b60" font-size="18">04</text>
+<text x="44" y="578" fill="#193732" font-size="30" font-weight="650">換角度看</text>
+<text x="44" y="610" fill="#586b60" font-size="20">改寫人與事</text>
+<rect x="28" y="618" width="424" height="96" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="44" y="650" fill="#586b60" font-size="18">05</text>
+<text x="44" y="694" fill="#193732" font-size="30" font-weight="650">走出現場</text>
+<text x="44" y="726" fill="#586b60" font-size="20">新經驗替換舊念</text>
+<text x="28" y="765" fill="#586b60" font-size="18">新經驗回到下一次練習；編輯整理，非成效證明</text>
+</svg>

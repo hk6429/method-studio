@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" role="img" aria-labelledby="huberman-galpin-assess-improve-fitness-title huberman-galpin-assess-improve-fitness-desc"><title id="huberman-galpin-assess-improve-fitness-title">體能評估的六步方法</title><desc id="huberman-galpin-assess-improve-fitness-desc">九面向地圖 → 動作品質 → 爆發力與力量 → 肌肉量與肌耐力 → 無氧與心肺 → 測試週</desc>
+<defs><marker id="huberman-galpin-assess-improve-fitness-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#586b60" stroke-width="1.5"/></marker></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}</style>
+<rect width="1200" height="650" fill="#f0f2e9"/>
+<text x="36" y="48" fill="#586b60" font-size="26">HUBERMAN LAB · 編輯整理</text>
+<text x="36" y="100" fill="#193732" font-size="42" font-weight="650">先分清楚要測什麼，再找最弱的一項</text>
+<path d="M36 126H1164" stroke="#bdcbbb"/>
+<rect x="36" y="160" width="352" height="176" rx="7" fill="#193732" stroke="#bdcbbb"/>
+<text x="56" y="195" fill="#d4e2d4" font-size="23">01</text>
+<text x="56" y="245" fill="#fffef9" font-size="34" font-weight="650">九面向地圖</text>
+<text x="56" y="292" fill="#d4e2d4" font-size="24">先圈要測的兩項</text>
+<path d="M392 248H412" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-galpin-assess-improve-fitness-arrow)"/>
+<rect x="416" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="436" y="195" fill="#586b60" font-size="23">02</text>
+<text x="436" y="245" fill="#193732" font-size="34" font-weight="650">動作品質</text>
+<text x="436" y="292" fill="#586b60" font-size="24">錄影、四檢查、0至3分</text>
+<path d="M772 248H792" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-galpin-assess-improve-fitness-arrow)"/>
+<rect x="796" y="160" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="816" y="195" fill="#586b60" font-size="23">03</text>
+<text x="816" y="245" fill="#193732" font-size="34" font-weight="650">爆發力與力量</text>
+<text x="816" y="292" fill="#586b60" font-size="24">紅旗測試，不拚紀錄</text>
+<rect x="36" y="372" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="56" y="407" fill="#586b60" font-size="23">04</text>
+<text x="56" y="457" fill="#193732" font-size="34" font-weight="650">肌肉量與肌耐力</text>
+<text x="56" y="504" fill="#586b60" font-size="24">FFMI、平板、伏地挺身</text>
+<path d="M392 460H412" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-galpin-assess-improve-fitness-arrow)"/>
+<rect x="416" y="372" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="436" y="407" fill="#586b60" font-size="23">05</text>
+<text x="436" y="457" fill="#193732" font-size="34" font-weight="650">無氧與心肺</text>
+<text x="436" y="504" fill="#586b60" font-size="24">心率恢復、步行、20分鐘</text>
+<path d="M772 460H792" stroke="#586b60" fill="none" stroke-width="2.5" marker-end="url(#huberman-galpin-assess-improve-fitness-arrow)"/>
+<rect x="796" y="372" width="352" height="176" rx="7" fill="#fffef9" stroke="#bdcbbb"/>
+<text x="816" y="407" fill="#586b60" font-size="23">06</text>
+<text x="816" y="457" fill="#193732" font-size="34" font-weight="650">測試週</text>
+<text x="816" y="504" fill="#586b60" font-size="24">排順序、選補強項</text>
+<text x="36" y="600" fill="#586b60" font-size="22">圖解為編輯整理，不是成效證明，也不是醫療建議</text>
+</svg>
